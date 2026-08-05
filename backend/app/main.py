@@ -42,8 +42,12 @@ app = FastAPI(
     lifespan=lifespan,
 )
 
-# ─── Middleware ───────────────────────────────────────────────
-allowed_origins = settings.ALLOWED_ORIGINS.split(",") if settings.ALLOWED_ORIGINS else ["http://localhost:3000"]
+if isinstance(settings.ALLOWED_ORIGINS, list):
+    allowed_origins = settings.ALLOWED_ORIGINS
+elif isinstance(settings.ALLOWED_ORIGINS, str):
+    allowed_origins = [o.strip() for o in settings.ALLOWED_ORIGINS.split(",") if o.strip()]
+else:
+    allowed_origins = ["http://localhost:3000"]
 app.add_middleware(
     CORSMiddleware,
     allow_origins=allowed_origins,
