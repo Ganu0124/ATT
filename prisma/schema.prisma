@@ -1,0 +1,441 @@
+// Prisma Schema for AI College Timetable Management System
+// Run: npx prisma generate && npx prisma db push
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+enum UserRole {
+  super_admin
+  admin
+  hod
+  faculty
+  student
+}
+
+enum RoomType {
+  classroom
+  laboratory
+  seminar_hall
+  auditorium
+}
+
+enum SubjectType {
+  theory
+  laboratory
+  elective
+  tutorial
+}
+
+enum DayOfWeek {
+  monday
+  tuesday
+  wednesday
+  thursday
+  friday
+  saturday
+}
+
+enum TimetableStatus {
+  draft
+  published
+  archived
+}
+
+enum LeaveStatus {
+  pending
+  approved
+  rejected
+}
+
+enum ConflictType {
+  faculty
+  room
+  section
+  lab_continuity
+}
+
+enum NotificationType {
+  info
+  warning
+  error
+  success
+}
+
+model Profile {
+  id           String     @id @db.Uuid
+  email        String     @unique
+  fullName     String     @map("full_name")
+  avatarUrl    String?    @map("avatar_url")
+  role         UserRole   @default(student)
+  phone        String?
+  employeeId   String?    @unique @map("employee_id")
+  departmentId String?    @map("department_id") @db.Uuid
+  isActive     Boolean    @default(true) @map("is_active")
+  createdAt    DateTime   @default(now()) @map("created_at")
+  updatedAt    DateTime   @updatedAt @map("updated_at")
+
+  department          Department?          @relation("DepartmentProfiles", fields: [departmentId], references: [id])
+  hodDepartments      Department[]         @relation("DepartmentHOD")
+  facultyDetails      FacultyDetail?
+  subjectAssignments  SubjectAssignment[]
+  facultyAvailability FacultyAvailability[]
+  facultyLeaves       FacultyLeave[]       @relation("FacultyLeaves")
+  approvedLeaves      FacultyLeave[]       @relation("ApprovedLeaves")
+  classSections       Section[]
+  generatedVersions   TimetableVersion[]
+  resolvedConflicts   Conflict[]
+  studentEnrollments  StudentEnrollment[]
+  markedAttendance    Attendance[]         @relation("AttendanceMarker")
+  attendance          Attendance[]         @relation("StudentAttendance")
+  auditLogs           AuditLog[]
+  notifications       Notification[]
+
+  @@map("profiles")
+}
+
+model Department {
+  id          String    @id @default(uuid()) @db.Uuid
+  name        String
+  code        String    @unique
+  hodId       String?   @map("hod_id") @db.Uuid
+  description String?
+  isActive    Boolean   @default(true) @map("is_active")
+  createdAt   DateTime  @default(now()) @map("created_at")
+  updatedAt   DateTime  @updatedAt @map("updated_at")
+
+  hod      Profile?  @relation("DepartmentHOD", fields: [hodId], references: [id])
+  profiles Profile[] @relation("DepartmentProfiles")
+  programs Program[]
+  subjects Subject[]
+
+  @@map("departments")
+}
+
+model Program {
+  id               String   @id @default(uuid()) @db.Uuid
+  name             String
+  code             String   @unique
+  departmentId     String   @map("department_id") @db.Uuid
+  durationYears    Int      @default(2) @map("duration_years")
+  totalSemesters   Int      @default(4) @map("total_semesters")
+  isActive         Boolean  @default(true) @map("is_active")
+  createdAt        DateTime @default(now()) @map("created_at")
+  updatedAt        DateTime @updatedAt @map("updated_at")
+
+  department Department @relation(fields: [departmentId], references: [id])
+  sections   Section[]
+
+  @@map("programs")
+}
+
+model Section {
+  id             String   @id @default(uuid()) @db.Uuid
+  name           String
+  programId      String   @map("program_id") @db.Uuid
+  semester       Int
+  academicYear   String   @map("academic_year")
+  strength       Int      @default(60)
+  classTeacherId String?  @map("class_teacher_id") @db.Uuid
+  isActive       Boolean  @default(true) @map("is_active")
+  createdAt      DateTime @default(now()) @map("created_at")
+  updatedAt      DateTime @updatedAt @map("updated_at")
+
+  program             Program              @relation(fields: [programId], references: [id])
+  classTeacher        Profile?             @relation(fields: [classTeacherId], references: [id])
+  subjectAssignments  SubjectAssignment[]
+  timetableEntries    TimetableEntry[]
+  studentEnrollments  StudentEnrollment[]
+
+  @@unique([name, programId, semester, academicYear])
+  @@map("sections")
+}
+
+model Room {
+  id              String   @id @default(uuid()) @db.Uuid
+  name            String   @unique
+  code            String   @unique
+  capacity        Int      @default(60)
+  roomType        RoomType @default(classroom) @map("room_type")
+  building        String?
+  floor           Int?
+  hasProjector    Boolean  @default(false) @map("has_projector")
+  hasAc           Boolean  @default(false) @map("has_ac")
+  hasSmartBoard   Boolean  @default(false) @map("has_smart_board")
+  isActive        Boolean  @default(true) @map("is_active")
+  createdAt       DateTime @default(now()) @map("created_at")
+  updatedAt       DateTime @updatedAt @map("updated_at")
+
+  timetableEntries TimetableEntry[]
+
+  @@map("rooms")
+}
+
+model TimeSlot {
+  id          String   @id @default(uuid()) @db.Uuid
+  slotNumber  Int      @unique @map("slot_number")
+  label       String
+  startTime   DateTime @map("start_time") @db.Time()
+  endTime     DateTime @map("end_time") @db.Time()
+  isBreak     Boolean  @default(false) @map("is_break")
+  isActive    Boolean  @default(true) @map("is_active")
+  createdAt   DateTime @default(now()) @map("created_at")
+
+  facultyAvailability FacultyAvailability[]
+  timetableEntries    TimetableEntry[]
+
+  @@map("time_slots")
+}
+
+model Subject {
+  id           String      @id @default(uuid()) @db.Uuid
+  name         String
+  code         String      @unique
+  credits      Int         @default(3)
+  hoursPerWeek Int         @default(3) @map("hours_per_week")
+  subjectType  SubjectType @default(theory) @map("subject_type")
+  departmentId String      @map("department_id") @db.Uuid
+  semester     Int?
+  description  String?
+  isActive     Boolean     @default(true) @map("is_active")
+  createdAt    DateTime    @default(now()) @map("created_at")
+  updatedAt    DateTime    @updatedAt @map("updated_at")
+
+  department         Department          @relation(fields: [departmentId], references: [id])
+  subjectAssignments SubjectAssignment[]
+  electiveGroupSubjects ElectiveGroupSubject[]
+
+  @@map("subjects")
+}
+
+model FacultyDetail {
+  id                    String   @id @default(uuid()) @db.Uuid
+  profileId             String   @unique @map("profile_id") @db.Uuid
+  designation           String?
+  qualification         String?
+  specialization        String?
+  maxHoursPerWeek       Int      @default(18) @map("max_hours_per_week")
+  maxConsecutiveClasses Int      @default(3) @map("max_consecutive_classes")
+  createdAt             DateTime @default(now()) @map("created_at")
+  updatedAt             DateTime @updatedAt @map("updated_at")
+
+  profile Profile @relation(fields: [profileId], references: [id])
+
+  @@map("faculty_details")
+}
+
+model SubjectAssignment {
+  id           String   @id @default(uuid()) @db.Uuid
+  subjectId    String   @map("subject_id") @db.Uuid
+  facultyId    String   @map("faculty_id") @db.Uuid
+  sectionId    String   @map("section_id") @db.Uuid
+  academicYear String   @map("academic_year")
+  semester     Int
+  isActive     Boolean  @default(true) @map("is_active")
+  createdAt    DateTime @default(now()) @map("created_at")
+  updatedAt    DateTime @updatedAt @map("updated_at")
+
+  subject          Subject          @relation(fields: [subjectId], references: [id])
+  faculty          Profile          @relation(fields: [facultyId], references: [id])
+  section          Section          @relation(fields: [sectionId], references: [id])
+  timetableEntries TimetableEntry[]
+
+  @@unique([subjectId, sectionId, academicYear, semester])
+  @@map("subject_assignments")
+}
+
+model FacultyAvailability {
+  id         String    @id @default(uuid()) @db.Uuid
+  facultyId  String    @map("faculty_id") @db.Uuid
+  day        DayOfWeek
+  timeSlotId String    @map("time_slot_id") @db.Uuid
+  isAvailable Boolean  @default(true) @map("is_available")
+  reason     String?
+  createdAt  DateTime  @default(now()) @map("created_at")
+
+  faculty  Profile  @relation(fields: [facultyId], references: [id])
+  timeSlot TimeSlot @relation(fields: [timeSlotId], references: [id])
+
+  @@unique([facultyId, day, timeSlotId])
+  @@map("faculty_availability")
+}
+
+model FacultyLeave {
+  id         String      @id @default(uuid()) @db.Uuid
+  facultyId  String      @map("faculty_id") @db.Uuid
+  startDate  DateTime    @map("start_date") @db.Date
+  endDate    DateTime    @map("end_date") @db.Date
+  reason     String
+  status     LeaveStatus @default(pending)
+  approvedBy String?     @map("approved_by") @db.Uuid
+  approvedAt DateTime?   @map("approved_at")
+  createdAt  DateTime    @default(now()) @map("created_at")
+  updatedAt  DateTime    @updatedAt @map("updated_at")
+
+  faculty   Profile  @relation("FacultyLeaves", fields: [facultyId], references: [id])
+  approver  Profile? @relation("ApprovedLeaves", fields: [approvedBy], references: [id])
+
+  @@map("faculty_leaves")
+}
+
+model TimetableVersion {
+  id               String          @id @default(uuid()) @db.Uuid
+  label            String
+  academicYear     String          @map("academic_year")
+  semester         Int
+  status           TimetableStatus @default(draft)
+  generationParams Json?           @map("generation_params")
+  fitnessScore     Decimal?        @map("fitness_score") @db.Decimal(10, 4)
+  generatedBy      String?         @map("generated_by") @db.Uuid
+  generatedAt      DateTime?       @map("generated_at")
+  publishedAt      DateTime?       @map("published_at")
+  createdAt        DateTime        @default(now()) @map("created_at")
+  updatedAt        DateTime        @updatedAt @map("updated_at")
+
+  generator Profile?         @relation(fields: [generatedBy], references: [id])
+  entries   TimetableEntry[]
+  conflicts Conflict[]
+
+  @@map("timetable_versions")
+}
+
+model TimetableEntry {
+  id                  String    @id @default(uuid()) @db.Uuid
+  versionId           String    @map("version_id") @db.Uuid
+  sectionId           String    @map("section_id") @db.Uuid
+  subjectAssignmentId String    @map("subject_assignment_id") @db.Uuid
+  roomId              String    @map("room_id") @db.Uuid
+  day                 DayOfWeek
+  timeSlotId          String    @map("time_slot_id") @db.Uuid
+  isLabSession        Boolean   @default(false) @map("is_lab_session")
+  labSessionGroup     Int?      @map("lab_session_group")
+  createdAt           DateTime  @default(now()) @map("created_at")
+  updatedAt           DateTime  @updatedAt @map("updated_at")
+
+  version           TimetableVersion  @relation(fields: [versionId], references: [id])
+  section           Section           @relation(fields: [sectionId], references: [id])
+  subjectAssignment SubjectAssignment @relation(fields: [subjectAssignmentId], references: [id])
+  room              Room              @relation(fields: [roomId], references: [id])
+  timeSlot          TimeSlot          @relation(fields: [timeSlotId], references: [id])
+  conflicts1        Conflict[]        @relation("ConflictEntry1")
+  conflicts2        Conflict[]        @relation("ConflictEntry2")
+  attendance        Attendance[]
+
+  @@map("timetable_entries")
+}
+
+model Conflict {
+  id           String       @id @default(uuid()) @db.Uuid
+  versionId    String       @map("version_id") @db.Uuid
+  entry1Id     String?      @map("entry1_id") @db.Uuid
+  entry2Id     String?      @map("entry2_id") @db.Uuid
+  conflictType ConflictType @map("conflict_type")
+  description  String?
+  isResolved   Boolean      @default(false) @map("is_resolved")
+  resolvedBy   String?      @map("resolved_by") @db.Uuid
+  resolvedAt   DateTime?    @map("resolved_at")
+  createdAt    DateTime     @default(now()) @map("created_at")
+
+  version   TimetableVersion @relation(fields: [versionId], references: [id])
+  entry1    TimetableEntry?  @relation("ConflictEntry1", fields: [entry1Id], references: [id])
+  entry2    TimetableEntry?  @relation("ConflictEntry2", fields: [entry2Id], references: [id])
+  resolver  Profile?         @relation(fields: [resolvedBy], references: [id])
+
+  @@map("conflicts")
+}
+
+model ElectiveGroup {
+  id           String   @id @default(uuid()) @db.Uuid
+  name         String
+  academicYear String   @map("academic_year")
+  semester     Int
+  createdAt    DateTime @default(now()) @map("created_at")
+
+  subjects ElectiveGroupSubject[]
+
+  @@map("elective_groups")
+}
+
+model ElectiveGroupSubject {
+  id              String @id @default(uuid()) @db.Uuid
+  electiveGroupId String @map("elective_group_id") @db.Uuid
+  subjectId       String @map("subject_id") @db.Uuid
+
+  electiveGroup ElectiveGroup @relation(fields: [electiveGroupId], references: [id])
+  subject       Subject       @relation(fields: [subjectId], references: [id])
+
+  @@unique([electiveGroupId, subjectId])
+  @@map("elective_group_subjects")
+}
+
+model StudentEnrollment {
+  id           String   @id @default(uuid()) @db.Uuid
+  studentId    String   @map("student_id") @db.Uuid
+  sectionId    String   @map("section_id") @db.Uuid
+  academicYear String   @map("academic_year")
+  rollNumber   String?  @map("roll_number")
+  isActive     Boolean  @default(true) @map("is_active")
+  createdAt    DateTime @default(now()) @map("created_at")
+
+  student Profile @relation(fields: [studentId], references: [id])
+  section Section @relation(fields: [sectionId], references: [id])
+
+  @@unique([studentId, sectionId, academicYear])
+  @@map("student_enrollments")
+}
+
+model Attendance {
+  id               String   @id @default(uuid()) @db.Uuid
+  timetableEntryId String   @map("timetable_entry_id") @db.Uuid
+  studentId        String   @map("student_id") @db.Uuid
+  date             DateTime @db.Date
+  isPresent        Boolean  @default(false) @map("is_present")
+  markedBy         String?  @map("marked_by") @db.Uuid
+  markedAt         DateTime? @map("marked_at")
+  createdAt        DateTime @default(now()) @map("created_at")
+
+  timetableEntry TimetableEntry @relation(fields: [timetableEntryId], references: [id])
+  student        Profile        @relation("StudentAttendance", fields: [studentId], references: [id])
+  marker         Profile?       @relation("AttendanceMarker", fields: [markedBy], references: [id])
+
+  @@unique([timetableEntryId, studentId, date])
+  @@map("attendance")
+}
+
+model AuditLog {
+  id         String   @id @default(uuid()) @db.Uuid
+  userId     String?  @map("user_id") @db.Uuid
+  action     String
+  entityType String   @map("entity_type")
+  entityId   String?  @map("entity_id") @db.Uuid
+  oldValues  Json?    @map("old_values")
+  newValues  Json?    @map("new_values")
+  ipAddress  String?  @map("ip_address")
+  userAgent  String?  @map("user_agent")
+  createdAt  DateTime @default(now()) @map("created_at")
+
+  user Profile? @relation(fields: [userId], references: [id])
+
+  @@map("audit_logs")
+}
+
+model Notification {
+  id               String           @id @default(uuid()) @db.Uuid
+  userId           String           @map("user_id") @db.Uuid
+  title            String
+  message          String
+  notificationType NotificationType @default(info) @map("notification_type")
+  isRead           Boolean          @default(false) @map("is_read")
+  actionUrl        String?          @map("action_url")
+  createdAt        DateTime         @default(now()) @map("created_at")
+
+  user Profile @relation(fields: [userId], references: [id])
+
+  @@map("notifications")
+}
