@@ -11,7 +11,7 @@ import type { Profile } from '@/types';
 
 export default function DashboardLayout({ children }: { children: React.ReactNode }) {
   const router = useRouter();
-  const { setUser, setToken, setLoading } = useAuthStore();
+  const { user, setUser, setToken, isLoading, setLoading } = useAuthStore();
   const supabase = getSupabaseClient();
 
   useEffect(() => {
@@ -23,8 +23,8 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
           setToken(session.access_token);
           const profile = await api.getMe() as Profile;
           setUser(profile);
-        } else {
-          // Demo Mode Fallback profile
+        } else if (!user) {
+          // Demo Mode Fallback profile if no active user session
           setUser({
             id: '00000000-0000-0000-0000-000000000001',
             email: 'admin@college.edu',
@@ -35,15 +35,16 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
           });
         }
       } catch {
-        // Fallback for dev mode
-        setUser({
-          id: '00000000-0000-0000-0000-000000000001',
-          email: 'admin@college.edu',
-          full_name: 'System Admin',
-          role: 'super_admin',
-          is_active: true,
-          created_at: new Date().toISOString(),
-        });
+        if (!user) {
+          setUser({
+            id: '00000000-0000-0000-0000-000000000001',
+            email: 'admin@college.edu',
+            full_name: 'System Admin',
+            role: 'super_admin',
+            is_active: true,
+            created_at: new Date().toISOString(),
+          });
+        }
       } finally {
         setLoading(false);
       }
@@ -52,13 +53,33 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
     init();
 
     const { data: { subscription } } = supabase.auth.onAuthStateChange(async (event, session) => {
-      if (event === 'SIGNED_OUT' || !session) {
+      if (event === 'SIGNED_OUT') {
+        useAuthStore.getState().logout();
         router.replace('/login');
+      } else if (event === 'SIGNED_IN' && session) {
+        setToken(session.access_token);
+        try {
+          const profile = await api.getMe() as Profile;
+          setUser(profile);
+        } catch {
+          /* ignore */
+        }
       }
     });
 
     return () => subscription.unsubscribe();
   }, []);
+
+  if (isLoading && !user) {
+    return (
+      <div className="min-h-screen flex items-center justify-center" style={{ background: 'var(--bg-primary)' }}>
+        <div className="text-center">
+          <span className="spinner mx-auto mb-4" style={{ width: 40, height: 40 }} />
+          <p className="text-sm mt-2" style={{ color: 'var(--text-muted)' }}>Loading ATT System...</p>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="flex min-h-screen" style={{ background: 'var(--bg-primary)' }}>
