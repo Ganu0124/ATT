@@ -1,0 +1,9 @@
+id,name,code,hod_id,description,is_active,created_at,updated_at
+431ee00e-97df-4aa6-9a6e-543db7b0b27c,Computer Science & Engineering,CSE,,"Department of CSE specializing in software, algorithms, and computing systems.",true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+53a301a2-586a-4614-8d6d-c1e2847b403a,Artificial Intelligence & Machine Learning,AIML,,"Department focused on AI models, neural networks, and deep learning.",true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+2f2b85f2-f5a1-4c9e-a6a6-383f24e6c253,Data Science & Analytics,DS,,"Department dedicated to big data, data mining, and predictive modeling.",true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+dde26103-cad4-4a62-849d-713921fdf03f,Information Technology,IT,,"Department of IT systems, cloud computing, and web engineering.",true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+d2343fe2-1126-4f07-8cc7-95d22509a268,Electronics & Communication Engineering,ECE,,"Department of embedded systems, signals, and communication networks.",true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+6a75e12e-bd38-49b3-90eb-c8f96108137e,Electrical & Electronics Engineering,EEE,,"Department of power systems, electrical machines, and control systems.",true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+987ddee9-83d8-4477-b117-fe583ec1b8f6,Mechanical Engineering,MECH,,"Department of thermodynamics, robotics, and manufacturing engineering.",true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+400c3835-4441-4a4c-9a58-c6571bccd959,Civil Engineering,CIVIL,,"Department of structural engineering, infrastructure, and surveying.",true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00

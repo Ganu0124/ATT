@@ -12,6 +12,14 @@
 *.env
 **/.env
 **/.env.local
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+backups/
+*evidence.json
+*audit*.json
+*results*.json
 
 # ─── Node / Next.js ──────────────────────────────────────────
 node_modules/

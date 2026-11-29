@@ -1,0 +1,42 @@
+{
+  "Variation 1: CSP Only": {
+    "execution_time_sec": 0.09,
+    "hard_violations": 0,
+    "soft_violations": 16,
+    "fitness_score": 75.29,
+    "placed_count": 71,
+    "total_count": 71,
+    "placement_rate_pct": 100.0,
+    "notes": "Backtracks=0, Nodes=71"
+  },
+  "Variation 2: GA Only": {
+    "execution_time_sec": 1.4309,
+    "hard_violations": 145,
+    "soft_violations": 0,
+    "fitness_score": 0.0,
+    "placed_count": 71,
+    "total_count": 71,
+    "placement_rate_pct": 100.0,
+    "notes": "Generations=25, FinalDiversity=0.787"
+  },
+  "Variation 3: CSP + GA": {
+    "execution_time_sec": 1.5721,
+    "hard_violations": 0,
+    "soft_violations": 16,
+    "fitness_score": 75.29,
+    "placed_count": 71,
+    "total_count": 71,
+    "placement_rate_pct": 100.0,
+    "notes": "Generations=25, FinalDiversity=0.764"
+  },
+  "Variation 4: CSP + GA + LS": {
+    "execution_time_sec": 1.5603,
+    "hard_violations": 0,
+    "soft_violations": 15,
+    "fitness_score": 75.47,
+    "placed_count": 71,
+    "total_count": 71,
+    "placement_rate_pct": 100.0,
+    "notes": "Generations=25, FinalDiversity=0.764, LS=Enabled"
+  }
+}

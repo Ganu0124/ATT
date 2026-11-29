@@ -1,0 +1,557 @@
+[
+  {
+    "table": "admin_activity",
+    "in_sql": true,
+    "in_prisma": false,
+    "in_sqla": false,
+    "sql_col_count": 12,
+    "prisma_col_count": 0,
+    "sqla_col_count": 0,
+    "missing_in_prisma": [
+      "action",
+      "admin_email",
+      "admin_id",
+      "admin_name",
+      "adminemail",
+      "adminid",
+      "adminname",
+      "created_at",
+      "id",
+      "page",
+      "status",
+      "timestamp"
+    ],
+    "missing_in_sqla": [
+      "action",
+      "admin_email",
+      "admin_id",
+      "admin_name",
+      "adminemail",
+      "adminid",
+      "adminname",
+      "created_at",
+      "id",
+      "page",
+      "status",
+      "timestamp"
+    ],
+    "extra_in_prisma": [],
+    "extra_in_sqla": [],
+    "foreign_keys": [
+      {
+        "column": "admin_id",
+        "target_table": "profiles",
+        "target_col": "id"
+      }
+    ]
+  },
+  {
+    "table": "attendance",
+    "in_sql": true,
+    "in_prisma": true,
+    "in_sqla": true,
+    "sql_col_count": 8,
+    "prisma_col_count": 8,
+    "sqla_col_count": 8,
+    "missing_in_prisma": [],
+    "missing_in_sqla": [],
+    "extra_in_prisma": [],
+    "extra_in_sqla": [],
+    "foreign_keys": [
+      {
+        "column": "timetable_entry_id",
+        "target_table": "timetable_entries",
+        "target_col": "id"
+      },
+      {
+        "column": "student_id",
+        "target_table": "profiles",
+        "target_col": "id"
+      },
+      {
+        "column": "marked_by",
+        "target_table": "profiles",
+        "target_col": "id"
+      }
+    ]
+  },
+  {
+    "table": "audit_logs",
+    "in_sql": true,
+    "in_prisma": true,
+    "in_sqla": true,
+    "sql_col_count": 10,
+    "prisma_col_count": 10,
+    "sqla_col_count": 10,
+    "missing_in_prisma": [],
+    "missing_in_sqla": [],
+    "extra_in_prisma": [],
+    "extra_in_sqla": [],
+    "foreign_keys": [
+      {
+        "column": "user_id",
+        "target_table": "profiles",
+        "target_col": "id"
+      }
+    ]
+  },
+  {
+    "table": "conflicts",
+    "in_sql": true,
+    "in_prisma": true,
+    "in_sqla": true,
+    "sql_col_count": 10,
+    "prisma_col_count": 9,
+    "sqla_col_count": 10,
+    "missing_in_prisma": [
+      "description"
+    ],
+    "missing_in_sqla": [],
+    "extra_in_prisma": [],
+    "extra_in_sqla": [],
+    "foreign_keys": [
+      {
+        "column": "version_id",
+        "target_table": "timetable_versions",
+        "target_col": "id"
+      },
+      {
+        "column": "entry1_id",
+        "target_table": "timetable_entries",
+        "target_col": "id"
+      },
+      {
+        "column": "entry2_id",
+        "target_table": "timetable_entries",
+        "target_col": "id"
+      },
+      {
+        "column": "resolved_by",
+        "target_table": "profiles",
+        "target_col": "id"
+      }
+    ]
+  },
+  {
+    "table": "departments",
+    "in_sql": true,
+    "in_prisma": true,
+    "in_sqla": true,
+    "sql_col_count": 8,
+    "prisma_col_count": 7,
+    "sqla_col_count": 8,
+    "missing_in_prisma": [
+      "description"
+    ],
+    "missing_in_sqla": [],
+    "extra_in_prisma": [],
+    "extra_in_sqla": [],
+    "foreign_keys": [
+      {
+        "column": "hod_id",
+        "target_table": "profiles",
+        "target_col": "id"
+      }
+    ]
+  },
+  {
+    "table": "elective_group_subjects",
+    "in_sql": true,
+    "in_prisma": true,
+    "in_sqla": false,
+    "sql_col_count": 3,
+    "prisma_col_count": 3,
+    "sqla_col_count": 0,
+    "missing_in_prisma": [],
+    "missing_in_sqla": [
+      "elective_group_id",
+      "id",
+      "subject_id"
+    ],
+    "extra_in_prisma": [],
+    "extra_in_sqla": [],
+    "foreign_keys": [
+      {
+        "column": "elective_group_id",
+        "target_table": "elective_groups",
+        "target_col": "id"
+      },
+      {
+        "column": "subject_id",
+        "target_table": "subjects",
+        "target_col": "id"
+      }
+    ]
+  },
+  {
+    "table": "elective_groups",
+    "in_sql": true,
+    "in_prisma": true,
+    "in_sqla": false,
+    "sql_col_count": 5,
+    "prisma_col_count": 5,
+    "sqla_col_count": 0,
+    "missing_in_prisma": [],
+    "missing_in_sqla": [
+      "academic_year",
+      "created_at",
+      "id",
+      "name",
+      "semester"
+    ],
+    "extra_in_prisma": [],
+    "extra_in_sqla": [],
+    "foreign_keys": []
+  },
+  {
+    "table": "faculty_availability",
+    "in_sql": true,
+    "in_prisma": true,
+    "in_sqla": true,
+    "sql_col_count": 7,
+    "prisma_col_count": 6,
+    "sqla_col_count": 7,
+    "missing_in_prisma": [
+      "reason"
+    ],
+    "missing_in_sqla": [],
+    "extra_in_prisma": [],
+    "extra_in_sqla": [],
+    "foreign_keys": [
+      {
+        "column": "faculty_id",
+        "target_table": "profiles",
+        "target_col": "id"
+      },
+      {
+        "column": "time_slot_id",
+        "target_table": "time_slots",
+        "target_col": "id"
+      }
+    ]
+  },
+  {
+    "table": "faculty_details",
+    "in_sql": true,
+    "in_prisma": true,
+    "in_sqla": true,
+    "sql_col_count": 9,
+    "prisma_col_count": 6,
+    "sqla_col_count": 9,
+    "missing_in_prisma": [
+      "designation",
+      "qualification",
+      "specialization"
+    ],
+    "missing_in_sqla": [],
+    "extra_in_prisma": [],
+    "extra_in_sqla": [],
+    "foreign_keys": [
+      {
+        "column": "profile_id",
+        "target_table": "profiles",
+        "target_col": "id"
+      }
+    ]
+  },
+  {
+    "table": "faculty_leaves",
+    "in_sql": true,
+    "in_prisma": true,
+    "in_sqla": true,
+    "sql_col_count": 10,
+    "prisma_col_count": 10,
+    "sqla_col_count": 10,
+    "missing_in_prisma": [],
+    "missing_in_sqla": [],
+    "extra_in_prisma": [],
+    "extra_in_sqla": [],
+    "foreign_keys": [
+      {
+        "column": "faculty_id",
+        "target_table": "profiles",
+        "target_col": "id"
+      },
+      {
+        "column": "approved_by",
+        "target_table": "profiles",
+        "target_col": "id"
+      }
+    ]
+  },
+  {
+    "table": "notifications",
+    "in_sql": true,
+    "in_prisma": true,
+    "in_sqla": true,
+    "sql_col_count": 8,
+    "prisma_col_count": 8,
+    "sqla_col_count": 8,
+    "missing_in_prisma": [],
+    "missing_in_sqla": [],
+    "extra_in_prisma": [],
+    "extra_in_sqla": [],
+    "foreign_keys": [
+      {
+        "column": "user_id",
+        "target_table": "profiles",
+        "target_col": "id"
+      }
+    ]
+  },
+  {
+    "table": "profiles",
+    "in_sql": true,
+    "in_prisma": true,
+    "in_sqla": true,
+    "sql_col_count": 20,
+    "prisma_col_count": 10,
+    "sqla_col_count": 11,
+    "missing_in_prisma": [
+      "account_status",
+      "accountstatus",
+      "createdat",
+      "last_login",
+      "lastlogin",
+      "login_count",
+      "logincount",
+      "name",
+      "phone",
+      "userid"
+    ],
+    "missing_in_sqla": [
+      "account_status",
+      "accountstatus",
+      "createdat",
+      "last_login",
+      "lastlogin",
+      "login_count",
+      "logincount",
+      "name",
+      "userid"
+    ],
+    "extra_in_prisma": [],
+    "extra_in_sqla": [],
+    "foreign_keys": [
+      {
+        "column": "department_id",
+        "target_table": "departments",
+        "target_col": "id"
+      }
+    ]
+  },
+  {
+    "table": "programs",
+    "in_sql": true,
+    "in_prisma": true,
+    "in_sqla": true,
+    "sql_col_count": 9,
+    "prisma_col_count": 9,
+    "sqla_col_count": 9,
+    "missing_in_prisma": [],
+    "missing_in_sqla": [],
+    "extra_in_prisma": [],
+    "extra_in_sqla": [],
+    "foreign_keys": [
+      {
+        "column": "department_id",
+        "target_table": "departments",
+        "target_col": "id"
+      }
+    ]
+  },
+  {
+    "table": "rooms",
+    "in_sql": true,
+    "in_prisma": true,
+    "in_sqla": true,
+    "sql_col_count": 13,
+    "prisma_col_count": 11,
+    "sqla_col_count": 13,
+    "missing_in_prisma": [
+      "building",
+      "floor"
+    ],
+    "missing_in_sqla": [],
+    "extra_in_prisma": [],
+    "extra_in_sqla": [],
+    "foreign_keys": []
+  },
+  {
+    "table": "sections",
+    "in_sql": true,
+    "in_prisma": true,
+    "in_sqla": true,
+    "sql_col_count": 10,
+    "prisma_col_count": 10,
+    "sqla_col_count": 10,
+    "missing_in_prisma": [],
+    "missing_in_sqla": [],
+    "extra_in_prisma": [],
+    "extra_in_sqla": [],
+    "foreign_keys": [
+      {
+        "column": "program_id",
+        "target_table": "programs",
+        "target_col": "id"
+      },
+      {
+        "column": "class_teacher_id",
+        "target_table": "profiles",
+        "target_col": "id"
+      }
+    ]
+  },
+  {
+    "table": "student_enrollments",
+    "in_sql": true,
+    "in_prisma": true,
+    "in_sqla": true,
+    "sql_col_count": 7,
+    "prisma_col_count": 7,
+    "sqla_col_count": 7,
+    "missing_in_prisma": [],
+    "missing_in_sqla": [],
+    "extra_in_prisma": [],
+    "extra_in_sqla": [],
+    "foreign_keys": [
+      {
+        "column": "student_id",
+        "target_table": "profiles",
+        "target_col": "id"
+      },
+      {
+        "column": "section_id",
+        "target_table": "sections",
+        "target_col": "id"
+      }
+    ]
+  },
+  {
+    "table": "subject_assignments",
+    "in_sql": true,
+    "in_prisma": true,
+    "in_sqla": true,
+    "sql_col_count": 9,
+    "prisma_col_count": 9,
+    "sqla_col_count": 9,
+    "missing_in_prisma": [],
+    "missing_in_sqla": [],
+    "extra_in_prisma": [],
+    "extra_in_sqla": [],
+    "foreign_keys": [
+      {
+        "column": "subject_id",
+        "target_table": "subjects",
+        "target_col": "id"
+      },
+      {
+        "column": "faculty_id",
+        "target_table": "profiles",
+        "target_col": "id"
+      },
+      {
+        "column": "section_id",
+        "target_table": "sections",
+        "target_col": "id"
+      }
+    ]
+  },
+  {
+    "table": "subjects",
+    "in_sql": true,
+    "in_prisma": true,
+    "in_sqla": true,
+    "sql_col_count": 12,
+    "prisma_col_count": 10,
+    "sqla_col_count": 12,
+    "missing_in_prisma": [
+      "description",
+      "semester"
+    ],
+    "missing_in_sqla": [],
+    "extra_in_prisma": [],
+    "extra_in_sqla": [],
+    "foreign_keys": [
+      {
+        "column": "department_id",
+        "target_table": "departments",
+        "target_col": "id"
+      }
+    ]
+  },
+  {
+    "table": "time_slots",
+    "in_sql": true,
+    "in_prisma": true,
+    "in_sqla": true,
+    "sql_col_count": 8,
+    "prisma_col_count": 8,
+    "sqla_col_count": 8,
+    "missing_in_prisma": [],
+    "missing_in_sqla": [],
+    "extra_in_prisma": [],
+    "extra_in_sqla": [],
+    "foreign_keys": []
+  },
+  {
+    "table": "timetable_entries",
+    "in_sql": true,
+    "in_prisma": true,
+    "in_sqla": true,
+    "sql_col_count": 11,
+    "prisma_col_count": 11,
+    "sqla_col_count": 11,
+    "missing_in_prisma": [],
+    "missing_in_sqla": [],
+    "extra_in_prisma": [],
+    "extra_in_sqla": [],
+    "foreign_keys": [
+      {
+        "column": "version_id",
+        "target_table": "timetable_versions",
+        "target_col": "id"
+      },
+      {
+        "column": "section_id",
+        "target_table": "sections",
+        "target_col": "id"
+      },
+      {
+        "column": "subject_assignment_id",
+        "target_table": "subject_assignments",
+        "target_col": "id"
+      },
+      {
+        "column": "room_id",
+        "target_table": "rooms",
+        "target_col": "id"
+      },
+      {
+        "column": "time_slot_id",
+        "target_table": "time_slots",
+        "target_col": "id"
+      }
+    ]
+  },
+  {
+    "table": "timetable_versions",
+    "in_sql": true,
+    "in_prisma": true,
+    "in_sqla": true,
+    "sql_col_count": 12,
+    "prisma_col_count": 12,
+    "sqla_col_count": 12,
+    "missing_in_prisma": [],
+    "missing_in_sqla": [],
+    "extra_in_prisma": [],
+    "extra_in_sqla": [],
+    "foreign_keys": [
+      {
+        "column": "generated_by",
+        "target_table": "profiles",
+        "target_col": "id"
+      }
+    ]
+  }
+]

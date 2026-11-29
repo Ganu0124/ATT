@@ -1,0 +1,10 @@
+source_id,name,url,type,verified_date
+SRC_001,Amrita Mysuru Official Portal,https://www.amrita.edu/campus/mysuru/,Official Campus Website,2026-08-19
+SRC_002,Amrita Faculty Directory,https://www.amrita.edu/faculty/,Official Faculty Profiles,2026-08-19
+SRC_003,Amrita School of Computing,https://www.amrita.edu/school/computing/,Official School Portal,2026-08-19
+SRC_004,"Amrita School of Arts, Humanities & Commerce",https://www.amrita.edu/school/arts-humanities-commerce/,Official School Portal,2026-08-19
+SRC_005,Amrita School of Physical Sciences,https://www.amrita.edu/school/physical-sciences/,Official School Portal,2026-08-19
+SRC_006,Amrita School of Business,https://www.amrita.edu/school/business/,Official School Portal,2026-08-19
+SRC_007,Amrita Curriculum Repository,https://www.amrita.edu/curriculum/,Academic Regulations & Syllabus,2026-08-19
+SRC_008,Amrita Mysuru Infrastructure & Facilities,https://www.amrita.edu/campus/mysuru/facilities/,Official Infrastructure Information,2026-08-19
+SRC_009,Synthetic Test Data Generator,INTERNAL_ATT_STRESS_TEST,Generated Benchmarking Data,2026-08-19

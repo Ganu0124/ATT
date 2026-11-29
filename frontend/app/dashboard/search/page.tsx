@@ -35,7 +35,7 @@ function WeeklyTimetable({ timetable, daySlots }: { timetable: Record<string, Ti
           {Array.from(new Set(
             Object.values(timetable).flatMap((entries) => entries.map((e) => `${e.slot_number || 0}::${e.slot_label}::${e.start_time}::${e.end_time}`))
           )).sort((a, b) => Number(a.split('::')[0]) - Number(b.split('::')[0])).map((slotStr) => {
-            const [, label, start, end] = slotStr.split('::');
+            const [, label, start] = slotStr.split('::');
             return (
               <tr key={slotStr}>
                 <td style={{ padding: '4px 8px', fontSize: '0.65rem', color: 'var(--text-muted)', verticalAlign: 'middle', whiteSpace: 'nowrap' }}>
@@ -137,7 +137,7 @@ function SearchContent() {
   const initialQuery = searchParams.get('q') || '';
   const [query, setQuery] = useState(initialQuery);
   const [results, setResults] = useState<SearchResult | null>(null);
-  const [loading, setLoading] = useState(false);
+  const [loading, setLoading] = useState(() => Boolean(initialQuery));
   const [typed, setTyped] = useState(initialQuery);
 
   const doSearch = useCallback(async (q: string) => {
@@ -152,13 +152,23 @@ function SearchContent() {
   }, []);
 
   useEffect(() => {
-    if (initialQuery) doSearch(initialQuery);
+    if (!initialQuery) return;
+    let active = true;
+    api.search(initialQuery)
+      .then((data) => {
+        if (active) setResults(data as SearchResult);
+      })
+      .catch(() => {})
+      .finally(() => {
+        if (active) setLoading(false);
+      });
+    return () => { active = false; };
   }, [initialQuery]);
 
   useEffect(() => {
     const timer = setTimeout(() => { if (typed !== query) { setQuery(typed); doSearch(typed); } }, 400);
     return () => clearTimeout(timer);
-  }, [typed]);
+  }, [typed, query, doSearch]);
 
   return (
     <div className="max-w-4xl mx-auto space-y-6">

@@ -1,0 +1,11 @@
+case_id,scenario,hard_violations,soft_penalties,raw_score,normalized_fitness_pct,expected_rank,selection_probability
+GA_FIT_001,Perfect Timetable (Zero Violations),0,12,988.0,98.8,1,0.45
+GA_FIT_002,One Faculty Conflict,1,15,-15.0,0.0,5,0.01
+GA_FIT_003,Multiple Faculty Conflicts (3 Clashes),3,20,-2020.0,0.0,8,0.0
+GA_FIT_004,Room Double Booking Clash,1,10,-10.0,0.0,6,0.01
+GA_FIT_005,Section Double Booking Clash,1,8,-8.0,0.0,7,0.01
+GA_FIT_006,Room Capacity Violation (Overcrowded),2,14,-1014.0,0.0,9,0.0
+GA_FIT_007,Faculty Unavailability Violation,1,18,-18.0,0.0,4,0.02
+GA_FIT_008,Lab Mismatch in General Classroom,1,25,-25.0,0.0,3,0.02
+GA_FIT_009,Multiple Simultaneous Violations (5 Hard),5,50,-4050.0,0.0,10,0.0
+GA_FIT_010,Near-Perfect Timetable (Optimal Spread),0,24,976.0,97.6,2,0.38

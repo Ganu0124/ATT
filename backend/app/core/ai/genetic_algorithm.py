@@ -2,12 +2,13 @@
 AI Timetable Generator — Genetic Algorithm
 
 Optimizes the CSP-generated timetable using a Genetic Algorithm.
-Fitness function considers both hard and soft constraints.
+Fitness function considers both hard and soft constraints, including
+strict 2-hour continuous laboratory session alignment.
 """
 import random
 import copy
 import logging
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from typing import List, Dict, Tuple, Optional
 from app.core.ai.csp_solver import Assignment
 
@@ -50,8 +51,6 @@ class FitnessEvaluator:
         room_day_slot: Dict[Tuple[str, str, str], int] = {}  # (room, day, slot) -> count
         section_day_slot: Dict[Tuple[str, str, str], int] = {}
 
-        slot_order: Dict[str, int] = {}  # slot_id -> order index
-
         for g in genes:
             if g.day is None or g.slot_id is None or g.room_id is None:
                 score -= self.HARD_PENALTY  # Unplaced = big penalty
@@ -90,9 +89,32 @@ class FitnessEvaluator:
             if count > 1:
                 score -= self.HARD_PENALTY * (count - 1)
 
+        # H4: Lab 2-Hour Continuous Session Constraint
+        # Group labs by section + subject + lab_block_id
+        lab_genes_by_block: Dict[str, List[Assignment]] = {}
+        for g in genes:
+            if g.is_lab and g.day and g.slot_id:
+                block_key = g.lab_block_id or f"{g.section_id}_{g.subject_id}_{g.day}"
+                if block_key not in lab_genes_by_block:
+                    lab_genes_by_block[block_key] = []
+                lab_genes_by_block[block_key].append(g)
+
+        for block_key, lab_list in lab_genes_by_block.items():
+            if len(lab_list) >= 2:
+                # Verify they are on same day, same room, and have adjacent slot IDs
+                same_day = len({l.day for l in lab_list}) == 1
+                same_room = len({l.room_id for l in lab_list}) == 1
+                if same_day and same_room:
+                    score += 5.0  # Bonus for satisfying continuous 2-hour lab
+                else:
+                    score -= self.HARD_PENALTY * 0.5  # Broken lab continuity penalty
+            elif len(lab_list) == 1:
+                # Isolated 1-hour lab session penalty
+                score -= 50.0
+
         # ─── Soft Constraint Checks ─────────────────────────────────
 
-        # S1: Max consecutive classes per faculty
+        # S1: Max consecutive non-lab classes per faculty
         for fds_key, slot_indices in faculty_day_slots.items():
             if len(slot_indices) > 1:
                 sorted_slots = sorted(slot_indices)
@@ -107,7 +129,7 @@ class FitnessEvaluator:
                 if max_run > 3:
                     score -= self.SOFT_PENALTY * (max_run - 3)
 
-        # S2: Faculty workload balance (prefer even distribution)
+        # S2: Faculty workload balance
         faculty_weekly_hours: Dict[str, int] = {}
         for g in genes:
             if g.day and g.slot_id:
@@ -125,29 +147,13 @@ class FitnessEvaluator:
                 if day_slots and g.slot_id not in day_slots:
                     score -= self.SOFT_PENALTY
 
-        # S4: At least one free period per day for faculty (bonus)
-        for (faculty_id, day), slot_list in faculty_day_slots.items():
-            active_slots = len(slot_list)
-            total_non_break_slots = 8  # approximate
-            if active_slots < total_non_break_slots:
-                score += 2.0  # Bonus for having free periods
-
-        # S5: Labs should be in consecutive slots
-        lab_assignments = [g for g in genes if g.subject_type == "laboratory" and g.day and g.slot_id]
-        for lab in lab_assignments:
-            # Check that a consecutive slot is also occupied by same lab
-            # This is a simplified check
-            score += 1.0  # Placeholder for lab continuity bonus
-
         return max(score, 0.0)
 
 
 class GeneticAlgorithm:
     """
     Genetic Algorithm for timetable optimization.
-    
-    Takes an initial population (from CSP) and evolves it
-    over multiple generations to maximize fitness.
+    Maintains 2-hour continuous laboratory blocks during mutation and crossover.
     """
 
     def __init__(
@@ -186,13 +192,12 @@ class GeneticAlgorithm:
         self.faculty_availability = faculty_availability
         self.faculty_max_hours = faculty_max_hours
         self.section_strengths = section_strengths
+        self.slot_index = {s["id"]: i for i, s in enumerate(self.time_slots)}
 
         logger.info(f"GA: Initializing population of {self.population_size}...")
 
-        # Initialize population by shuffling initial assignments
         population = self._initialize_population(initial_assignments)
 
-        # Evaluate initial population
         for chromo in population:
             chromo.fitness = self.evaluator.evaluate(
                 chromo, faculty_max_hours, faculty_availability, section_strengths, rooms
@@ -202,10 +207,8 @@ class GeneticAlgorithm:
         logger.info(f"GA: Initial best fitness = {best.fitness:.2f}")
 
         for gen in range(self.generations):
-            # Selection
             selected = self._tournament_selection(population)
 
-            # Crossover
             offspring = []
             for i in range(0, len(selected) - 1, 2):
                 if random.random() < self.crossover_rate:
@@ -214,18 +217,15 @@ class GeneticAlgorithm:
                     child1, child2 = selected[i].copy(), selected[i + 1].copy()
                 offspring.extend([child1, child2])
 
-            # Mutation
             for chromo in offspring:
                 if random.random() < self.mutation_rate:
                     self._mutate(chromo)
 
-            # Evaluate offspring
             for chromo in offspring:
                 chromo.fitness = self.evaluator.evaluate(
                     chromo, faculty_max_hours, faculty_availability, section_strengths, rooms
                 )
 
-            # Elitism + next generation
             population.sort(key=lambda c: c.fitness, reverse=True)
             next_gen = population[: self.elite_size] + offspring
             next_gen.sort(key=lambda c: c.fitness, reverse=True)
@@ -244,32 +244,51 @@ class GeneticAlgorithm:
         return best.genes, best.fitness
 
     def _initialize_population(self, base: List[Assignment]) -> List[Chromosome]:
-        """Create initial population by shuffling the base assignment"""
+        """Create initial population by shuffling base assignments while respecting 2-hour lab continuity"""
         population = [Chromosome(genes=copy.deepcopy(base))]
         days = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday"]
 
         for _ in range(self.population_size - 1):
             shuffled = copy.deepcopy(base)
-            for gene in shuffled:
+            lab_moved_blocks = set()
+
+            for idx, gene in enumerate(shuffled):
                 if gene.day and gene.slot_id and random.random() < 0.3:
-                    # Randomly reassign a subset
-                    gene.day = random.choice(days)
-                    if self.time_slots:
-                        slot = random.choice(self.time_slots)
-                        gene.slot_id = slot["id"]
-                    suitable_rooms = [
-                        r for r in self.rooms
-                        if (gene.subject_type == "laboratory" and r.get("room_type") == "laboratory")
-                        or (gene.subject_type != "laboratory" and r.get("room_type") in ("classroom", "seminar_hall"))
-                    ]
-                    if suitable_rooms:
-                        gene.room_id = random.choice(suitable_rooms)["id"]
+                    if gene.is_lab and gene.lab_block_id:
+                        if gene.lab_block_id in lab_moved_blocks:
+                            continue
+                        lab_moved_blocks.add(gene.lab_block_id)
+                        # Pick a new day and consecutive slot pair
+                        target_day = random.choice(days)
+                        if len(self.time_slots) >= 2:
+                            first_slot_idx = random.randint(0, len(self.time_slots) - 2)
+                            lab_rooms = [r for r in self.rooms if r.get("room_type") == "laboratory"]
+                            chosen_room = random.choice(lab_rooms)["id"] if lab_rooms else gene.room_id
+
+                            # Update all genes belonging to this lab block
+                            for g in shuffled:
+                                if g.lab_block_id == gene.lab_block_id:
+                                    g.day = target_day
+                                    g.room_id = chosen_room
+                                    offset = getattr(g, 'lab_slot_offset', 0)
+                                    g.slot_id = self.time_slots[first_slot_idx + offset]["id"]
+                    else:
+                        gene.day = random.choice(days)
+                        if self.time_slots:
+                            slot = random.choice(self.time_slots)
+                            gene.slot_id = slot["id"]
+                        suitable_rooms = [
+                            r for r in self.rooms
+                            if r.get("room_type") in ("classroom", "seminar_hall", "auditorium")
+                        ]
+                        if suitable_rooms:
+                            gene.room_id = random.choice(suitable_rooms)["id"]
+
             population.append(Chromosome(genes=shuffled))
 
         return population
 
     def _tournament_selection(self, population: List[Chromosome]) -> List[Chromosome]:
-        """Tournament selection"""
         selected = []
         for _ in range(len(population)):
             tournament = random.sample(population, min(self.tournament_size, len(population)))
@@ -280,7 +299,6 @@ class GeneticAlgorithm:
     def _crossover(
         self, parent1: Chromosome, parent2: Chromosome
     ) -> Tuple[Chromosome, Chromosome]:
-        """Single-point crossover"""
         if not parent1.genes:
             return parent1.copy(), parent2.copy()
 
@@ -290,7 +308,7 @@ class GeneticAlgorithm:
         return Chromosome(genes=child1_genes), Chromosome(genes=child2_genes)
 
     def _mutate(self, chromosome: Chromosome) -> None:
-        """Random mutation — swap two genes' time slots"""
+        """Random mutation — swaps two slots while keeping 2-hour continuous lab blocks intact"""
         genes = chromosome.genes
         if len(genes) < 2:
             return
@@ -298,10 +316,20 @@ class GeneticAlgorithm:
         idx1, idx2 = random.sample(range(len(genes)), 2)
         g1, g2 = genes[idx1], genes[idx2]
 
-        # Swap day+slot
-        g1.day, g2.day = g2.day, g1.day
-        g1.slot_id, g2.slot_id = g2.slot_id, g1.slot_id
-
-        # Also try swapping rooms
-        if random.random() < 0.3:
-            g1.room_id, g2.room_id = g2.room_id, g1.room_id
+        # For non-lab genes, swap directly
+        if not g1.is_lab and not g2.is_lab:
+            g1.day, g2.day = g2.day, g1.day
+            g1.slot_id, g2.slot_id = g2.slot_id, g1.slot_id
+            if random.random() < 0.3:
+                g1.room_id, g2.room_id = g2.room_id, g1.room_id
+        elif g1.is_lab and g1.lab_block_id:
+            # Shift entire 2-hour lab block to a new day / slot
+            days = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday"]
+            new_day = random.choice(days)
+            if len(self.time_slots) >= 2:
+                new_start_idx = random.randint(0, len(self.time_slots) - 2)
+                for g in genes:
+                    if g.lab_block_id == g1.lab_block_id:
+                        g.day = new_day
+                        offset = getattr(g, 'lab_slot_offset', 0)
+                        g.slot_id = self.time_slots[new_start_idx + offset]["id"]

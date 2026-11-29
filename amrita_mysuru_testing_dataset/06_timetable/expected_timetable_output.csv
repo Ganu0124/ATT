@@ -1,0 +1,193 @@
+entry_id,faculty,subject,section,room,day,slot,fitness_score,hard_constraint_violations,soft_constraint_penalty
+ENT_OUT_000001,Dr. Shekar Babu,Computer Fundamentals and Digital Electronics,BCA-Sem1-A,Classroom 1,Monday,TS_01,96.5,0,3.5
+ENT_OUT_000002,Dr. Rekha Bhat,Communicative English,BCA-Sem1-A,Classroom 1,Monday,TS_02,96.5,0,3.5
+ENT_OUT_000003,Dr. G. Ravindranath,Discrete Mathematics,BCA-Sem1-A,Classroom 1,Monday,TS_03,96.5,0,3.5
+ENT_OUT_000004,Meghana A. R.,Problem Solving & C Programming,BCA-Sem1-A,Classroom 1,Monday,TS_05,96.5,0,3.5
+ENT_OUT_000005,Dr. Pradeep Kumar Sahu,C Programming Lab,BCA-Sem1-A,Laboratory 5,Tuesday,TS_01,96.5,0,3.5
+ENT_OUT_000006,Dr. G. Ravindranath,Digital Electronics Lab,BCA-Sem1-A,Laboratory 5,Tuesday,TS_02,96.5,0,3.5
+ENT_OUT_000007,Dr. Manohar N.,Big Data Lab,BCA-Sem1-A,Laboratory 5,Tuesday,TS_03,96.5,0,3.5
+ENT_OUT_000008,Dr. Manohar N.,Cryptography,BCA-Sem1-A,Classroom 1,Tuesday,TS_05,96.5,0,3.5
+ENT_OUT_000009,Divyashree D. P.,Machine Learning,BCA-Sem1-A,Classroom 1,Wednesday,TS_01,96.5,0,3.5
+ENT_OUT_000010,Nandini Rao,Operations Management,BCA-Sem1-A,Classroom 1,Wednesday,TS_02,96.5,0,3.5
+ENT_OUT_000011,Dr. Shekar Babu,Computer Fundamentals and Digital Electronics,BCA-Sem1-A,Classroom 1,Wednesday,TS_03,96.5,0,3.5
+ENT_OUT_000012,Dr. Rekha Bhat,Communicative English,BCA-Sem1-A,Classroom 1,Wednesday,TS_05,96.5,0,3.5
+ENT_OUT_000013,Dr. G. Ravindranath,Discrete Mathematics,BCA-Sem1-A,Classroom 1,Thursday,TS_01,96.5,0,3.5
+ENT_OUT_000014,Meghana A. R.,Problem Solving & C Programming,BCA-Sem1-A,Classroom 1,Thursday,TS_02,96.5,0,3.5
+ENT_OUT_000015,Dr. Pradeep Kumar Sahu,C Programming Lab,BCA-Sem1-A,Laboratory 5,Thursday,TS_03,96.5,0,3.5
+ENT_OUT_000016,Dr. G. Ravindranath,Digital Electronics Lab,BCA-Sem1-A,Laboratory 5,Thursday,TS_05,96.5,0,3.5
+ENT_OUT_000017,Dr. Manohar N.,Big Data Lab,BCA-Sem1-A,Laboratory 5,Friday,TS_01,96.5,0,3.5
+ENT_OUT_000018,Dr. Manohar N.,Cryptography,BCA-Sem1-A,Classroom 1,Friday,TS_02,96.5,0,3.5
+ENT_OUT_000019,Divyashree D. P.,Machine Learning,BCA-Sem1-A,Classroom 1,Friday,TS_03,96.5,0,3.5
+ENT_OUT_000020,Nandini Rao,Operations Management,BCA-Sem1-A,Classroom 1,Friday,TS_05,96.5,0,3.5
+ENT_OUT_000021,Dr. Shekar Babu,Computer Fundamentals and Digital Electronics,BCA-Sem1-A,Classroom 1,Saturday,TS_01,96.5,0,3.5
+ENT_OUT_000022,Dr. Rekha Bhat,Communicative English,BCA-Sem1-A,Classroom 1,Saturday,TS_02,96.5,0,3.5
+ENT_OUT_000023,Dr. G. Ravindranath,Discrete Mathematics,BCA-Sem1-A,Classroom 1,Saturday,TS_03,96.5,0,3.5
+ENT_OUT_000024,Meghana A. R.,Problem Solving & C Programming,BCA-Sem1-A,Classroom 1,Saturday,TS_05,96.5,0,3.5
+ENT_OUT_000025,Dr. Shekar Babu,Computer Fundamentals and Digital Electronics,BCA-Sem1-B,Classroom 1,Monday,TS_01,96.5,0,3.5
+ENT_OUT_000026,Dr. Rekha Bhat,Communicative English,BCA-Sem1-B,Classroom 1,Monday,TS_02,96.5,0,3.5
+ENT_OUT_000027,Dr. G. Ravindranath,Discrete Mathematics,BCA-Sem1-B,Classroom 1,Monday,TS_03,96.5,0,3.5
+ENT_OUT_000028,Meghana A. R.,Problem Solving & C Programming,BCA-Sem1-B,Classroom 1,Monday,TS_05,96.5,0,3.5
+ENT_OUT_000029,Dr. Pradeep Kumar Sahu,C Programming Lab,BCA-Sem1-B,Laboratory 5,Tuesday,TS_01,96.5,0,3.5
+ENT_OUT_000030,Dr. G. Ravindranath,Digital Electronics Lab,BCA-Sem1-B,Laboratory 5,Tuesday,TS_02,96.5,0,3.5
+ENT_OUT_000031,Dr. Manohar N.,Big Data Lab,BCA-Sem1-B,Laboratory 5,Tuesday,TS_03,96.5,0,3.5
+ENT_OUT_000032,Dr. Manohar N.,Cryptography,BCA-Sem1-B,Classroom 1,Tuesday,TS_05,96.5,0,3.5
+ENT_OUT_000033,Divyashree D. P.,Machine Learning,BCA-Sem1-B,Classroom 1,Wednesday,TS_01,96.5,0,3.5
+ENT_OUT_000034,Nandini Rao,Operations Management,BCA-Sem1-B,Classroom 1,Wednesday,TS_02,96.5,0,3.5
+ENT_OUT_000035,Dr. Shekar Babu,Computer Fundamentals and Digital Electronics,BCA-Sem1-B,Classroom 1,Wednesday,TS_03,96.5,0,3.5
+ENT_OUT_000036,Dr. Rekha Bhat,Communicative English,BCA-Sem1-B,Classroom 1,Wednesday,TS_05,96.5,0,3.5
+ENT_OUT_000037,Dr. G. Ravindranath,Discrete Mathematics,BCA-Sem1-B,Classroom 1,Thursday,TS_01,96.5,0,3.5
+ENT_OUT_000038,Meghana A. R.,Problem Solving & C Programming,BCA-Sem1-B,Classroom 1,Thursday,TS_02,96.5,0,3.5
+ENT_OUT_000039,Dr. Pradeep Kumar Sahu,C Programming Lab,BCA-Sem1-B,Laboratory 5,Thursday,TS_03,96.5,0,3.5
+ENT_OUT_000040,Dr. G. Ravindranath,Digital Electronics Lab,BCA-Sem1-B,Laboratory 5,Thursday,TS_05,96.5,0,3.5
+ENT_OUT_000041,Dr. Manohar N.,Big Data Lab,BCA-Sem1-B,Laboratory 5,Friday,TS_01,96.5,0,3.5
+ENT_OUT_000042,Dr. Manohar N.,Cryptography,BCA-Sem1-B,Classroom 1,Friday,TS_02,96.5,0,3.5
+ENT_OUT_000043,Divyashree D. P.,Machine Learning,BCA-Sem1-B,Classroom 1,Friday,TS_03,96.5,0,3.5
+ENT_OUT_000044,Nandini Rao,Operations Management,BCA-Sem1-B,Classroom 1,Friday,TS_05,96.5,0,3.5
+ENT_OUT_000045,Dr. Shekar Babu,Computer Fundamentals and Digital Electronics,BCA-Sem1-B,Classroom 1,Saturday,TS_01,96.5,0,3.5
+ENT_OUT_000046,Dr. Rekha Bhat,Communicative English,BCA-Sem1-B,Classroom 1,Saturday,TS_02,96.5,0,3.5
+ENT_OUT_000047,Dr. G. Ravindranath,Discrete Mathematics,BCA-Sem1-B,Classroom 1,Saturday,TS_03,96.5,0,3.5
+ENT_OUT_000048,Meghana A. R.,Problem Solving & C Programming,BCA-Sem1-B,Classroom 1,Saturday,TS_05,96.5,0,3.5
+ENT_OUT_000049,Dr. Pradeep Kumar Sahu,Data Structures,BCA-Sem2-A,Classroom 1,Monday,TS_01,96.5,0,3.5
+ENT_OUT_000050,Dr. Pradeep Kumar Sahu,Database Management Systems,BCA-Sem2-A,Classroom 1,Monday,TS_02,96.5,0,3.5
+ENT_OUT_000051,Dr. G. Ravindranath,Object Oriented Programming using Java,BCA-Sem2-A,Classroom 1,Monday,TS_03,96.5,0,3.5
+ENT_OUT_000052,Dr. Shekar Babu,Data Structures Lab,BCA-Sem2-A,Laboratory 5,Monday,TS_05,96.5,0,3.5
+ENT_OUT_000053,Dr. Manohar N.,DBMS Lab,BCA-Sem2-A,Laboratory 5,Tuesday,TS_01,96.5,0,3.5
+ENT_OUT_000054,Dr. Manohar N.,Java Programming Lab,BCA-Sem2-A,Laboratory 5,Tuesday,TS_02,96.5,0,3.5
+ENT_OUT_000055,Akshay S.,Database Lab,BCA-Sem2-A,Laboratory 5,Tuesday,TS_03,96.5,0,3.5
+ENT_OUT_000056,Dr. Manohar N.,Human Resource Management,BCA-Sem2-A,Classroom 1,Tuesday,TS_05,96.5,0,3.5
+ENT_OUT_000057,Vandana Patil,Programming in C,BCA-Sem2-A,Classroom 1,Wednesday,TS_01,96.5,0,3.5
+ENT_OUT_000058,Dr. Manohar N.,Software Engineering,BCA-Sem2-A,Classroom 1,Wednesday,TS_02,96.5,0,3.5
+ENT_OUT_000059,Dr. Pradeep Kumar Sahu,Data Structures,BCA-Sem2-A,Classroom 1,Wednesday,TS_03,96.5,0,3.5
+ENT_OUT_000060,Dr. Pradeep Kumar Sahu,Database Management Systems,BCA-Sem2-A,Classroom 1,Wednesday,TS_05,96.5,0,3.5
+ENT_OUT_000061,Dr. G. Ravindranath,Object Oriented Programming using Java,BCA-Sem2-A,Classroom 1,Thursday,TS_01,96.5,0,3.5
+ENT_OUT_000062,Dr. Shekar Babu,Data Structures Lab,BCA-Sem2-A,Laboratory 5,Thursday,TS_02,96.5,0,3.5
+ENT_OUT_000063,Dr. Manohar N.,DBMS Lab,BCA-Sem2-A,Laboratory 5,Thursday,TS_03,96.5,0,3.5
+ENT_OUT_000064,Dr. Manohar N.,Java Programming Lab,BCA-Sem2-A,Laboratory 5,Thursday,TS_05,96.5,0,3.5
+ENT_OUT_000065,Akshay S.,Database Lab,BCA-Sem2-A,Laboratory 5,Friday,TS_01,96.5,0,3.5
+ENT_OUT_000066,Dr. Manohar N.,Human Resource Management,BCA-Sem2-A,Classroom 1,Friday,TS_02,96.5,0,3.5
+ENT_OUT_000067,Vandana Patil,Programming in C,BCA-Sem2-A,Classroom 1,Friday,TS_03,96.5,0,3.5
+ENT_OUT_000068,Dr. Manohar N.,Software Engineering,BCA-Sem2-A,Classroom 1,Friday,TS_05,96.5,0,3.5
+ENT_OUT_000069,Dr. Pradeep Kumar Sahu,Data Structures,BCA-Sem2-A,Classroom 1,Saturday,TS_01,96.5,0,3.5
+ENT_OUT_000070,Dr. Pradeep Kumar Sahu,Database Management Systems,BCA-Sem2-A,Classroom 1,Saturday,TS_02,96.5,0,3.5
+ENT_OUT_000071,Dr. G. Ravindranath,Object Oriented Programming using Java,BCA-Sem2-A,Classroom 1,Saturday,TS_03,96.5,0,3.5
+ENT_OUT_000072,Dr. Shekar Babu,Data Structures Lab,BCA-Sem2-A,Laboratory 5,Saturday,TS_05,96.5,0,3.5
+ENT_OUT_000073,Dr. Pradeep Kumar Sahu,Data Structures,BCA-Sem2-B,Classroom 1,Monday,TS_01,96.5,0,3.5
+ENT_OUT_000074,Dr. Pradeep Kumar Sahu,Database Management Systems,BCA-Sem2-B,Classroom 1,Monday,TS_02,96.5,0,3.5
+ENT_OUT_000075,Dr. G. Ravindranath,Object Oriented Programming using Java,BCA-Sem2-B,Classroom 1,Monday,TS_03,96.5,0,3.5
+ENT_OUT_000076,Dr. Shekar Babu,Data Structures Lab,BCA-Sem2-B,Laboratory 5,Monday,TS_05,96.5,0,3.5
+ENT_OUT_000077,Dr. Manohar N.,DBMS Lab,BCA-Sem2-B,Laboratory 5,Tuesday,TS_01,96.5,0,3.5
+ENT_OUT_000078,Dr. Manohar N.,Java Programming Lab,BCA-Sem2-B,Laboratory 5,Tuesday,TS_02,96.5,0,3.5
+ENT_OUT_000079,Akshay S.,Database Lab,BCA-Sem2-B,Laboratory 5,Tuesday,TS_03,96.5,0,3.5
+ENT_OUT_000080,Dr. Manohar N.,Human Resource Management,BCA-Sem2-B,Classroom 1,Tuesday,TS_05,96.5,0,3.5
+ENT_OUT_000081,Vandana Patil,Programming in C,BCA-Sem2-B,Classroom 1,Wednesday,TS_01,96.5,0,3.5
+ENT_OUT_000082,Dr. Manohar N.,Software Engineering,BCA-Sem2-B,Classroom 1,Wednesday,TS_02,96.5,0,3.5
+ENT_OUT_000083,Dr. Pradeep Kumar Sahu,Data Structures,BCA-Sem2-B,Classroom 1,Wednesday,TS_03,96.5,0,3.5
+ENT_OUT_000084,Dr. Pradeep Kumar Sahu,Database Management Systems,BCA-Sem2-B,Classroom 1,Wednesday,TS_05,96.5,0,3.5
+ENT_OUT_000085,Dr. G. Ravindranath,Object Oriented Programming using Java,BCA-Sem2-B,Classroom 1,Thursday,TS_01,96.5,0,3.5
+ENT_OUT_000086,Dr. Shekar Babu,Data Structures Lab,BCA-Sem2-B,Laboratory 5,Thursday,TS_02,96.5,0,3.5
+ENT_OUT_000087,Dr. Manohar N.,DBMS Lab,BCA-Sem2-B,Laboratory 5,Thursday,TS_03,96.5,0,3.5
+ENT_OUT_000088,Dr. Manohar N.,Java Programming Lab,BCA-Sem2-B,Laboratory 5,Thursday,TS_05,96.5,0,3.5
+ENT_OUT_000089,Akshay S.,Database Lab,BCA-Sem2-B,Laboratory 5,Friday,TS_01,96.5,0,3.5
+ENT_OUT_000090,Dr. Manohar N.,Human Resource Management,BCA-Sem2-B,Classroom 1,Friday,TS_02,96.5,0,3.5
+ENT_OUT_000091,Vandana Patil,Programming in C,BCA-Sem2-B,Classroom 1,Friday,TS_03,96.5,0,3.5
+ENT_OUT_000092,Dr. Manohar N.,Software Engineering,BCA-Sem2-B,Classroom 1,Friday,TS_05,96.5,0,3.5
+ENT_OUT_000093,Dr. Pradeep Kumar Sahu,Data Structures,BCA-Sem2-B,Classroom 1,Saturday,TS_01,96.5,0,3.5
+ENT_OUT_000094,Dr. Pradeep Kumar Sahu,Database Management Systems,BCA-Sem2-B,Classroom 1,Saturday,TS_02,96.5,0,3.5
+ENT_OUT_000095,Dr. G. Ravindranath,Object Oriented Programming using Java,BCA-Sem2-B,Classroom 1,Saturday,TS_03,96.5,0,3.5
+ENT_OUT_000096,Dr. Shekar Babu,Data Structures Lab,BCA-Sem2-B,Laboratory 5,Saturday,TS_05,96.5,0,3.5
+ENT_OUT_000097,Yogesh Das,Operating Systems,BCA-Sem3-A,Classroom 1,Monday,TS_01,96.5,0,3.5
+ENT_OUT_000098,Dr. Manohar N.,UI/UX Design Studio,BCA-Sem3-A,Laboratory 5,Monday,TS_02,96.5,0,3.5
+ENT_OUT_000099,Dr. Manohar N.,Artificial Intelligence,BCA-Sem3-A,Classroom 1,Monday,TS_03,96.5,0,3.5
+ENT_OUT_000100,Swathi K. J.,Data Structures Lab,BCA-Sem3-A,Laboratory 5,Monday,TS_05,96.5,0,3.5
+ENT_OUT_000101,Yogesh Das,Operating Systems,BCA-Sem3-A,Classroom 1,Tuesday,TS_01,96.5,0,3.5
+ENT_OUT_000102,Dr. Manohar N.,UI/UX Design Studio,BCA-Sem3-A,Laboratory 5,Tuesday,TS_02,96.5,0,3.5
+ENT_OUT_000103,Dr. Manohar N.,Artificial Intelligence,BCA-Sem3-A,Classroom 1,Tuesday,TS_03,96.5,0,3.5
+ENT_OUT_000104,Swathi K. J.,Data Structures Lab,BCA-Sem3-A,Laboratory 5,Tuesday,TS_05,96.5,0,3.5
+ENT_OUT_000105,Yogesh Das,Operating Systems,BCA-Sem3-A,Classroom 1,Wednesday,TS_01,96.5,0,3.5
+ENT_OUT_000106,Dr. Manohar N.,UI/UX Design Studio,BCA-Sem3-A,Laboratory 5,Wednesday,TS_02,96.5,0,3.5
+ENT_OUT_000107,Dr. Manohar N.,Artificial Intelligence,BCA-Sem3-A,Classroom 1,Wednesday,TS_03,96.5,0,3.5
+ENT_OUT_000108,Swathi K. J.,Data Structures Lab,BCA-Sem3-A,Laboratory 5,Wednesday,TS_05,96.5,0,3.5
+ENT_OUT_000109,Yogesh Das,Operating Systems,BCA-Sem3-A,Classroom 1,Thursday,TS_01,96.5,0,3.5
+ENT_OUT_000110,Dr. Manohar N.,UI/UX Design Studio,BCA-Sem3-A,Laboratory 5,Thursday,TS_02,96.5,0,3.5
+ENT_OUT_000111,Dr. Manohar N.,Artificial Intelligence,BCA-Sem3-A,Classroom 1,Thursday,TS_03,96.5,0,3.5
+ENT_OUT_000112,Swathi K. J.,Data Structures Lab,BCA-Sem3-A,Laboratory 5,Thursday,TS_05,96.5,0,3.5
+ENT_OUT_000113,Yogesh Das,Operating Systems,BCA-Sem3-A,Classroom 1,Friday,TS_01,96.5,0,3.5
+ENT_OUT_000114,Dr. Manohar N.,UI/UX Design Studio,BCA-Sem3-A,Laboratory 5,Friday,TS_02,96.5,0,3.5
+ENT_OUT_000115,Dr. Manohar N.,Artificial Intelligence,BCA-Sem3-A,Classroom 1,Friday,TS_03,96.5,0,3.5
+ENT_OUT_000116,Swathi K. J.,Data Structures Lab,BCA-Sem3-A,Laboratory 5,Friday,TS_05,96.5,0,3.5
+ENT_OUT_000117,Yogesh Das,Operating Systems,BCA-Sem3-A,Classroom 1,Saturday,TS_01,96.5,0,3.5
+ENT_OUT_000118,Dr. Manohar N.,UI/UX Design Studio,BCA-Sem3-A,Laboratory 5,Saturday,TS_02,96.5,0,3.5
+ENT_OUT_000119,Dr. Manohar N.,Artificial Intelligence,BCA-Sem3-A,Classroom 1,Saturday,TS_03,96.5,0,3.5
+ENT_OUT_000120,Swathi K. J.,Data Structures Lab,BCA-Sem3-A,Laboratory 5,Saturday,TS_05,96.5,0,3.5
+ENT_OUT_000121,Yogesh Das,Operating Systems,BCA-Sem3-B,Classroom 1,Monday,TS_01,96.5,0,3.5
+ENT_OUT_000122,Dr. Manohar N.,UI/UX Design Studio,BCA-Sem3-B,Laboratory 5,Monday,TS_02,96.5,0,3.5
+ENT_OUT_000123,Dr. Manohar N.,Artificial Intelligence,BCA-Sem3-B,Classroom 1,Monday,TS_03,96.5,0,3.5
+ENT_OUT_000124,Swathi K. J.,Data Structures Lab,BCA-Sem3-B,Laboratory 5,Monday,TS_05,96.5,0,3.5
+ENT_OUT_000125,Yogesh Das,Operating Systems,BCA-Sem3-B,Classroom 1,Tuesday,TS_01,96.5,0,3.5
+ENT_OUT_000126,Dr. Manohar N.,UI/UX Design Studio,BCA-Sem3-B,Laboratory 5,Tuesday,TS_02,96.5,0,3.5
+ENT_OUT_000127,Dr. Manohar N.,Artificial Intelligence,BCA-Sem3-B,Classroom 1,Tuesday,TS_03,96.5,0,3.5
+ENT_OUT_000128,Swathi K. J.,Data Structures Lab,BCA-Sem3-B,Laboratory 5,Tuesday,TS_05,96.5,0,3.5
+ENT_OUT_000129,Yogesh Das,Operating Systems,BCA-Sem3-B,Classroom 1,Wednesday,TS_01,96.5,0,3.5
+ENT_OUT_000130,Dr. Manohar N.,UI/UX Design Studio,BCA-Sem3-B,Laboratory 5,Wednesday,TS_02,96.5,0,3.5
+ENT_OUT_000131,Dr. Manohar N.,Artificial Intelligence,BCA-Sem3-B,Classroom 1,Wednesday,TS_03,96.5,0,3.5
+ENT_OUT_000132,Swathi K. J.,Data Structures Lab,BCA-Sem3-B,Laboratory 5,Wednesday,TS_05,96.5,0,3.5
+ENT_OUT_000133,Yogesh Das,Operating Systems,BCA-Sem3-B,Classroom 1,Thursday,TS_01,96.5,0,3.5
+ENT_OUT_000134,Dr. Manohar N.,UI/UX Design Studio,BCA-Sem3-B,Laboratory 5,Thursday,TS_02,96.5,0,3.5
+ENT_OUT_000135,Dr. Manohar N.,Artificial Intelligence,BCA-Sem3-B,Classroom 1,Thursday,TS_03,96.5,0,3.5
+ENT_OUT_000136,Swathi K. J.,Data Structures Lab,BCA-Sem3-B,Laboratory 5,Thursday,TS_05,96.5,0,3.5
+ENT_OUT_000137,Yogesh Das,Operating Systems,BCA-Sem3-B,Classroom 1,Friday,TS_01,96.5,0,3.5
+ENT_OUT_000138,Dr. Manohar N.,UI/UX Design Studio,BCA-Sem3-B,Laboratory 5,Friday,TS_02,96.5,0,3.5
+ENT_OUT_000139,Dr. Manohar N.,Artificial Intelligence,BCA-Sem3-B,Classroom 1,Friday,TS_03,96.5,0,3.5
+ENT_OUT_000140,Swathi K. J.,Data Structures Lab,BCA-Sem3-B,Laboratory 5,Friday,TS_05,96.5,0,3.5
+ENT_OUT_000141,Yogesh Das,Operating Systems,BCA-Sem3-B,Classroom 1,Saturday,TS_01,96.5,0,3.5
+ENT_OUT_000142,Dr. Manohar N.,UI/UX Design Studio,BCA-Sem3-B,Laboratory 5,Saturday,TS_02,96.5,0,3.5
+ENT_OUT_000143,Dr. Manohar N.,Artificial Intelligence,BCA-Sem3-B,Classroom 1,Saturday,TS_03,96.5,0,3.5
+ENT_OUT_000144,Swathi K. J.,Data Structures Lab,BCA-Sem3-B,Laboratory 5,Saturday,TS_05,96.5,0,3.5
+ENT_OUT_000145,Dr. Manohar N.,Data Structures,BCA-Sem4-A,Classroom 1,Monday,TS_01,96.5,0,3.5
+ENT_OUT_000146,Dr. Raghavendra Kulkarni,Linear Algebra,BCA-Sem4-A,Classroom 1,Monday,TS_02,96.5,0,3.5
+ENT_OUT_000147,Dr. Manohar N.,Computer Networks Lab,BCA-Sem4-A,Laboratory 5,Monday,TS_03,96.5,0,3.5
+ENT_OUT_000148,Dr. Manohar N.,Database Lab,BCA-Sem4-A,Laboratory 5,Monday,TS_05,96.5,0,3.5
+ENT_OUT_000149,Dr. Manohar N.,Data Structures,BCA-Sem4-A,Classroom 1,Tuesday,TS_01,96.5,0,3.5
+ENT_OUT_000150,Dr. Raghavendra Kulkarni,Linear Algebra,BCA-Sem4-A,Classroom 1,Tuesday,TS_02,96.5,0,3.5
+ENT_OUT_000151,Dr. Manohar N.,Computer Networks Lab,BCA-Sem4-A,Laboratory 5,Tuesday,TS_03,96.5,0,3.5
+ENT_OUT_000152,Dr. Manohar N.,Database Lab,BCA-Sem4-A,Laboratory 5,Tuesday,TS_05,96.5,0,3.5
+ENT_OUT_000153,Dr. Manohar N.,Data Structures,BCA-Sem4-A,Classroom 1,Wednesday,TS_01,96.5,0,3.5
+ENT_OUT_000154,Dr. Raghavendra Kulkarni,Linear Algebra,BCA-Sem4-A,Classroom 1,Wednesday,TS_02,96.5,0,3.5
+ENT_OUT_000155,Dr. Manohar N.,Computer Networks Lab,BCA-Sem4-A,Laboratory 5,Wednesday,TS_03,96.5,0,3.5
+ENT_OUT_000156,Dr. Manohar N.,Database Lab,BCA-Sem4-A,Laboratory 5,Wednesday,TS_05,96.5,0,3.5
+ENT_OUT_000157,Dr. Manohar N.,Data Structures,BCA-Sem4-A,Classroom 1,Thursday,TS_01,96.5,0,3.5
+ENT_OUT_000158,Dr. Raghavendra Kulkarni,Linear Algebra,BCA-Sem4-A,Classroom 1,Thursday,TS_02,96.5,0,3.5
+ENT_OUT_000159,Dr. Manohar N.,Computer Networks Lab,BCA-Sem4-A,Laboratory 5,Thursday,TS_03,96.5,0,3.5
+ENT_OUT_000160,Dr. Manohar N.,Database Lab,BCA-Sem4-A,Laboratory 5,Thursday,TS_05,96.5,0,3.5
+ENT_OUT_000161,Dr. Manohar N.,Data Structures,BCA-Sem4-A,Classroom 1,Friday,TS_01,96.5,0,3.5
+ENT_OUT_000162,Dr. Raghavendra Kulkarni,Linear Algebra,BCA-Sem4-A,Classroom 1,Friday,TS_02,96.5,0,3.5
+ENT_OUT_000163,Dr. Manohar N.,Computer Networks Lab,BCA-Sem4-A,Laboratory 5,Friday,TS_03,96.5,0,3.5
+ENT_OUT_000164,Dr. Manohar N.,Database Lab,BCA-Sem4-A,Laboratory 5,Friday,TS_05,96.5,0,3.5
+ENT_OUT_000165,Dr. Manohar N.,Data Structures,BCA-Sem4-A,Classroom 1,Saturday,TS_01,96.5,0,3.5
+ENT_OUT_000166,Dr. Raghavendra Kulkarni,Linear Algebra,BCA-Sem4-A,Classroom 1,Saturday,TS_02,96.5,0,3.5
+ENT_OUT_000167,Dr. Manohar N.,Computer Networks Lab,BCA-Sem4-A,Laboratory 5,Saturday,TS_03,96.5,0,3.5
+ENT_OUT_000168,Dr. Manohar N.,Database Lab,BCA-Sem4-A,Laboratory 5,Saturday,TS_05,96.5,0,3.5
+ENT_OUT_000169,Dr. Manohar N.,Data Structures,BCA-Sem4-B,Classroom 1,Monday,TS_01,96.5,0,3.5
+ENT_OUT_000170,Dr. Raghavendra Kulkarni,Linear Algebra,BCA-Sem4-B,Classroom 1,Monday,TS_02,96.5,0,3.5
+ENT_OUT_000171,Dr. Manohar N.,Computer Networks Lab,BCA-Sem4-B,Laboratory 5,Monday,TS_03,96.5,0,3.5
+ENT_OUT_000172,Dr. Manohar N.,Database Lab,BCA-Sem4-B,Laboratory 5,Monday,TS_05,96.5,0,3.5
+ENT_OUT_000173,Dr. Manohar N.,Data Structures,BCA-Sem4-B,Classroom 1,Tuesday,TS_01,96.5,0,3.5
+ENT_OUT_000174,Dr. Raghavendra Kulkarni,Linear Algebra,BCA-Sem4-B,Classroom 1,Tuesday,TS_02,96.5,0,3.5
+ENT_OUT_000175,Dr. Manohar N.,Computer Networks Lab,BCA-Sem4-B,Laboratory 5,Tuesday,TS_03,96.5,0,3.5
+ENT_OUT_000176,Dr. Manohar N.,Database Lab,BCA-Sem4-B,Laboratory 5,Tuesday,TS_05,96.5,0,3.5
+ENT_OUT_000177,Dr. Manohar N.,Data Structures,BCA-Sem4-B,Classroom 1,Wednesday,TS_01,96.5,0,3.5
+ENT_OUT_000178,Dr. Raghavendra Kulkarni,Linear Algebra,BCA-Sem4-B,Classroom 1,Wednesday,TS_02,96.5,0,3.5
+ENT_OUT_000179,Dr. Manohar N.,Computer Networks Lab,BCA-Sem4-B,Laboratory 5,Wednesday,TS_03,96.5,0,3.5
+ENT_OUT_000180,Dr. Manohar N.,Database Lab,BCA-Sem4-B,Laboratory 5,Wednesday,TS_05,96.5,0,3.5
+ENT_OUT_000181,Dr. Manohar N.,Data Structures,BCA-Sem4-B,Classroom 1,Thursday,TS_01,96.5,0,3.5
+ENT_OUT_000182,Dr. Raghavendra Kulkarni,Linear Algebra,BCA-Sem4-B,Classroom 1,Thursday,TS_02,96.5,0,3.5
+ENT_OUT_000183,Dr. Manohar N.,Computer Networks Lab,BCA-Sem4-B,Laboratory 5,Thursday,TS_03,96.5,0,3.5
+ENT_OUT_000184,Dr. Manohar N.,Database Lab,BCA-Sem4-B,Laboratory 5,Thursday,TS_05,96.5,0,3.5
+ENT_OUT_000185,Dr. Manohar N.,Data Structures,BCA-Sem4-B,Classroom 1,Friday,TS_01,96.5,0,3.5
+ENT_OUT_000186,Dr. Raghavendra Kulkarni,Linear Algebra,BCA-Sem4-B,Classroom 1,Friday,TS_02,96.5,0,3.5
+ENT_OUT_000187,Dr. Manohar N.,Computer Networks Lab,BCA-Sem4-B,Laboratory 5,Friday,TS_03,96.5,0,3.5
+ENT_OUT_000188,Dr. Manohar N.,Database Lab,BCA-Sem4-B,Laboratory 5,Friday,TS_05,96.5,0,3.5
+ENT_OUT_000189,Dr. Manohar N.,Data Structures,BCA-Sem4-B,Classroom 1,Saturday,TS_01,96.5,0,3.5
+ENT_OUT_000190,Dr. Raghavendra Kulkarni,Linear Algebra,BCA-Sem4-B,Classroom 1,Saturday,TS_02,96.5,0,3.5
+ENT_OUT_000191,Dr. Manohar N.,Computer Networks Lab,BCA-Sem4-B,Laboratory 5,Saturday,TS_03,96.5,0,3.5
+ENT_OUT_000192,Dr. Manohar N.,Database Lab,BCA-Sem4-B,Laboratory 5,Saturday,TS_05,96.5,0,3.5

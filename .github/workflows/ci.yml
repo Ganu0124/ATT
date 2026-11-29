@@ -1,4 +1,4 @@
-name: CI/CD — ATT System
+name: CI/CD — Automatic TimeTable System
 
 on:
   push:

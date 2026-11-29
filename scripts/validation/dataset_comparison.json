@@ -1,0 +1,644 @@
+{
+  "total_files_dataset": 21,
+  "total_files_supabase": 21,
+  "total_files_amrita": 32,
+  "matrix": [
+    {
+      "table": "departments",
+      "dataset_rows": 8,
+      "dataset_cols": 3,
+      "dataset_headers": [
+        "\ufeffid",
+        "code",
+        "name"
+      ],
+      "supabase_rows": 8,
+      "supabase_cols": 8,
+      "supabase_headers": [
+        "id",
+        "name",
+        "code",
+        "hod_id",
+        "description",
+        "is_active",
+        "created_at",
+        "updated_at"
+      ],
+      "amrita_matches": [
+        [
+          "02_academics/departments.csv",
+          7,
+          8
+        ]
+      ],
+      "d_compat": "SIMPLIFIED",
+      "s_compat": "YES"
+    },
+    {
+      "table": "programs",
+      "dataset_rows": 8,
+      "dataset_cols": 4,
+      "dataset_headers": [
+        "\ufeffid",
+        "department_id",
+        "code",
+        "name"
+      ],
+      "supabase_rows": 12,
+      "supabase_cols": 9,
+      "supabase_headers": [
+        "id",
+        "name",
+        "code",
+        "department_id",
+        "duration_years",
+        "total_semesters",
+        "is_active",
+        "created_at",
+        "updated_at"
+      ],
+      "amrita_matches": [
+        [
+          "02_academics/programs.csv",
+          20,
+          11
+        ]
+      ],
+      "d_compat": "SIMPLIFIED",
+      "s_compat": "YES"
+    },
+    {
+      "table": "time_slots",
+      "dataset_rows": 35,
+      "dataset_cols": 4,
+      "dataset_headers": [
+        "\ufeffid",
+        "day",
+        "start_time",
+        "end_time"
+      ],
+      "supabase_rows": 9,
+      "supabase_cols": 8,
+      "supabase_headers": [
+        "id",
+        "slot_number",
+        "label",
+        "start_time",
+        "end_time",
+        "is_break",
+        "is_active",
+        "created_at"
+      ],
+      "amrita_matches": [
+        [
+          "03_infrastructure/time_slots.csv",
+          10,
+          9
+        ]
+      ],
+      "d_compat": "SIMPLIFIED",
+      "s_compat": "YES"
+    },
+    {
+      "table": "rooms",
+      "dataset_rows": 30,
+      "dataset_cols": 5,
+      "dataset_headers": [
+        "\ufeffid",
+        "room_code",
+        "building",
+        "capacity",
+        "room_type"
+      ],
+      "supabase_rows": 15,
+      "supabase_cols": 13,
+      "supabase_headers": [
+        "id",
+        "name",
+        "code",
+        "capacity",
+        "room_type",
+        "building",
+        "floor",
+        "has_projector",
+        "has_ac",
+        "has_smart_board",
+        "is_active",
+        "created_at",
+        "updated_at"
+      ],
+      "amrita_matches": [
+        [
+          "03_infrastructure/rooms.csv",
+          56,
+          17
+        ]
+      ],
+      "d_compat": "SIMPLIFIED",
+      "s_compat": "YES"
+    },
+    {
+      "table": "elective_groups",
+      "dataset_rows": 10,
+      "dataset_cols": 3,
+      "dataset_headers": [
+        "\ufeffid",
+        "name",
+        "semester"
+      ],
+      "supabase_rows": 6,
+      "supabase_cols": 5,
+      "supabase_headers": [
+        "id",
+        "name",
+        "academic_year",
+        "semester",
+        "created_at"
+      ],
+      "amrita_matches": [],
+      "d_compat": "PARTIAL",
+      "s_compat": "YES"
+    },
+    {
+      "table": "profiles",
+      "dataset_rows": 30,
+      "dataset_cols": 4,
+      "dataset_headers": [
+        "\ufeffid",
+        "full_name",
+        "email",
+        "role"
+      ],
+      "supabase_rows": 120,
+      "supabase_cols": 15,
+      "supabase_headers": [
+        "id",
+        "userid",
+        "name",
+        "email",
+        "role",
+        "createdat",
+        "lastlogin",
+        "logincount",
+        "accountstatus",
+        "department_id",
+        "login_count",
+        "last_login",
+        "updated_at",
+        "account_status",
+        "created_at"
+      ],
+      "amrita_matches": [],
+      "d_compat": "SIMPLIFIED",
+      "s_compat": "YES"
+    },
+    {
+      "table": "faculty_details",
+      "dataset_rows": 30,
+      "dataset_cols": 6,
+      "dataset_headers": [
+        "\ufeffid",
+        "profile_id",
+        "employee_code",
+        "department_id",
+        "designation",
+        "max_weekly_hours"
+      ],
+      "supabase_rows": 30,
+      "supabase_cols": 9,
+      "supabase_headers": [
+        "id",
+        "profile_id",
+        "designation",
+        "qualification",
+        "specialization",
+        "max_hours_per_week",
+        "max_consecutive_classes",
+        "created_at",
+        "updated_at"
+      ],
+      "amrita_matches": [],
+      "d_compat": "PARTIAL",
+      "s_compat": "YES"
+    },
+    {
+      "table": "faculty_availability",
+      "dataset_rows": 750,
+      "dataset_cols": 5,
+      "dataset_headers": [
+        "\ufeffid",
+        "faculty_id",
+        "day",
+        "time_slot_id",
+        "is_available"
+      ],
+      "supabase_rows": 120,
+      "supabase_cols": 7,
+      "supabase_headers": [
+        "id",
+        "faculty_id",
+        "day",
+        "time_slot_id",
+        "is_available",
+        "reason",
+        "created_at"
+      ],
+      "amrita_matches": [
+        [
+          "01_faculty/faculty_availability.csv",
+          5472,
+          7
+        ]
+      ],
+      "d_compat": "PARTIAL",
+      "s_compat": "YES"
+    },
+    {
+      "table": "faculty_leaves",
+      "dataset_rows": 20,
+      "dataset_cols": 4,
+      "dataset_headers": [
+        "\ufeffid",
+        "faculty_id",
+        "leave_date",
+        "reason"
+      ],
+      "supabase_rows": 100,
+      "supabase_cols": 10,
+      "supabase_headers": [
+        "id",
+        "faculty_id",
+        "start_date",
+        "end_date",
+        "reason",
+        "status",
+        "approved_by",
+        "approved_at",
+        "created_at",
+        "updated_at"
+      ],
+      "amrita_matches": [],
+      "d_compat": "SIMPLIFIED",
+      "s_compat": "YES"
+    },
+    {
+      "table": "subjects",
+      "dataset_rows": 78,
+      "dataset_cols": 6,
+      "dataset_headers": [
+        "\ufeffid",
+        "department_id",
+        "code",
+        "name",
+        "credits",
+        "type"
+      ],
+      "supabase_rows": 40,
+      "supabase_cols": 12,
+      "supabase_headers": [
+        "id",
+        "name",
+        "code",
+        "credits",
+        "hours_per_week",
+        "subject_type",
+        "department_id",
+        "semester",
+        "description",
+        "is_active",
+        "created_at",
+        "updated_at"
+      ],
+      "amrita_matches": [
+        [
+          "02_academics/subjects.csv",
+          182,
+          24
+        ]
+      ],
+      "d_compat": "PARTIAL",
+      "s_compat": "YES"
+    },
+    {
+      "table": "elective_group_subjects",
+      "dataset_rows": 30,
+      "dataset_cols": 3,
+      "dataset_headers": [
+        "\ufeffid",
+        "elective_group_id",
+        "subject_id"
+      ],
+      "supabase_rows": 27,
+      "supabase_cols": 3,
+      "supabase_headers": [
+        "id",
+        "elective_group_id",
+        "subject_id"
+      ],
+      "amrita_matches": [],
+      "d_compat": "PARTIAL",
+      "s_compat": "YES"
+    },
+    {
+      "table": "sections",
+      "dataset_rows": 40,
+      "dataset_cols": 7,
+      "dataset_headers": [
+        "\ufeffid",
+        "program_id",
+        "department_id",
+        "name",
+        "semester",
+        "academic_year",
+        "student_count"
+      ],
+      "supabase_rows": 20,
+      "supabase_cols": 10,
+      "supabase_headers": [
+        "id",
+        "name",
+        "program_id",
+        "semester",
+        "academic_year",
+        "strength",
+        "class_teacher_id",
+        "is_active",
+        "created_at",
+        "updated_at"
+      ],
+      "amrita_matches": [
+        [
+          "02_academics/sections.csv",
+          100,
+          8
+        ]
+      ],
+      "d_compat": "PARTIAL",
+      "s_compat": "YES"
+    },
+    {
+      "table": "student_enrollments",
+      "dataset_rows": 200,
+      "dataset_cols": 5,
+      "dataset_headers": [
+        "\ufeffid",
+        "student_id",
+        "section_id",
+        "roll_number",
+        "academic_year"
+      ],
+      "supabase_rows": 100,
+      "supabase_cols": 7,
+      "supabase_headers": [
+        "id",
+        "student_id",
+        "section_id",
+        "academic_year",
+        "roll_number",
+        "is_active",
+        "created_at"
+      ],
+      "amrita_matches": [],
+      "d_compat": "PARTIAL",
+      "s_compat": "YES"
+    },
+    {
+      "table": "subject_assignments",
+      "dataset_rows": 120,
+      "dataset_cols": 6,
+      "dataset_headers": [
+        "\ufeffid",
+        "faculty_id",
+        "subject_id",
+        "section_id",
+        "weekly_hours",
+        "academic_year"
+      ],
+      "supabase_rows": 100,
+      "supabase_cols": 9,
+      "supabase_headers": [
+        "id",
+        "subject_id",
+        "faculty_id",
+        "section_id",
+        "academic_year",
+        "semester",
+        "is_active",
+        "created_at",
+        "updated_at"
+      ],
+      "amrita_matches": [],
+      "d_compat": "PARTIAL",
+      "s_compat": "YES"
+    },
+    {
+      "table": "timetable_versions",
+      "dataset_rows": 5,
+      "dataset_cols": 5,
+      "dataset_headers": [
+        "\ufeffid",
+        "version_name",
+        "academic_year",
+        "semester",
+        "status"
+      ],
+      "supabase_rows": 10,
+      "supabase_cols": 12,
+      "supabase_headers": [
+        "id",
+        "label",
+        "academic_year",
+        "semester",
+        "status",
+        "generation_params",
+        "fitness_score",
+        "generated_by",
+        "generated_at",
+        "published_at",
+        "created_at",
+        "updated_at"
+      ],
+      "amrita_matches": [],
+      "d_compat": "SIMPLIFIED",
+      "s_compat": "YES"
+    },
+    {
+      "table": "timetable_entries",
+      "dataset_rows": 220,
+      "dataset_cols": 10,
+      "dataset_headers": [
+        "\ufeffid",
+        "version_id",
+        "section_id",
+        "subject_id",
+        "faculty_id",
+        "room_id",
+        "time_slot_id",
+        "day",
+        "start_time",
+        "end_time"
+      ],
+      "supabase_rows": 120,
+      "supabase_cols": 11,
+      "supabase_headers": [
+        "id",
+        "version_id",
+        "section_id",
+        "subject_assignment_id",
+        "room_id",
+        "day",
+        "time_slot_id",
+        "is_lab_session",
+        "lab_session_group",
+        "created_at",
+        "updated_at"
+      ],
+      "amrita_matches": [],
+      "d_compat": "PARTIAL",
+      "s_compat": "YES"
+    },
+    {
+      "table": "attendance",
+      "dataset_rows": 500,
+      "dataset_cols": 5,
+      "dataset_headers": [
+        "\ufeffid",
+        "student_enrollment_id",
+        "subject_id",
+        "attendance_date",
+        "status"
+      ],
+      "supabase_rows": 120,
+      "supabase_cols": 8,
+      "supabase_headers": [
+        "id",
+        "timetable_entry_id",
+        "student_id",
+        "date",
+        "is_present",
+        "marked_by",
+        "marked_at",
+        "created_at"
+      ],
+      "amrita_matches": [],
+      "d_compat": "SIMPLIFIED",
+      "s_compat": "YES"
+    },
+    {
+      "table": "conflicts",
+      "dataset_rows": 30,
+      "dataset_cols": 5,
+      "dataset_headers": [
+        "\ufeffid",
+        "timetable_entry_id",
+        "conflict_type",
+        "severity",
+        "status"
+      ],
+      "supabase_rows": 100,
+      "supabase_cols": 10,
+      "supabase_headers": [
+        "id",
+        "version_id",
+        "entry1_id",
+        "entry2_id",
+        "conflict_type",
+        "description",
+        "is_resolved",
+        "resolved_by",
+        "resolved_at",
+        "created_at"
+      ],
+      "amrita_matches": [],
+      "d_compat": "SIMPLIFIED",
+      "s_compat": "YES"
+    },
+    {
+      "table": "notifications",
+      "dataset_rows": 50,
+      "dataset_cols": 5,
+      "dataset_headers": [
+        "\ufeffid",
+        "profile_id",
+        "title",
+        "message",
+        "is_read"
+      ],
+      "supabase_rows": 100,
+      "supabase_cols": 8,
+      "supabase_headers": [
+        "id",
+        "user_id",
+        "title",
+        "message",
+        "notification_type",
+        "is_read",
+        "action_url",
+        "created_at"
+      ],
+      "amrita_matches": [],
+      "d_compat": "SIMPLIFIED",
+      "s_compat": "YES"
+    },
+    {
+      "table": "admin_activity",
+      "dataset_rows": 50,
+      "dataset_cols": 5,
+      "dataset_headers": [
+        "\ufeffid",
+        "admin_id",
+        "action",
+        "entity_type",
+        "description"
+      ],
+      "supabase_rows": 100,
+      "supabase_cols": 12,
+      "supabase_headers": [
+        "id",
+        "adminid",
+        "adminname",
+        "adminemail",
+        "action",
+        "timestamp",
+        "page",
+        "status",
+        "admin_name",
+        "admin_email",
+        "admin_id",
+        "created_at"
+      ],
+      "amrita_matches": [],
+      "d_compat": "SIMPLIFIED",
+      "s_compat": "YES"
+    },
+    {
+      "table": "audit_logs",
+      "dataset_rows": 50,
+      "dataset_cols": 5,
+      "dataset_headers": [
+        "\ufeffid",
+        "user_id",
+        "action",
+        "table_name",
+        "record_id"
+      ],
+      "supabase_rows": 100,
+      "supabase_cols": 10,
+      "supabase_headers": [
+        "id",
+        "user_id",
+        "action",
+        "entity_type",
+        "entity_id",
+        "old_values",
+        "new_values",
+        "ip_address",
+        "user_agent",
+        "created_at"
+      ],
+      "amrita_matches": [],
+      "d_compat": "SIMPLIFIED",
+      "s_compat": "YES"
+    }
+  ]
+}

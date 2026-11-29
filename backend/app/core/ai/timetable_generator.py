@@ -167,26 +167,70 @@ class TimetableGenerator:
         return {str(s.id): s.strength for s in sections}
 
     def _prepare_assignments(self, db_assignments: List[SubjectAssignment]) -> List[Assignment]:
-        """Convert DB subject assignments to CSP Assignment objects"""
+        """Convert DB subject assignments to CSP Assignment objects with 2-hour continuous lab pairing"""
         csp_assignments = []
         for sa in db_assignments:
-            # Expand to required weekly hours (one entry per slot needed)
             hours = getattr(sa.subject, 'hours_per_week', 3) if hasattr(sa, 'subject') and sa.subject else 3
             subject_type = "theory"
             if hasattr(sa, 'subject') and sa.subject:
                 subject_type = sa.subject.subject_type.value if sa.subject.subject_type else "theory"
                 hours = sa.subject.hours_per_week
 
-            for i in range(hours):
-                csp_assignments.append(Assignment(
-                    assignment_id=str(sa.id),
-                    section_id=str(sa.section_id),
-                    faculty_id=str(sa.faculty_id),
-                    subject_id=str(sa.subject_id),
-                    subject_type=subject_type,
-                    hours_per_week=hours,
-                    is_lab=(subject_type == "laboratory"),
-                ))
+            is_lab = (subject_type == "laboratory")
+
+            if is_lab:
+                # Group laboratory into 2-hour continuous blocks
+                num_blocks = max(1, hours // 2)
+                for b_idx in range(num_blocks):
+                    block_id = f"lab_{sa.id}_{b_idx}"
+                    # 1st hour of 2-hour continuous block
+                    csp_assignments.append(Assignment(
+                        assignment_id=str(sa.id),
+                        section_id=str(sa.section_id),
+                        faculty_id=str(sa.faculty_id),
+                        subject_id=str(sa.subject_id),
+                        subject_type=subject_type,
+                        hours_per_week=hours,
+                        is_lab=True,
+                        lab_block_id=block_id,
+                        lab_slot_offset=0,
+                    ))
+                    # 2nd continuous hour of 2-hour block
+                    csp_assignments.append(Assignment(
+                        assignment_id=str(sa.id),
+                        section_id=str(sa.section_id),
+                        faculty_id=str(sa.faculty_id),
+                        subject_id=str(sa.subject_id),
+                        subject_type=subject_type,
+                        hours_per_week=hours,
+                        is_lab=True,
+                        lab_block_id=block_id,
+                        lab_slot_offset=1,
+                    ))
+                # Any leftover single hour (if odd)
+                if hours % 2 != 0:
+                    csp_assignments.append(Assignment(
+                        assignment_id=str(sa.id),
+                        section_id=str(sa.section_id),
+                        faculty_id=str(sa.faculty_id),
+                        subject_id=str(sa.subject_id),
+                        subject_type=subject_type,
+                        hours_per_week=hours,
+                        is_lab=True,
+                        lab_block_id=f"lab_{sa.id}_single",
+                        lab_slot_offset=0,
+                    ))
+            else:
+                for i in range(hours):
+                    csp_assignments.append(Assignment(
+                        assignment_id=str(sa.id),
+                        section_id=str(sa.section_id),
+                        faculty_id=str(sa.faculty_id),
+                        subject_id=str(sa.subject_id),
+                        subject_type=subject_type,
+                        hours_per_week=hours,
+                        is_lab=False,
+                    ))
 
         return csp_assignments
 
@@ -202,6 +246,7 @@ class TimetableGenerator:
             generation_params={
                 "population_size": self.population_size,
                 "generations": self.generations,
+                "lab_continuous_hours": 2,
             },
             fitness_score=fitness_score,
             generated_by=uuid.UUID(self.generated_by) if self.generated_by else None,
@@ -230,7 +275,7 @@ class TimetableGenerator:
         return version
 
     async def _detect_and_save_conflicts(self, version_id: uuid.UUID, genes: List[Assignment]):
-        """Detect remaining conflicts and save them"""
+        """Detect remaining conflicts and save them (including 2-hour lab continuity)"""
         placed = [g for g in genes if g.day and g.slot_id and g.room_id]
 
         # Check faculty conflicts
@@ -267,4 +312,25 @@ class TimetableGenerator:
                 )
                 self.db.add(conflict)
 
+        # Check 2-hour lab continuity
+        lab_genes_by_block: Dict[str, list] = {}
+        for g in placed:
+            if g.is_lab and g.lab_block_id:
+                if g.lab_block_id not in lab_genes_by_block:
+                    lab_genes_by_block[g.lab_block_id] = []
+                lab_genes_by_block[g.lab_block_id].append(g)
+
+        for block_id, labs in lab_genes_by_block.items():
+            if len(labs) >= 2:
+                days = {l.day for l in labs}
+                rooms = {l.room_id for l in labs}
+                if len(days) > 1 or len(rooms) > 1:
+                    conflict = Conflict(
+                        version_id=version_id,
+                        conflict_type=ConflictType.lab_continuity,
+                        description=f"Lab session block {block_id} is split across different days/rooms: {days}, {rooms}",
+                    )
+                    self.db.add(conflict)
+
         await self.db.commit()
+

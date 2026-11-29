@@ -15,7 +15,10 @@ export function useRealtime(
   event: RealtimeEvent = '*'
 ) {
   const callbackRef = useRef(callback);
-  callbackRef.current = callback;
+
+  useEffect(() => {
+    callbackRef.current = callback;
+  }, [callback]);
 
   useEffect(() => {
     const supabase = getSupabaseClient();

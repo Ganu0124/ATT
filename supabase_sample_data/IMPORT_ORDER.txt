@@ -1,0 +1,28 @@
+======================================================================
+RECOMMENDED IMPORT ORDER FOR SUPABASE CSV IMPORT
+======================================================================
+
+Import the CSV files in the exact sequential order listed below to prevent
+Foreign Key dependency errors:
+
+  1. departments.csv
+  2. programs.csv
+  3. time_slots.csv
+  4. rooms.csv
+  5. elective_groups.csv
+  6. profiles.csv
+  7. faculty_details.csv
+  8. faculty_availability.csv
+  9. faculty_leaves.csv
+  10. subjects.csv
+  11. elective_group_subjects.csv
+  12. sections.csv
+  13. student_enrollments.csv
+  14. subject_assignments.csv
+  15. timetable_versions.csv
+  16. timetable_entries.csv
+  17. attendance.csv
+  18. conflicts.csv
+  19. notifications.csv
+  20. admin_activity.csv
+  21. audit_logs.csv

@@ -1,0 +1,79 @@
+﻿id,department_id,code,name,credits,type
+16a2aae2-5923-4012-81f2-97b9f50d2c78,1bc253a2-c41e-4805-8932-1a17938d5616,SUB-001,Programming in Python,2,Theory
+8a2807d8-513e-4555-89a2-4b5aad072242,81ff08f2-0581-4b3b-b4fb-21679b37cb84,SUB-002,Data Structures,3,Theory
+0306527e-9e97-4457-93b4-023223f7be00,16e50a69-7f24-4ecb-97b2-0d3801d1eff1,SUB-003,Database Management Systems,3,Lab
+b0803420-868c-4a7d-a85e-4ede1c869fa9,544ae728-9e23-4fa2-be09-8a6dba5272c5,SUB-004,Operating Systems,3,Theory
+e0cd9772-d643-4226-8390-af6ac0a32bc9,869730f9-190f-446c-962e-04e2cb2df308,SUB-005,Computer Networks,3,Theory
+1952ab65-15fb-40be-b5cf-b674bfe5e78c,11a4d1ab-97ab-4f96-aff7-3c38619338f5,SUB-006,Machine Learning,2,Lab
+cac51594-efc9-46a5-886d-abb8174a8c91,c4804568-20af-45ea-a8ab-9b30b13151d7,SUB-007,Artificial Intelligence,3,Lab
+32d1d03f-cf4c-4fba-87d2-439fddd46bcc,7643fcdd-fb30-4d0d-9a30-d70bfe844d90,SUB-008,Data Mining,4,Lab
+c55ef1ac-c015-49e8-9c62-f1dc5eaf8ecb,1bc253a2-c41e-4805-8932-1a17938d5616,SUB-009,Cloud Computing,2,Lab
+fab7f402-604b-4d8d-abb9-f373bafdb48f,81ff08f2-0581-4b3b-b4fb-21679b37cb84,SUB-010,Cyber Security,4,Theory
+736dc9e0-d1a8-4483-86e3-a6a128930217,16e50a69-7f24-4ecb-97b2-0d3801d1eff1,SUB-011,Web Technologies,4,Lab
+b85944bd-b947-40cc-ba9d-826f4bc22574,544ae728-9e23-4fa2-be09-8a6dba5272c5,SUB-012,Software Engineering,2,Theory
+924f7b19-9d6b-49e9-8a89-35609e755ef7,869730f9-190f-446c-962e-04e2cb2df308,SUB-013,Big Data Analytics,3,Theory
+788dadbb-7c26-484d-834e-8f711880a084,11a4d1ab-97ab-4f96-aff7-3c38619338f5,SUB-014,Deep Learning,3,Lab
+711cf71c-e6ba-433e-bea3-9393fe22a420,c4804568-20af-45ea-a8ab-9b30b13151d7,SUB-015,Natural Language Processing,4,Lab
+dd0aeb63-79ab-4107-9c52-69a96e28bf08,7643fcdd-fb30-4d0d-9a30-d70bfe844d90,SUB-016,Computer Vision,2,Lab
+822c5bc5-f450-4487-be7f-a1d9811dfac8,1bc253a2-c41e-4805-8932-1a17938d5616,SUB-017,Statistics,3,Theory
+ac6df348-2ad1-439e-ab08-8c783b7a036f,81ff08f2-0581-4b3b-b4fb-21679b37cb84,SUB-018,Discrete Mathematics,2,Theory
+2fe8676b-b2d3-4243-a2b2-1206b2cf7b54,16e50a69-7f24-4ecb-97b2-0d3801d1eff1,SUB-019,Linear Algebra,3,Theory
+c0b755bc-1e42-4128-a323-851dfea805c9,544ae728-9e23-4fa2-be09-8a6dba5272c5,SUB-020,Probability,3,Theory
+5b56c366-cfee-49e7-a1ce-fe58b3753995,869730f9-190f-446c-962e-04e2cb2df308,SUB-021,Java Programming,2,Lab
+d175f546-7e44-4f83-ac42-8b47d5263cf5,11a4d1ab-97ab-4f96-aff7-3c38619338f5,SUB-022,C Programming,4,Theory
+104c3cc1-dac5-4f0e-8b18-0acbf9e51ece,c4804568-20af-45ea-a8ab-9b30b13151d7,SUB-023,Object Oriented Programming,2,Lab
+677984e9-d73b-46d3-99bd-8ebe755975f0,7643fcdd-fb30-4d0d-9a30-d70bfe844d90,SUB-024,Mobile Application Development,3,Theory
+b5c0e686-f31e-451e-a1dd-46ce4cc6bde2,1bc253a2-c41e-4805-8932-1a17938d5616,SUB-025,Distributed Systems,4,Theory
+58f447d8-d4e4-4270-b0bf-cf9557a17fb3,81ff08f2-0581-4b3b-b4fb-21679b37cb84,SUB-026,DevOps,2,Theory
+5aa40d06-bb8b-4ec5-baa0-29ab7364fd18,16e50a69-7f24-4ecb-97b2-0d3801d1eff1,SUB-027,Information Security,2,Theory
+fd42f3d8-e8a9-4964-90fc-30f88ccbd0a5,544ae728-9e23-4fa2-be09-8a6dba5272c5,SUB-028,Data Visualization,4,Lab
+367351c3-8b91-46d4-81b9-ffa74213533c,869730f9-190f-446c-962e-04e2cb2df308,SUB-029,Research Methodology,4,Theory
+b3716de3-f773-47b1-997e-6e9f8efdd313,11a4d1ab-97ab-4f96-aff7-3c38619338f5,SUB-030,Advanced Algorithms,4,Lab
+3fcbe920-90e9-4116-bcfe-35347225bd1a,c4804568-20af-45ea-a8ab-9b30b13151d7,SUB-031,Computer Architecture,3,Lab
+e553ffc0-6b17-45cf-8220-6cbfa3c02f76,7643fcdd-fb30-4d0d-9a30-d70bfe844d90,SUB-032,Compiler Design,3,Theory
+d78c8ea9-b8e6-462c-8a03-2b0f8221198b,1bc253a2-c41e-4805-8932-1a17938d5616,SUB-033,Internet of Things,2,Theory
+858ef86d-3a2b-4f3b-9495-06a28a83adb0,81ff08f2-0581-4b3b-b4fb-21679b37cb84,SUB-034,Embedded Systems,4,Theory
+32b17d17-9826-4010-9e26-c22e58602c09,16e50a69-7f24-4ecb-97b2-0d3801d1eff1,SUB-035,Digital Signal Processing,2,Theory
+fa4f711e-7665-48c3-8f4a-4a33b1872d30,544ae728-9e23-4fa2-be09-8a6dba5272c5,SUB-036,Microprocessors,2,Theory
+3f7eef7f-1649-4acb-8af1-2cd9de2683f0,869730f9-190f-446c-962e-04e2cb2df308,SUB-037,Control Systems,4,Theory
+f8f13ad8-0582-492c-86db-0154814d49d9,11a4d1ab-97ab-4f96-aff7-3c38619338f5,SUB-038,Power Electronics,4,Theory
+899c067c-fcb9-4673-9c36-8096a7b9e424,c4804568-20af-45ea-a8ab-9b30b13151d7,SUB-039,Engineering Physics,4,Theory
+bb1b6871-e27f-4745-80ac-ff07ac7babf6,7643fcdd-fb30-4d0d-9a30-d70bfe844d90,SUB-040,Engineering Mathematics,3,Theory
+c9277716-33b0-4480-adfd-c5660ec9ba9b,1bc253a2-c41e-4805-8932-1a17938d5616,SUB-041,Engineering Chemistry,4,Theory
+34b0494e-2062-40f4-8319-d77685282726,81ff08f2-0581-4b3b-b4fb-21679b37cb84,SUB-042,Technical Communication,4,Theory
+a6565b9a-4f17-4582-ae1e-1376acae3a4a,16e50a69-7f24-4ecb-97b2-0d3801d1eff1,SUB-043,Professional Ethics,4,Theory
+6626dd67-d5c8-4ca0-8e70-0e926303eac8,544ae728-9e23-4fa2-be09-8a6dba5272c5,SUB-044,Entrepreneurship,4,Lab
+06ecf087-137d-4d88-889c-ca2d5c61e66f,869730f9-190f-446c-962e-04e2cb2df308,SUB-045,Project Management,2,Lab
+b6c81fd9-4ad0-4395-9ac1-80984a1f1724,11a4d1ab-97ab-4f96-aff7-3c38619338f5,SUB-046,Software Testing,4,Theory
+db2a21f7-3914-4fdd-a173-60906a214b10,c4804568-20af-45ea-a8ab-9b30b13151d7,SUB-047,Human Computer Interaction,4,Theory
+ea9f9593-c967-456a-80a2-f07bf72fe888,7643fcdd-fb30-4d0d-9a30-d70bfe844d90,SUB-048,Information Retrieval,2,Theory
+d8bf557d-2ac8-4b78-b10e-077f988293bb,1bc253a2-c41e-4805-8932-1a17938d5616,SUB-049,Data Engineering,3,Theory
+96b80d37-1c09-4c47-99a9-c87ba7371bad,81ff08f2-0581-4b3b-b4fb-21679b37cb84,SUB-050,Business Intelligence,3,Theory
+07b14895-900d-495d-a8fa-1f4858fe97f2,16e50a69-7f24-4ecb-97b2-0d3801d1eff1,SUB-051,Predictive Analytics,4,Lab
+aded94ba-9cdc-4d02-9ae9-be4f0763278a,544ae728-9e23-4fa2-be09-8a6dba5272c5,SUB-052,Blockchain Technology,3,Lab
+6344e7f0-f3c1-44b3-89b2-6e476b63bb99,869730f9-190f-446c-962e-04e2cb2df308,SUB-053,Generative AI,2,Lab
+2e5181be-de62-47c8-9bf3-b9ecf18dd776,11a4d1ab-97ab-4f96-aff7-3c38619338f5,SUB-054,Optimization Techniques,2,Lab
+cc739316-7a6a-4177-84dd-16c5ff90fbdb,c4804568-20af-45ea-a8ab-9b30b13151d7,SUB-055,Numerical Methods,3,Lab
+834ab2e4-be3c-4db5-a0a4-9ecea137f5f5,7643fcdd-fb30-4d0d-9a30-d70bfe844d90,SUB-056,Operations Research,4,Lab
+07ae052a-985a-44fb-aa02-06b4989d0cb8,1bc253a2-c41e-4805-8932-1a17938d5616,SUB-057,Statistics for Data Science,2,Theory
+a0126999-8150-4c12-a474-30b78bff8419,81ff08f2-0581-4b3b-b4fb-21679b37cb84,SUB-058,Agile Development,3,Theory
+9a9e3276-c150-4a0b-a328-8d3cc251bd0a,16e50a69-7f24-4ecb-97b2-0d3801d1eff1,SUB-059,UI UX Design,4,Lab
+4b604e5a-2bc0-4a11-a795-ad4c2d3cfe7e,544ae728-9e23-4fa2-be09-8a6dba5272c5,SUB-060,Full Stack Development,2,Lab
+0d1821f7-208a-4e57-b047-7548846bc685,869730f9-190f-446c-962e-04e2cb2df308,SUB-061,Secure Coding,3,Theory
+e339228d-742e-4b5d-88ff-94fe9f4deb6f,11a4d1ab-97ab-4f96-aff7-3c38619338f5,SUB-062,Ethical Hacking,2,Theory
+992a2ab9-20e9-4df4-bdca-15eebf2d4573,c4804568-20af-45ea-a8ab-9b30b13151d7,SUB-063,Digital Forensics,3,Theory
+b19ce59a-b8a8-4fc7-aeb9-110e51f34944,7643fcdd-fb30-4d0d-9a30-d70bfe844d90,SUB-064,Network Security,2,Theory
+27351cce-b06b-4ec5-aa51-4689b66716b0,1bc253a2-c41e-4805-8932-1a17938d5616,SUB-065,Data Privacy,2,Lab
+e570ceed-82d9-4911-b299-1d6cf2786f53,81ff08f2-0581-4b3b-b4fb-21679b37cb84,SUB-066,Cloud Security,2,Theory
+446d240e-20cb-4fe8-acad-928e29480e2e,16e50a69-7f24-4ecb-97b2-0d3801d1eff1,SUB-067,AI Ethics,4,Theory
+8c0e9f66-746a-405c-9d10-e3080d4bda49,544ae728-9e23-4fa2-be09-8a6dba5272c5,SUB-068,MLOps,2,Lab
+f4d73ee1-8acd-4014-92d8-a194b9f312e1,869730f9-190f-446c-962e-04e2cb2df308,SUB-069,Reinforcement Learning,2,Theory
+fbac5182-f8dc-4d69-b70e-d0f388098ca4,11a4d1ab-97ab-4f96-aff7-3c38619338f5,SUB-070,Time Series Analysis,4,Theory
+728b1f65-2132-4a92-9dae-14f9ee525c20,c4804568-20af-45ea-a8ab-9b30b13151d7,SUB-071,Computer Graphics,4,Theory
+5e209b01-6771-4c12-9bfc-970ea3135f3d,7643fcdd-fb30-4d0d-9a30-d70bfe844d90,SUB-072,Parallel Computing,3,Lab
+9b25ba19-01ff-46f0-abf3-b4718b29097b,1bc253a2-c41e-4805-8932-1a17938d5616,SUB-073,High Performance Computing,4,Theory
+93af50d4-93fd-42da-ac8d-01cd46b0a5d2,81ff08f2-0581-4b3b-b4fb-21679b37cb84,SUB-074,Research Lab,2,Lab
+fc83c86c-a328-4c83-aec7-272f1c2283d9,16e50a69-7f24-4ecb-97b2-0d3801d1eff1,SUB-075,Programming Lab,4,Lab
+f4634abb-e510-4077-93e3-5848b98c747d,544ae728-9e23-4fa2-be09-8a6dba5272c5,SUB-076,Database Lab,2,Lab
+57b064d1-1136-4849-aa38-6f81b8492f45,869730f9-190f-446c-962e-04e2cb2df308,SUB-077,Machine Learning Lab,3,Theory
+6558ab24-3d50-4ff6-9083-94fcd9b2e580,11a4d1ab-97ab-4f96-aff7-3c38619338f5,SUB-078,Computer Networks Lab,4,Lab

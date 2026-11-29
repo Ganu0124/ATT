@@ -1,0 +1,25 @@
+metric_name,count,category,notes
+Total Schools,5,Academics,Official Amrita Mysuru Schools
+Total Departments,7,Academics,"Official Departments (CS, Management, Visual Media, Sciences, Languages, Math)"
+Total Programs,20,Academics,"BCA, MCA, BBA, B.Com, MBA, B.Sc., Ph.D."
+Total Faculty,114,Faculty,48 Official Verified + 66 Synthetic for Stress Testing
+Total Senior Faculty (Prof / Sr. Gd),20,Faculty,Senior Professors & Sr. Grade Assistant Professors
+Total Associate Professors,16,Faculty,Associate Professors across departments
+Total Assistant Professors,56,Faculty,Regular Assistant Professors
+Total Junior / New Faculty,49,Faculty,"Junior, Visiting, Contract, and Newly Appointed Faculty"
+Total HODs / Chairpersons,6,Faculty,Officially Identified Chairpersons & Principals
+Total Subjects,182,Curriculum,32 Verified + 150 Synthetic
+Total Verified Subjects,32,Curriculum,Extracted from official curriculum documentation
+Total Synthetic Subjects,150,Curriculum,"Standardized CS, Business & Media subject templates"
+Total Sections,100,Academics,Section cohorts with realistic student counts (35-60)
+Total Rooms,56,Infrastructure,"Classrooms, Halls & Auditoriums across capacity tiers (30-200, 1200)"
+Total Laboratories,14,Infrastructure,"Programming, AI, Cyber Security, Visual Media, Science Labs"
+Total Facilities,8,Infrastructure,"Amriteshwari Hall, Digital Library, Gym, Medical, Transport, etc."
+Total Time Slots,10,Scheduling Grid,Configurable Monday-Saturday slots with Tea & Lunch breaks
+Total CSP Test Cases,55,Validation Suite,Exceeds requirement of 50 test cases (55 cases total)
+Total Dynamic Rescheduling Test Cases,10,Validation Suite,10 distinct incremental rescheduling scenarios
+Official Verified Records,134,Data Quality Audit,Data source = OFFICIAL_VERIFIED
+Synthetic Test Records,7552,Data Quality Audit,Data source = SYNTHETIC_TEST_DATA
+Missing Records,0,Data Quality Audit,Zero orphaned foreign keys
+Duplicate Records,0,Data Quality Audit,Zero duplicate IDs across all tables
+Invalid Records,0,Data Quality Audit,100% schema and constraint compliance

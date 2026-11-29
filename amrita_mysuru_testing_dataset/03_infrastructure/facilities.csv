@@ -1,0 +1,9 @@
+facility_id,facility_name,facility_type,capacity,building,description,availability,data_source,source_url
+FACIL_001,Amriteshwari Hall,Auditorium / Multipurpose Hall,1200,Main Academic Block,"1200-capacity auditorium for major conventions, fests, conferences",Active,OFFICIAL_VERIFIED,https://www.amrita.edu/campus/mysuru/facilities/
+FACIL_002,Central Digital Library,Library,300,Library Block,"Automated digital library with integrated LMS, e-journals, reading rooms",Active,OFFICIAL_VERIFIED,https://www.amrita.edu/campus/mysuru/facilities/
+FACIL_003,Multi-Gymnasium & Fitness Centre,Sports / Fitness,80,Sports Complex,Modern multi-gym with professional fitness trainers,Active,OFFICIAL_VERIFIED,https://www.amrita.edu/campus/mysuru/facilities/
+FACIL_004,Campus Medical Centre & Health Clinic,Medical Facility,20,Student Amenities Block,"Resident doctor, first aid, emergency ambulance support",Active,OFFICIAL_VERIFIED,https://www.amrita.edu/campus/mysuru/facilities/
+FACIL_005,Seminar Hall 1,Seminar Hall,200,Main Academic Block,Air-conditioned seminar hall with dual projectors and surround sound,Active,OFFICIAL_VERIFIED,https://www.amrita.edu/campus/mysuru/facilities/
+FACIL_006,Seminar Hall 2,Seminar Hall,150,Computing Block,Interactive smart seminar hall with live streaming facilities,Active,OFFICIAL_VERIFIED,https://www.amrita.edu/campus/mysuru/facilities/
+FACIL_007,Student Cafeteria & Food Court,Dining,400,Amenities Block,Hygienic vegetarian food court for students and staff,Active,OFFICIAL_VERIFIED,https://www.amrita.edu/campus/mysuru/facilities/
+FACIL_008,Campus Transport Fleet,Transport,600,Transport Depot,Dedicated buses connecting all major Mysuru city routes,Active,OFFICIAL_VERIFIED,https://www.amrita.edu/campus/mysuru/facilities/

@@ -1,0 +1,19 @@
+Gate_ID,Decision_Pillar,Evaluation_Criteria,Verified_Evidence,Current_Status,Release_Decision,Responsible_Party,Remediation_Action
+GATE-TECH-01,A. Technical Readiness,Automated Backend Test Discovery (76 Tests),76 of 76 tests passed in 7.646s with 0 errors,VERIFIED,GO,QA Lead,None required
+GATE-TECH-02,A. Technical Readiness,Zero-Trust Security & RBAC Enforcement,12 of 12 security scenarios passed strictly,VERIFIED,GO,Security Officer,None required
+GATE-TECH-03,A. Technical Readiness,Timetable Generation Feasibility (H1-H20),71 of 71 placed with 0 hard violations,VERIFIED,GO,Engine Lead,None required
+GATE-TECH-04,A. Technical Readiness,Deterministic Reproducibility (Seed=42),100% bit-for-bit identical coordinates across 3 runs,VERIFIED,GO,Engine Lead,None required
+GATE-TECH-05,A. Technical Readiness,Minimal-Perturbation Automatic Repair,Resolved conflict in 1.463s preserving locked entries,VERIFIED,GO,Engine Lead,None required
+GATE-TECH-06,A. Technical Readiness,Frontend Web Compilation (33 Routes),Next.js 16.3 static type checks passed with 0 errors,VERIFIED,GO,Frontend Lead,None required
+GATE-TECH-07,A. Technical Readiness,Operational Database Persistence (att.db),30 tables populated with 0 integrity check errors,VERIFIED,GO,Database Admin,None required
+GATE-STAGE-01,B. Staging Readiness,Staging Host Integration & Boot Sequence,FastAPI and Next.js boot cleanly with real endpoints,VERIFIED STAGING,GO,DevOps Engineer,None required
+GATE-STAGE-02,B. Staging Readiness,Intranet Supervised CSE Pilot Readiness,Operational data loaded for 4-year CSE curriculum,VERIFIED STAGING,CONDITIONAL GO,Head of CSE,Deploy on campus intranet for 4-week pilot
+GATE-STAGE-03,B. Staging Readiness,Database Disaster Recovery Isolation Drill,Restored in 0.0017s with 30/30 tables matched,VERIFIED LOCAL,GO,Database Admin,None required
+GATE-PROD-01,C. Public Production,Supabase Cloud PostgREST Endpoint Access,HTTP 403 Forbidden due to unapplied RLS policies,BLOCKED,NO-GO,Database Admin,Execute ATT_SUPABASE_MIGRATION.sql in Supabase SQL Editor
+GATE-PROD-02,C. Public Production,Git Repository Credential Cleanliness,Commit a3d890b in git history contains exposed keys,BLOCKED,NO-GO,Security Officer,Rotate API keys in Supabase console and scrub git history
+GATE-PROD-03,C. Public Production,Institutional Domain & DNS Resolution,NXDOMAIN for att.amrita.edu and att-api.amrita.edu,BLOCKED,NO-GO,Campus ICT Director,Provision DNS A-records pointing to reverse proxy IP
+GATE-PROD-04,C. Public Production,OS Automated Backup Task Scheduling,Zero ATT tasks registered in Windows Task Scheduler,PENDING,NO-GO,System Admin,Register ATT_POSTGRES_BACKUP.ps1 via schtasks /create
+GATE-PROD-05,C. Public Production,Automated Reverse Proxy HTTPS Issuance,Caddy / Nginx templates valid but blocked by DNS,BLOCKED,NO-GO,Campus ICT Director,Issue ACME certificates upon DNS resolution
+GATE-INST-01,D. Institutional Acceptance,Human User Acceptance Testing (20 Cases),20 test cases preserved in PENDING state in Excel,PENDING,PENDING,UAT Committee,Execute 20 human test cases during CSE departmental pilot
+GATE-INST-02,D. Institutional Acceptance,Pilot KPI Monitoring & Quality Framework,12 KPIs staged in ATT_CSE_PILOT_EVALUATION.xlsx,PENDING,PENDING,Timetable Chair,Record weekly metrics during 4-week pilot evaluation
+GATE-INST-03,D. Institutional Acceptance,Executive Handover Sign-Offs (10 Roles),10 stakeholder signature lines preserved blank,PENDING,PENDING,Campus Leadership,Obtain physical signatures from Campus Director and Dean

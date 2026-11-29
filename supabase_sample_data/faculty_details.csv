@@ -1,0 +1,31 @@
+id,profile_id,designation,qualification,specialization,max_hours_per_week,max_consecutive_classes,created_at,updated_at
+3bf34ec4-0b5d-46b8-9317-fcb20474b2ef,fdbeac74-3e7c-4cb1-b7dc-13fcaf09e288,Senior Lecturer,M.Tech in Software Engineering,Machine Learning & Neural Networks,16,2,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+f73b5572-9372-41da-84bd-feddbee08545,4515d2a9-b48f-48d7-b62c-b30d80fc5937,Associate Professor,M.Tech in Software Engineering,Machine Learning & Neural Networks,20,2,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+2415118c-5dbf-4c00-8a72-ba9ceab05536,30db582a-abf9-45b6-9152-3ba414f2ee89,Senior Lecturer,Ph.D. in AI & Robotics,Machine Learning & Neural Networks,20,3,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+bd03e3fe-bc5a-46c3-aa34-f6ec9ce7f5b1,ac161acb-c9f9-45e2-9fe2-991674edc7a4,Professor,M.Tech in Data Science,Distributed Systems & Cloud,18,2,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+7b754884-a824-4691-ad57-354c6c5ff82e,8d4d759f-9fa4-4f7d-9e02-66b7845d8008,Assistant Professor,M.Tech in Software Engineering,Database Query Optimization,18,2,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+e60076de-4799-4c72-a559-bf01f1b36f21,f192584b-94b4-4187-b854-29e8e6ca2d2b,Associate Professor,Ph.D. in AI & Robotics,Database Query Optimization,16,2,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+bca3221e-aa90-40b6-a507-815ddb702989,23a4a2a1-1b58-4a75-8af7-2475659c1734,Assistant Professor,Ph.D. in VLSI,Computer Vision,18,3,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+290ca342-2c93-41aa-9321-6936fa75da45,8d1d7b8e-3a2d-4541-bb01-86d05608c64e,Associate Professor,Ph.D. in Computer Science,Database Query Optimization,16,3,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+8d4c3646-ed21-4485-991c-f107eb517846,ebb1e478-9643-42d2-8c8b-d179c829d666,Associate Professor,Ph.D. in AI & Robotics,Database Query Optimization,20,3,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+67c5c2df-d843-4173-9dbb-468b694529db,52d2cfad-e8d0-48a8-81f1-b2c719959773,Associate Professor,Ph.D. in AI & Robotics,Machine Learning & Neural Networks,18,3,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+0ba580db-7c51-4908-a5e6-81c7be33714c,c52845a5-5a68-4f38-bf85-ef69ddcf3625,Assistant Professor,M.Tech in Data Science,Machine Learning & Neural Networks,20,3,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+2c4a60db-4d3f-4bbb-9d8a-e16781c74be8,fda8e2e0-96da-4e77-904a-a5491ddd633c,Senior Lecturer,M.Tech in Software Engineering,Cybersecurity & Cryptography,16,2,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+a359bb3e-4301-4a27-8568-08c2865cb50b,8e78e4a2-7078-4750-b2ea-390dcb8c31c9,Assistant Professor,Ph.D. in AI & Robotics,Embedded Systems,20,2,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+02027fe3-c89f-4433-a441-337057ce3742,5387301d-024b-443d-a7f7-c663eb2f174d,Professor,M.Tech in Software Engineering,Database Query Optimization,20,3,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+dac5a148-ad40-47a8-8d6b-f66c1fddf079,522401f3-82ee-4fdd-bd3d-2aadaaa9e79e,Senior Lecturer,M.Tech in Software Engineering,Embedded Systems,16,3,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+7fd2a364-4d1f-4813-b423-2e107e94e000,66cc156c-4cfd-4259-93b5-f19869e05bc4,Associate Professor,M.Tech in Data Science,Machine Learning & Neural Networks,22,2,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+148d219b-aa42-4b2a-ae56-1975d3368a86,1259b2d0-0b59-48e5-822d-3aa687048ecd,Associate Professor,M.Tech in Data Science,Database Query Optimization,16,3,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+0aa66d10-bf5c-4571-8f42-e86e976905d0,85cc50e8-1c99-4149-ab1a-64f0416d02b8,Assistant Professor,Ph.D. in Computer Science,Computer Vision,20,3,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+6bb7d553-ecce-4fea-8d43-933988f4c814,d6a08a2d-9b1b-467b-928a-f949ec9cce5b,Senior Lecturer,M.Tech in Data Science,Database Query Optimization,20,2,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+9bc98750-0150-43e1-b648-972876633dcf,9e6c633a-dac5-4d32-8c29-cf5a371d0df3,Associate Professor,Ph.D. in VLSI,Computer Vision,22,2,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+d55a3dab-cf00-4d42-8632-44a2f91d0fd3,63a87144-5c8e-436d-acb6-07e6e3893f9f,Assistant Professor,Ph.D. in VLSI,Embedded Systems,16,3,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+723f1f41-e1eb-4d12-a9ac-ea0cf9b5efaf,c686d22b-878c-4dcb-aaef-4e182318fdcb,Assistant Professor,Ph.D. in AI & Robotics,Database Query Optimization,20,3,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+091871be-8629-44c5-9009-9c194b264ddc,ee9340ce-29db-43d1-8fd3-287366074fdb,Senior Lecturer,Ph.D. in VLSI,Computer Vision,18,3,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+39c2681e-381c-4411-ab5c-129f78490ce2,2291d50e-26dd-406f-9cde-324b7765278b,Associate Professor,Ph.D. in Computer Science,Cybersecurity & Cryptography,20,2,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+c67f2a1a-584b-4901-9db5-a055b27139cf,2b14db41-404c-4efd-bd55-2a57e9a85719,Associate Professor,M.Tech in Data Science,Distributed Systems & Cloud,18,2,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+483c21ba-c6b3-426b-b12b-8be469fdfffc,b23501ca-5015-4bd3-8494-25461ec01f67,Professor,Ph.D. in Computer Science,Distributed Systems & Cloud,22,2,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+bfca20f3-84a5-4474-8dce-bc7e6f94e68e,17cd7136-d879-423f-9aea-5bd62db3274f,Senior Lecturer,Ph.D. in VLSI,Computer Vision,18,3,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+00da2ffa-111e-4d68-8e50-fd454214da4e,452bdc44-8148-43a4-a0f0-7e06072e13f8,Senior Lecturer,Ph.D. in VLSI,Distributed Systems & Cloud,18,2,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+0563060c-8511-4541-b346-0ff8bb860372,04bfcfa1-5334-43f4-ac72-3d73e14d157e,Professor,Ph.D. in VLSI,Distributed Systems & Cloud,18,3,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+b58ece31-f046-44d4-a2b0-b381cddfc004,903bcebf-9f18-464c-a8d7-0d2a11960fe2,Professor,M.Tech in Software Engineering,Distributed Systems & Cloud,16,3,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00

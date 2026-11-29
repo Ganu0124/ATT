@@ -1,0 +1,78 @@
+building,floor_level,floor_name,room_code,room_name,department,room_type,capacity,verification_status
+Amenities Block,1,Ground Floor,FACIL_007,Student Cafeteria & Food Court,Campus Facility,Other Facility,400,Verified
+Block 1,1,Ground Floor,CL-101,Computer Lab 1 (Programming),Department of Computer Science,Computer Laboratory,40,Verified
+Block 1,1,Ground Floor,CL-102,Computer Lab 2 (Software Development),Department of Computer Science,Computer Laboratory,40,Verified
+Block 1,1,Ground Floor,CL-103,Computer Lab 3 (Data Science & AI),Department of Computer Science,Computer Laboratory,40,Verified
+Block 1,1,Ground Floor,CL-104,Computer Lab 4 (Cyber Security),Department of Computer Science,Computer Laboratory,40,Verified
+Block 1,1,Ground Floor,CL-105,Computer Lab 5 (Database Systems),Department of Computer Science,Computer Laboratory,40,Verified
+Block 1,1,Ground Floor,CO-140,Classroom 40,Department of Computer Science,General Classroom,100,Requires Manual Verification
+Block 1,1,Ground Floor,CO-148,Classroom 48,Department of Computer Science,General Classroom,30,Requires Manual Verification
+Block 1,1,Ground Floor,CO-152,Classroom 52,Department of Computer Science,General Classroom,50,Requires Manual Verification
+Block 1,1,Ground Floor,FACIL_001,Amriteshwari Hall,Campus Facility,Other Facility,1200,Verified
+Block 1,1,Ground Floor,LAB-SYN-09,Synthetic Networking Lab 9,Department of Computer Science,Specialized Laboratory,40,Requires Manual Verification
+Block 1,1,Ground Floor,LAB-SYN-10,Synthetic Multimedia Lab 10,Department of Computer Science,Specialized Laboratory,40,Requires Manual Verification
+Block 1,1,Ground Floor,LAB-SYN-11,Synthetic Data Science Lab 11,Department of Computer Science,Computer Laboratory,40,Requires Manual Verification
+Block 1,1,Ground Floor,LAB-SYN-12,Synthetic Hardware Lab 12,Department of Computer Science,Specialized Laboratory,30,Requires Manual Verification
+Block 1,1,Ground Floor,LAB-SYN-13,Synthetic Language Lab 13,Department of Computer Science,Specialized Laboratory,40,Requires Manual Verification
+Block 1,1,Ground Floor,LAB-SYN-14,Synthetic IoT & Robotics Lab 14,Department of Computer Science,Specialized Laboratory,50,Requires Manual Verification
+Block 1,1,Ground Floor,MA-104,Seminar Hall 4,General Pool,General Classroom,120,Requires Manual Verification
+Block 1,1,Ground Floor,MA-120,Seminar Hall 20,General Pool,General Classroom,150,Requires Manual Verification
+Block 1,1,Ground Floor,MA-128,Classroom 28,General Pool,General Classroom,80,Requires Manual Verification
+Block 1,1,Ground Floor,MA-136,Laboratory 36,General Pool,Specialized Laboratory,200,Requires Manual Verification
+Block 1,1,Ground Floor,SC-112,Seminar Hall 12,General Pool,General Classroom,150,Requires Manual Verification
+Block 1,1,Ground Floor,SC-116,Laboratory 16,General Pool,Specialized Laboratory,120,Requires Manual Verification
+Block 1,1,Ground Floor,SC-132,Seminar Hall 32,General Pool,General Classroom,200,Requires Manual Verification
+Block 1,1,Ground Floor,VI-108,Laboratory 8,General Pool,Specialized Laboratory,30,Requires Manual Verification
+Block 1,1,Ground Floor,VI-124,Classroom 24,General Pool,General Classroom,60,Requires Manual Verification
+Block 1,1,Ground Floor,VI-144,Classroom 44,General Pool,General Classroom,80,Requires Manual Verification
+Block 1,2,First Floor,CO-201,Classroom 1,Department of Computer Science,General Classroom,40,Requires Manual Verification
+Block 1,2,First Floor,CO-205,Laboratory 5,Department of Computer Science,Computer Laboratory,40,Requires Manual Verification
+Block 1,2,First Floor,CO-221,Seminar Hall 21,Department of Computer Science,General Classroom,150,Requires Manual Verification
+Block 1,2,First Floor,CO-225,Laboratory 25,Department of Computer Science,Computer Laboratory,120,Requires Manual Verification
+Block 1,2,First Floor,CO-237,Classroom 37,Department of Computer Science,General Classroom,60,Requires Manual Verification
+Block 1,2,First Floor,FACIL_005,Seminar Hall 1,Campus Facility,General Classroom,200,Verified
+Block 1,2,First Floor,FACIL_006,Seminar Hall 2,Campus Facility,General Classroom,150,Verified
+Block 1,2,First Floor,MA-209,Seminar Hall 9,General Pool,General Classroom,200,Requires Manual Verification
+Block 1,2,First Floor,MA-217,Classroom 17,General Pool,General Classroom,60,Requires Manual Verification
+Block 1,2,First Floor,MA-233,Seminar Hall 33,General Pool,General Classroom,150,Requires Manual Verification
+Block 1,2,First Floor,MA-241,Classroom 41,General Pool,General Classroom,30,Requires Manual Verification
+Block 1,2,First Floor,MA-249,Seminar Hall 49,General Pool,General Classroom,150,Requires Manual Verification
+Block 1,2,First Floor,MA-253,Classroom 53,General Pool,General Classroom,60,Requires Manual Verification
+Block 1,2,First Floor,SC-213,Classroom 13,General Pool,General Classroom,100,Requires Manual Verification
+Block 1,2,First Floor,SC-229,Classroom 29,General Pool,General Classroom,60,Requires Manual Verification
+Block 1,2,First Floor,SC-245,Classroom 45,General Pool,General Classroom,40,Requires Manual Verification
+Block 1,2,First Floor,VM-201,Visual Media Production Lab,Department of Visual Media and Communication,Specialized Laboratory,35,Verified
+Block 1,3,Second Floor,CO-302,Classroom 2,Department of Computer Science,General Classroom,80,Requires Manual Verification
+Block 1,3,Second Floor,CO-314,Seminar Hall 14,Department of Computer Science,General Classroom,120,Requires Manual Verification
+Block 1,3,Second Floor,MA-310,Classroom 10,General Pool,General Classroom,40,Requires Manual Verification
+Block 1,3,Second Floor,MA-318,Seminar Hall 18,General Pool,General Classroom,150,Requires Manual Verification
+Block 1,3,Second Floor,MA-322,Classroom 22,General Pool,General Classroom,80,Requires Manual Verification
+Block 1,3,Second Floor,MA-334,Classroom 34,General Pool,General Classroom,80,Requires Manual Verification
+Block 1,3,Second Floor,MA-338,Seminar Hall 38,General Pool,General Classroom,200,Requires Manual Verification
+Block 1,3,Second Floor,MA-346,Classroom 46,General Pool,General Classroom,80,Requires Manual Verification
+Block 1,3,Second Floor,MA-350,Seminar Hall 50,General Pool,General Classroom,120,Requires Manual Verification
+Block 1,3,Second Floor,SC-301,Physics Laboratory,Department of Sciences,Specialized Laboratory,45,Verified
+Block 1,3,Second Floor,SC-302,Chemistry Laboratory,Department of Sciences,Specialized Laboratory,45,Verified
+Block 1,3,Second Floor,VI-306,Laboratory 6,General Pool,Specialized Laboratory,60,Requires Manual Verification
+Block 1,3,Second Floor,VI-326,Laboratory 26,General Pool,Specialized Laboratory,60,Requires Manual Verification
+Block 1,3,Second Floor,VI-330,Classroom 30,General Pool,General Classroom,100,Requires Manual Verification
+Block 1,3,Second Floor,VI-342,Classroom 42,General Pool,General Classroom,50,Requires Manual Verification
+Block 1,3,Second Floor,VI-354,Seminar Hall 54,General Pool,General Classroom,120,Requires Manual Verification
+Block 1,4,Third Floor,MA-407,Laboratory 7,General Pool,Specialized Laboratory,40,Requires Manual Verification
+Block 1,4,Third Floor,MA-423,Classroom 23,General Pool,General Classroom,80,Requires Manual Verification
+Block 1,4,Third Floor,MA-435,Laboratory 35,General Pool,Specialized Laboratory,60,Requires Manual Verification
+Block 1,4,Third Floor,MA-439,Classroom 39,General Pool,General Classroom,60,Requires Manual Verification
+Block 1,4,Third Floor,MA-443,Classroom 43,General Pool,General Classroom,30,Requires Manual Verification
+Block 1,4,Third Floor,MA-451,Classroom 51,General Pool,General Classroom,30,Requires Manual Verification
+Block 1,4,Third Floor,SC-419,Seminar Hall 19,General Pool,General Classroom,120,Requires Manual Verification
+Block 1,4,Third Floor,SC-427,Seminar Hall 27,General Pool,General Classroom,150,Requires Manual Verification
+Block 1,4,Third Floor,SC-447,Seminar Hall 47,General Pool,General Classroom,150,Requires Manual Verification
+Block 1,4,Third Floor,VI-403,Classroom 3,General Pool,General Classroom,30,Requires Manual Verification
+Block 1,4,Third Floor,VI-411,Classroom 11,General Pool,General Classroom,100,Requires Manual Verification
+Block 1,4,Third Floor,VI-415,Laboratory 15,General Pool,Specialized Laboratory,80,Requires Manual Verification
+Block 1,4,Third Floor,VI-431,Seminar Hall 31,General Pool,General Classroom,200,Requires Manual Verification
+Block 1,4,Third Floor,VI-455,Seminar Hall 55,General Pool,General Classroom,120,Requires Manual Verification
+Library Block,1,Ground Floor,FACIL_002,Central Digital Library,Campus Facility,Other Facility,300,Verified
+Sports Complex,1,Ground Floor,FACIL_003,Multi-Gymnasium & Fitness Centre,Campus Facility,Other Facility,80,Verified
+Student Amenities Block,1,Ground Floor,FACIL_004,Campus Medical Centre & Health Clinic,Campus Facility,Other Facility,20,Verified
+Transport Depot,1,Ground Floor,FACIL_008,Campus Transport Fleet,Campus Facility,Other Facility,600,Verified

@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect, useRef } from 'react';
+import { useState, useEffect, useRef, useCallback } from 'react';
 import { useRouter } from 'next/navigation';
 import { useThemeStore } from '@/store/theme';
 import { useAuthStore } from '@/store/auth';
@@ -22,17 +22,25 @@ export default function Header() {
   const searchRef = useRef<HTMLDivElement>(null);
   const searchTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
 
-  useEffect(() => {
-    loadNotifications();
-  }, []);
-
-  const loadNotifications = async () => {
+  const loadNotifications = useCallback(async () => {
     try {
       const data = await api.getNotifications() as Notification[];
       setNotifications(data);
       setUnreadCount(data.filter((n) => !n.is_read).length);
     } catch { /* ignore */ }
-  };
+  }, []);
+
+  useEffect(() => {
+    let active = true;
+    api.getNotifications().then((data) => {
+      if (active) {
+        const notes = data as Notification[];
+        setNotifications(notes);
+        setUnreadCount(notes.filter((n) => !n.is_read).length);
+      }
+    }).catch(() => {});
+    return () => { active = false; };
+  }, []);
 
   const handleSearch = (value: string) => {
     setSearchQuery(value);
@@ -180,7 +188,7 @@ export default function Header() {
         {/* User avatar */}
         {user && (
           <div className="w-10 h-10 rounded-xl flex items-center justify-center text-sm font-bold text-white" style={{ background: 'linear-gradient(135deg, var(--color-primary), var(--color-secondary))' }}>
-            {user.full_name.charAt(0).toUpperCase()}
+            {(user.name || user.email || 'U').charAt(0).toUpperCase()}
           </div>
         )}
       </div>

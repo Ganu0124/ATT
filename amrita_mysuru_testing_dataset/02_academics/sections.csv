@@ -1,0 +1,101 @@
+section_id,program,semester,section_name,academic_year,student_count,class_teacher,data_source
+SEC_PRG_BCA_1_A,Bachelor of Computer Applications (BCA),1,BCA-Sem1-A,2026-2027,54,Meghana A. R.,SYNTHETIC_TEST_DATA
+SEC_PRG_BCA_1_B,Bachelor of Computer Applications (BCA),1,BCA-Sem1-B,2026-2027,37,Karthik Deshmukh,SYNTHETIC_TEST_DATA
+SEC_PRG_BCA_2_A,Bachelor of Computer Applications (BCA),2,BCA-Sem2-A,2026-2027,59,Namratha D. S.,SYNTHETIC_TEST_DATA
+SEC_PRG_BCA_2_B,Bachelor of Computer Applications (BCA),2,BCA-Sem2-B,2026-2027,56,Vijayalakshmi M. K.,SYNTHETIC_TEST_DATA
+SEC_PRG_BCA_3_A,Bachelor of Computer Applications (BCA),3,BCA-Sem3-A,2026-2027,42,Madhav Menon,SYNTHETIC_TEST_DATA
+SEC_PRG_BCA_3_B,Bachelor of Computer Applications (BCA),3,BCA-Sem3-B,2026-2027,41,Sanjay Santhosh,SYNTHETIC_TEST_DATA
+SEC_PRG_BCA_4_A,Bachelor of Computer Applications (BCA),4,BCA-Sem4-A,2026-2027,35,Dr. Ramya K. Prasad,SYNTHETIC_TEST_DATA
+SEC_PRG_BCA_4_B,Bachelor of Computer Applications (BCA),4,BCA-Sem4-B,2026-2027,42,Pranav Pillai,SYNTHETIC_TEST_DATA
+SEC_PRG_BCA_AI_1_A,BCA (Artificial Intelligence & Data Science),1,BCA_AI-Sem1-A,2026-2027,54,Lakshmi Pillai,SYNTHETIC_TEST_DATA
+SEC_PRG_BCA_AI_2_A,BCA (Artificial Intelligence & Data Science),2,BCA_AI-Sem2-A,2026-2027,59,Dr. Priya Govindarajan,SYNTHETIC_TEST_DATA
+SEC_PRG_BCA_AI_3_A,BCA (Artificial Intelligence & Data Science),3,BCA_AI-Sem3-A,2026-2027,49,Pranav Rao,SYNTHETIC_TEST_DATA
+SEC_PRG_BCA_AI_4_A,BCA (Artificial Intelligence & Data Science),4,BCA_AI-Sem4-A,2026-2027,55,Rajesh Verma,SYNTHETIC_TEST_DATA
+SEC_PRG_BCA_UX_1_A,BCA (UI/UX and Game Design),1,BCA_UX-Sem1-A,2026-2027,41,Vandana Shetty,SYNTHETIC_TEST_DATA
+SEC_PRG_BCA_UX_2_A,BCA (UI/UX and Game Design),2,BCA_UX-Sem2-A,2026-2027,57,Nandini Nair,SYNTHETIC_TEST_DATA
+SEC_PRG_BCA_UX_3_A,BCA (UI/UX and Game Design),3,BCA_UX-Sem3-A,2026-2027,50,Madhav Kulkarni,SYNTHETIC_TEST_DATA
+SEC_PRG_BCA_UX_4_A,BCA (UI/UX and Game Design),4,BCA_UX-Sem4-A,2026-2027,42,Sanjay Santhosh,SYNTHETIC_TEST_DATA
+SEC_PRG_INT_MCA_1_A,Integrated BCA-MCA,1,INT_MCA-Sem1-A,2026-2027,55,Vandana Prasad,SYNTHETIC_TEST_DATA
+SEC_PRG_INT_MCA_1_B,Integrated BCA-MCA,1,INT_MCA-Sem1-B,2026-2027,35,Vandana Das,SYNTHETIC_TEST_DATA
+SEC_PRG_INT_MCA_2_A,Integrated BCA-MCA,2,INT_MCA-Sem2-A,2026-2027,59,Vandana Patil,SYNTHETIC_TEST_DATA
+SEC_PRG_INT_MCA_2_B,Integrated BCA-MCA,2,INT_MCA-Sem2-B,2026-2027,38,Deepak Sinha,SYNTHETIC_TEST_DATA
+SEC_PRG_INT_MCA_3_A,Integrated BCA-MCA,3,INT_MCA-Sem3-A,2026-2027,48,Chaitra Nagaraj,SYNTHETIC_TEST_DATA
+SEC_PRG_INT_MCA_3_B,Integrated BCA-MCA,3,INT_MCA-Sem3-B,2026-2027,40,Gautam Verma,SYNTHETIC_TEST_DATA
+SEC_PRG_INT_MCA_4_A,Integrated BCA-MCA,4,INT_MCA-Sem4-A,2026-2027,57,Bhavana Gowda,SYNTHETIC_TEST_DATA
+SEC_PRG_INT_MCA_4_B,Integrated BCA-MCA,4,INT_MCA-Sem4-B,2026-2027,49,Dr. Rekha Bhat,SYNTHETIC_TEST_DATA
+SEC_PRG_INT_MCA_AI_1_A,Integrated BCA-MCA (AI and Data Science),1,INT_MCA_AI-Sem1-A,2026-2027,52,Dr. Sreesanth K.,SYNTHETIC_TEST_DATA
+SEC_PRG_INT_MCA_AI_2_A,Integrated BCA-MCA (AI and Data Science),2,INT_MCA_AI-Sem2-A,2026-2027,38,Tejas Sinha,SYNTHETIC_TEST_DATA
+SEC_PRG_INT_MCA_AI_3_A,Integrated BCA-MCA (AI and Data Science),3,INT_MCA_AI-Sem3-A,2026-2027,39,Gautam Verma,SYNTHETIC_TEST_DATA
+SEC_PRG_INT_MCA_AI_4_A,Integrated BCA-MCA (AI and Data Science),4,INT_MCA_AI-Sem4-A,2026-2027,49,Deepak Menon,SYNTHETIC_TEST_DATA
+SEC_PRG_INT_MCA_CS_1_A,Integrated BCA-MCA (Cyber Security),1,INT_MCA_CS-Sem1-A,2026-2027,51,Varun Mishra,SYNTHETIC_TEST_DATA
+SEC_PRG_INT_MCA_CS_2_A,Integrated BCA-MCA (Cyber Security),2,INT_MCA_CS-Sem2-A,2026-2027,54,Dr. Madhumathi R.,SYNTHETIC_TEST_DATA
+SEC_PRG_INT_MCA_CS_3_A,Integrated BCA-MCA (Cyber Security),3,INT_MCA_CS-Sem3-A,2026-2027,59,Giridhar Patil,SYNTHETIC_TEST_DATA
+SEC_PRG_INT_MCA_CS_4_A,Integrated BCA-MCA (Cyber Security),4,INT_MCA_CS-Sem4-A,2026-2027,54,Karthik Deshmukh,SYNTHETIC_TEST_DATA
+SEC_PRG_MCA_1_A,Master of Computer Applications (MCA),1,MCA-Sem1-A,2026-2027,58,Nandini Hegde,SYNTHETIC_TEST_DATA
+SEC_PRG_MCA_1_B,Master of Computer Applications (MCA),1,MCA-Sem1-B,2026-2027,48,Divya Iyer,SYNTHETIC_TEST_DATA
+SEC_PRG_MCA_2_A,Master of Computer Applications (MCA),2,MCA-Sem2-A,2026-2027,52,Divya Bhat,SYNTHETIC_TEST_DATA
+SEC_PRG_MCA_2_B,Master of Computer Applications (MCA),2,MCA-Sem2-B,2026-2027,40,Varun Patil,SYNTHETIC_TEST_DATA
+SEC_PRG_MCA_3_A,Master of Computer Applications (MCA),3,MCA-Sem3-A,2026-2027,50,Divya Bhat,SYNTHETIC_TEST_DATA
+SEC_PRG_MCA_3_B,Master of Computer Applications (MCA),3,MCA-Sem3-B,2026-2027,43,Vandana Das,SYNTHETIC_TEST_DATA
+SEC_PRG_MCA_4_A,Master of Computer Applications (MCA),4,MCA-Sem4-A,2026-2027,42,Tejas Sharma,SYNTHETIC_TEST_DATA
+SEC_PRG_MCA_4_B,Master of Computer Applications (MCA),4,MCA-Sem4-B,2026-2027,55,Smitha R. Athani,SYNTHETIC_TEST_DATA
+SEC_PRG_MCA_AI_1_A,MCA (Artificial Intelligence and Data Science),1,MCA_AI-Sem1-A,2026-2027,59,Deepak Sinha,SYNTHETIC_TEST_DATA
+SEC_PRG_MCA_AI_2_A,MCA (Artificial Intelligence and Data Science),2,MCA_AI-Sem2-A,2026-2027,51,Giridhar Shetty,SYNTHETIC_TEST_DATA
+SEC_PRG_MCA_AI_3_A,MCA (Artificial Intelligence and Data Science),3,MCA_AI-Sem3-A,2026-2027,55,Namratha D. S.,SYNTHETIC_TEST_DATA
+SEC_PRG_MCA_AI_4_A,MCA (Artificial Intelligence and Data Science),4,MCA_AI-Sem4-A,2026-2027,43,Giridhar Patil,SYNTHETIC_TEST_DATA
+SEC_PRG_MCA_CYBER_1_A,MCA (Cyber Security),1,MCA_CYBER-Sem1-A,2026-2027,37,Vandana Shetty,SYNTHETIC_TEST_DATA
+SEC_PRG_MCA_CYBER_2_A,MCA (Cyber Security),2,MCA_CYBER-Sem2-A,2026-2027,44,Namratha D. S.,SYNTHETIC_TEST_DATA
+SEC_PRG_MCA_CYBER_3_A,MCA (Cyber Security),3,MCA_CYBER-Sem3-A,2026-2027,43,Meghana A. R.,SYNTHETIC_TEST_DATA
+SEC_PRG_MCA_CYBER_4_A,MCA (Cyber Security),4,MCA_CYBER-Sem4-A,2026-2027,45,Chetan Choudhury,SYNTHETIC_TEST_DATA
+SEC_PRG_BBA_1_A,Bachelor of Business Administration (BBA),1,BBA-Sem1-A,2026-2027,37,Divyashree D. P.,SYNTHETIC_TEST_DATA
+SEC_PRG_BBA_1_B,Bachelor of Business Administration (BBA),1,BBA-Sem1-B,2026-2027,39,Chethan R. K.,SYNTHETIC_TEST_DATA
+SEC_PRG_BBA_2_A,Bachelor of Business Administration (BBA),2,BBA-Sem2-A,2026-2027,47,Vandana Prasad,SYNTHETIC_TEST_DATA
+SEC_PRG_BBA_2_B,Bachelor of Business Administration (BBA),2,BBA-Sem2-B,2026-2027,39,Madhav Iyer,SYNTHETIC_TEST_DATA
+SEC_PRG_BBA_3_A,Bachelor of Business Administration (BBA),3,BBA-Sem3-A,2026-2027,41,Sunij S. Nair,SYNTHETIC_TEST_DATA
+SEC_PRG_BBA_3_B,Bachelor of Business Administration (BBA),3,BBA-Sem3-B,2026-2027,48,Madhav Das,SYNTHETIC_TEST_DATA
+SEC_PRG_BBA_4_A,Bachelor of Business Administration (BBA),4,BBA-Sem4-A,2026-2027,45,Chetan Choudhury,SYNTHETIC_TEST_DATA
+SEC_PRG_BBA_4_B,Bachelor of Business Administration (BBA),4,BBA-Sem4-B,2026-2027,49,Pranav Rao,SYNTHETIC_TEST_DATA
+SEC_PRG_BBA_BA_1_A,BBA (Business Analytics),1,BBA_BA-Sem1-A,2026-2027,36,Ranjitha N.,SYNTHETIC_TEST_DATA
+SEC_PRG_BBA_BA_2_A,BBA (Business Analytics),2,BBA_BA-Sem2-A,2026-2027,48,Nandini Nair,SYNTHETIC_TEST_DATA
+SEC_PRG_BBA_BA_3_A,BBA (Business Analytics),3,BBA_BA-Sem3-A,2026-2027,59,Pranav Bose,SYNTHETIC_TEST_DATA
+SEC_PRG_BBA_BA_4_A,BBA (Business Analytics),4,BBA_BA-Sem4-A,2026-2027,57,Dr. Manohar N.,SYNTHETIC_TEST_DATA
+SEC_PRG_BCOM_1_A,Bachelor of Commerce (B.Com Taxation & Finance),1,BCOM-Sem1-A,2026-2027,59,Rajesh Verma,SYNTHETIC_TEST_DATA
+SEC_PRG_BCOM_1_B,Bachelor of Commerce (B.Com Taxation & Finance),1,BCOM-Sem1-B,2026-2027,47,Tejas Prasad,SYNTHETIC_TEST_DATA
+SEC_PRG_BCOM_2_A,Bachelor of Commerce (B.Com Taxation & Finance),2,BCOM-Sem2-A,2026-2027,35,Maria Rocque Sridhar,SYNTHETIC_TEST_DATA
+SEC_PRG_BCOM_2_B,Bachelor of Commerce (B.Com Taxation & Finance),2,BCOM-Sem2-B,2026-2027,44,Vandana Das,SYNTHETIC_TEST_DATA
+SEC_PRG_BCOM_3_A,Bachelor of Commerce (B.Com Taxation & Finance),3,BCOM-Sem3-A,2026-2027,47,Chetan Rao,SYNTHETIC_TEST_DATA
+SEC_PRG_BCOM_3_B,Bachelor of Commerce (B.Com Taxation & Finance),3,BCOM-Sem3-B,2026-2027,48,Vandana Sinha,SYNTHETIC_TEST_DATA
+SEC_PRG_BCOM_4_A,Bachelor of Commerce (B.Com Taxation & Finance),4,BCOM-Sem4-A,2026-2027,58,Varun Hegde,SYNTHETIC_TEST_DATA
+SEC_PRG_BCOM_4_B,Bachelor of Commerce (B.Com Taxation & Finance),4,BCOM-Sem4-B,2026-2027,52,Gautam Verma,SYNTHETIC_TEST_DATA
+SEC_PRG_BCOM_IF_1_A,B.Com (International Finance),1,BCOM_IF-Sem1-A,2026-2027,54,Chaitra Nagaraj,SYNTHETIC_TEST_DATA
+SEC_PRG_BCOM_IF_2_A,B.Com (International Finance),2,BCOM_IF-Sem2-A,2026-2027,50,Chaitra Nagaraj,SYNTHETIC_TEST_DATA
+SEC_PRG_BCOM_IF_3_A,B.Com (International Finance),3,BCOM_IF-Sem3-A,2026-2027,43,Harish Sharma,SYNTHETIC_TEST_DATA
+SEC_PRG_BCOM_IF_4_A,B.Com (International Finance),4,BCOM_IF-Sem4-A,2026-2027,50,Vinayak M. Hegde,SYNTHETIC_TEST_DATA
+SEC_PRG_MCOM_1_A,Master of Commerce (M.Com),1,MCOM-Sem1-A,2026-2027,47,Dr. Srikanta Parida,SYNTHETIC_TEST_DATA
+SEC_PRG_MCOM_2_A,Master of Commerce (M.Com),2,MCOM-Sem2-A,2026-2027,56,Madhav Das,SYNTHETIC_TEST_DATA
+SEC_PRG_MCOM_3_A,Master of Commerce (M.Com),3,MCOM-Sem3-A,2026-2027,60,Madhav Kulkarni,SYNTHETIC_TEST_DATA
+SEC_PRG_MCOM_4_A,Master of Commerce (M.Com),4,MCOM-Sem4-A,2026-2027,58,Nivedita,SYNTHETIC_TEST_DATA
+SEC_PRG_MBA_1_A,Master of Business Administration (MBA),1,MBA-Sem1-A,2026-2027,49,Kavya Bijith P.,SYNTHETIC_TEST_DATA
+SEC_PRG_MBA_2_A,Master of Business Administration (MBA),2,MBA-Sem2-A,2026-2027,54,Vandana Sinha,SYNTHETIC_TEST_DATA
+SEC_PRG_MBA_3_A,Master of Business Administration (MBA),3,MBA-Sem3-A,2026-2027,35,Gautam Sinha,SYNTHETIC_TEST_DATA
+SEC_PRG_MBA_4_A,Master of Business Administration (MBA),4,MBA-Sem4-A,2026-2027,53,Divya Patil,SYNTHETIC_TEST_DATA
+SEC_PRG_MBA_BA_1_A,MBA (AI and Business Analytics),1,MBA_BA-Sem1-A,2026-2027,56,Vinayak M. Hegde,SYNTHETIC_TEST_DATA
+SEC_PRG_MBA_BA_2_A,MBA (AI and Business Analytics),2,MBA_BA-Sem2-A,2026-2027,37,Varun Prasad,SYNTHETIC_TEST_DATA
+SEC_PRG_MBA_BA_3_A,MBA (AI and Business Analytics),3,MBA_BA-Sem3-A,2026-2027,48,Divyashree D. P.,SYNTHETIC_TEST_DATA
+SEC_PRG_MBA_BA_4_A,MBA (AI and Business Analytics),4,MBA_BA-Sem4-A,2026-2027,49,Dr. Roopashree Raghavendra Rao,SYNTHETIC_TEST_DATA
+SEC_PRG_BSC_VC_1_A,B.Sc. (Hons.) Visual Communication (with Minor in AI),1,BSC_VC-Sem1-A,2026-2027,36,Jishnu S.,SYNTHETIC_TEST_DATA
+SEC_PRG_BSC_VC_2_A,B.Sc. (Hons.) Visual Communication (with Minor in AI),2,BSC_VC-Sem2-A,2026-2027,47,Hemanth,SYNTHETIC_TEST_DATA
+SEC_PRG_BSC_VC_3_A,B.Sc. (Hons.) Visual Communication (with Minor in AI),3,BSC_VC-Sem3-A,2026-2027,41,Tejas Sinha,SYNTHETIC_TEST_DATA
+SEC_PRG_BSC_VC_4_A,B.Sc. (Hons.) Visual Communication (with Minor in AI),4,BSC_VC-Sem4-A,2026-2027,45,Dr. Srikanta Parida,SYNTHETIC_TEST_DATA
+SEC_PRG_BSC_PMCS_1_A,"B.Sc. (Physics, Mathematics & Computer Science with AI & DS)",1,BSC_PMCS-Sem1-A,2026-2027,59,Pranav Bose,SYNTHETIC_TEST_DATA
+SEC_PRG_BSC_PMCS_2_A,"B.Sc. (Physics, Mathematics & Computer Science with AI & DS)",2,BSC_PMCS-Sem2-A,2026-2027,47,Smitha R. Athani,SYNTHETIC_TEST_DATA
+SEC_PRG_BSC_PMCS_3_A,"B.Sc. (Physics, Mathematics & Computer Science with AI & DS)",3,BSC_PMCS-Sem3-A,2026-2027,59,Divya Iyer,SYNTHETIC_TEST_DATA
+SEC_PRG_BSC_PMCS_4_A,"B.Sc. (Physics, Mathematics & Computer Science with AI & DS)",4,BSC_PMCS-Sem4-A,2026-2027,48,Suraj R. Shankar,SYNTHETIC_TEST_DATA
+SEC_PRG_MSC_CS_1_A,M.Sc. Computer Science,1,MSC_CS-Sem1-A,2026-2027,37,Pranav Pillai,SYNTHETIC_TEST_DATA
+SEC_PRG_MSC_CS_2_A,M.Sc. Computer Science,2,MSC_CS-Sem2-A,2026-2027,35,Varun Patil,SYNTHETIC_TEST_DATA
+SEC_PRG_MSC_CS_3_A,M.Sc. Computer Science,3,MSC_CS-Sem3-A,2026-2027,52,Dr. Rekha Bhat,SYNTHETIC_TEST_DATA
+SEC_PRG_MSC_CS_4_A,M.Sc. Computer Science,4,MSC_CS-Sem4-A,2026-2027,46,Chaitra Nagaraj,SYNTHETIC_TEST_DATA
+SEC_PRG_PHD_1_A,Doctor of Philosophy (Ph.D.),1,PHD-Sem1-A,2026-2027,55,Sunij S. Nair,SYNTHETIC_TEST_DATA
+SEC_PRG_PHD_2_A,Doctor of Philosophy (Ph.D.),2,PHD-Sem2-A,2026-2027,59,Nandini Sharma,SYNTHETIC_TEST_DATA
+SEC_PRG_PHD_3_A,Doctor of Philosophy (Ph.D.),3,PHD-Sem3-A,2026-2027,36,Vandana Das,SYNTHETIC_TEST_DATA
+SEC_PRG_PHD_4_A,Doctor of Philosophy (Ph.D.),4,PHD-Sem4-A,2026-2027,35,Dr. Sreesanth K.,SYNTHETIC_TEST_DATA

@@ -1,0 +1,9 @@
+﻿id,department_id,code,name
+dabdf770-3b0a-40f8-a097-650df12cce91,1bc253a2-c41e-4805-8932-1a17938d5616,MCA,Master of Computer Applications
+4a9b7d6a-e2ef-4ac4-903a-9d4a5ecabf88,81ff08f2-0581-4b3b-b4fb-21679b37cb84,BCA,Bachelor of Computer Applications
+1a88cb46-db17-43ac-9945-91b689aaec87,16e50a69-7f24-4ecb-97b2-0d3801d1eff1,BTECH-CSE,B.Tech Computer Science and Engineering
+107a330c-f8c3-400f-a653-775464b6b80a,544ae728-9e23-4fa2-be09-8a6dba5272c5,BTECH-AIDS,B.Tech Artificial Intelligence and Data Science
+edb963a1-4383-44a3-a58c-48ec44c4187a,869730f9-190f-446c-962e-04e2cb2df308,BTECH-ECE,B.Tech Electronics and Communication Engineering
+e4de00dc-fc67-40ce-ba08-7f0a2df448db,11a4d1ab-97ab-4f96-aff7-3c38619338f5,BTECH-EEE,B.Tech Electrical and Electronics Engineering
+bb81f52b-baa6-40c0-95f2-142d45e61b7d,1bc253a2-c41e-4805-8932-1a17938d5616,BTECH-ME,B.Tech Mechanical Engineering
+4359df59-65f5-4c09-ada8-b245c6bf2e65,81ff08f2-0581-4b3b-b4fb-21679b37cb84,BTECH-ISE,B.Tech Information Science and Engineering

@@ -1,0 +1,183 @@
+subject_id,subject_name,room_type,minimum_capacity,lab_required,equipment_required,software_required
+SUB_BCA101,Computer Fundamentals and Digital Electronics,Classroom,50,False,"Projector, Whiteboard",None
+SUB_BCA102,Communicative English,Classroom,50,False,"Projector, Whiteboard",None
+SUB_BCA103,Discrete Mathematics,Classroom,50,False,"Projector, Whiteboard",None
+SUB_BCA104,Problem Solving & C Programming,Classroom,50,False,"Projector, Whiteboard",None
+SUB_BCA181,C Programming Lab,Programming Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SUB_BCA182,Digital Electronics Lab,Hardware Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SUB_BCA201,Data Structures,Classroom,50,False,"Projector, Whiteboard",None
+SUB_BCA202,Database Management Systems,Classroom,50,False,"Projector, Whiteboard",None
+SUB_BCA203,Object Oriented Programming using Java,Classroom,50,False,"Projector, Whiteboard",None
+SUB_BCA281,Data Structures Lab,Programming Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SUB_BCA282,DBMS Lab,Database Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SUB_BCA283,Java Programming Lab,Computer Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SUB_BAI301,Python for Data Science,Classroom,50,False,"Projector, Whiteboard",None
+SUB_BAI302,Foundations of Machine Learning,Classroom,50,False,"Projector, Whiteboard",None
+SUB_BAI303,Linear Algebra & Probability,Classroom,50,False,"Projector, Whiteboard",None
+SUB_BAI381,Python & ML Lab,AI Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SUB_MCA101,Advanced Data Structures & Algorithms,Classroom,50,False,"Projector, Whiteboard",None
+SUB_MCA102,Cloud Computing and Distributed Systems,Classroom,50,False,"Projector, Whiteboard",None
+SUB_MCA103,Full Stack Web Development,Classroom,50,False,"Projector, Whiteboard",None
+SUB_MCA181,Full Stack Web Development Lab,Networking Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SUB_MCA201,Deep Learning & Neural Networks,Classroom,50,False,"Projector, Whiteboard",None
+SUB_MCA202,Cyber Security & Cryptography,Classroom,50,False,"Projector, Whiteboard",None
+SUB_MCA281,Deep Learning Lab,AI Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SUB_BBA101,Principles of Management,Classroom,50,False,"Projector, Whiteboard",None
+SUB_BBA102,Financial Accounting,Classroom,50,False,"Projector, Whiteboard",None
+SUB_BBA103,Managerial Economics,Classroom,50,False,"Projector, Whiteboard",None
+SUB_BBA201,Marketing Management,Classroom,50,False,"Projector, Whiteboard",None
+SUB_BBA202,Human Resource Management,Classroom,50,False,"Projector, Whiteboard",None
+SUB_BBA203,Business Statistics,Classroom,50,False,"Projector, Whiteboard",None
+SUB_VMC101,Visual Design and Aesthetics,Classroom,50,False,"Projector, Whiteboard",None
+SUB_VMC181,Graphic Design & Illustration Lab,Visual Media Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SUB_VMC182,Digital Photography Lab,Studio Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0001,Big Data Lab,Data Science Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0002,Cryptography,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0003,Machine Learning,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0004,Operations Management,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0005,Database Lab,Database Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0006,Human Resource Management,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0007,Programming in C,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0008,Software Engineering,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0009,Operating Systems,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0010,UI/UX Design Studio,Visual Media Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0011,Artificial Intelligence,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0012,Data Structures Lab,Programming Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0013,Data Structures,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0014,Linear Algebra,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0015,Computer Networks Lab,Networking Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0016,Database Lab,Database Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0017,Artificial Intelligence,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0018,Human Resource Management,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0019,Web Technologies,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0020,Data Structures,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0021,Computer Vision,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0022,Linear Algebra,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0023,Data Structures,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0024,Discrete Mathematics,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0025,Big Data Analytics,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0026,Web Development Lab,Computer Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0027,Cyber Security,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0028,Computer Vision Lab,AI Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0029,Computer Architecture,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0030,Discrete Mathematics,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0031,Database Lab,Database Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0032,Marketing Management,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0033,Deep Learning Lab,AI Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0034,Artificial Intelligence,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0035,Cyber Security,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0036,Machine Learning,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0037,Deep Learning,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0038,Marketing Management,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0039,Python Programming,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0040,Statistics,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0041,Marketing Management,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0042,Computer Vision Lab,AI Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0043,Cyber Security,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0044,Network Security,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0045,Machine Learning,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0046,UI/UX Design Studio,Visual Media Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0047,Computer Architecture,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0048,Business Analytics,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0049,Data Structures,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0050,Economics,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0051,Cloud Computing,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0052,Data Science,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0053,Accounting,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0054,Discrete Mathematics,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0055,Computer Vision,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0056,Cloud Computing,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0057,Cloud Computing,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0058,Python Programming,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0059,Computer Vision Lab,AI Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0060,Data Science,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0061,Financial Management,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0062,Statistics,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0063,Network Security,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0064,Operating Systems,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0065,Network Security,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0066,Discrete Mathematics,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0067,Cyber Security Lab,Cyber Security Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0068,Research Methodology,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0069,Financial Management,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0070,Web Development Lab,Computer Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0071,Data Structures Lab,Programming Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0072,Statistics,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0073,Python Programming,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0074,Software Engineering,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0075,Cryptography,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0076,Deep Learning,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0077,Computer Networks Lab,Networking Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0078,Cryptography,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0079,Data Structures,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0080,Computer Architecture,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0081,Machine Learning Lab,AI Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0082,Human Resource Management,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0083,Discrete Mathematics,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0084,Natural Language Processing,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0085,Human Resource Management,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0086,Machine Learning Lab,AI Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0087,Research Methodology,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0088,Software Engineering,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0089,Business Analytics,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0090,Operating Systems Lab,Computer Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0091,Data Science,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0092,Cryptography,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0093,Data Structures,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0094,Human Resource Management,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0095,Programming in C,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0096,Python Programming Lab,Programming Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0097,Data Structures Lab,Programming Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0098,Web Development Lab,Computer Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0099,Computer Vision Lab,AI Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0100,Data Science,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0101,Linear Algebra,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0102,Human Resource Management,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0103,Operating Systems,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0104,Computer Vision Lab,AI Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0105,Statistics,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0106,Deep Learning Lab,AI Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0107,Natural Language Processing,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0108,Computer Vision Lab,AI Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0109,Software Engineering,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0110,Computer Vision,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0111,Research Methodology,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0112,Computer Vision Lab,AI Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0113,Marketing Management,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0114,Natural Language Processing,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0115,Financial Management,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0116,UI/UX Design Studio,Visual Media Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0117,Digital Forensics,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0118,Database Lab,Database Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0119,Web Technologies,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0120,Data Science,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0121,Marketing Management,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0122,Computer Vision Lab,AI Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0123,Business Analytics,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0124,Web Development Lab,Computer Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0125,Deep Learning,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0126,Deep Learning Lab,AI Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0127,Operating Systems Lab,Computer Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0128,Computer Vision,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0129,Financial Management,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0130,Database Lab,Database Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0131,Programming in C,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0132,Computer Vision,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0133,Digital Forensics,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0134,Big Data Analytics,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0135,Human Resource Management,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0136,Computer Networks Lab,Networking Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0137,Machine Learning Lab,AI Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0138,Cyber Security Lab,Cyber Security Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0139,Natural Language Processing,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0140,Accounting,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0141,Operations Management,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0142,Web Development Lab,Computer Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0143,Big Data Analytics,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0144,Research Methodology,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0145,Economics,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0146,Machine Learning,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0147,Computer Vision Lab,AI Lab,40,True,"Computer Systems, High-Speed Internet","IDE, Python/Java, Database Engines"
+SYN_SUB_0148,Computer Networks,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0149,Digital Forensics,Classroom,50,False,"Projector, Whiteboard",None
+SYN_SUB_0150,Research Methodology,Classroom,50,False,"Projector, Whiteboard",None

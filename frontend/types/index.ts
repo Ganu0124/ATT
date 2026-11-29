@@ -4,7 +4,7 @@ export type UserRole = 'super_admin' | 'admin' | 'hod' | 'faculty' | 'student';
 export type RoomType = 'classroom' | 'laboratory' | 'seminar_hall' | 'auditorium';
 export type SubjectType = 'theory' | 'laboratory' | 'elective' | 'tutorial';
 export type DayOfWeek = 'monday' | 'tuesday' | 'wednesday' | 'thursday' | 'friday' | 'saturday';
-export type TimetableStatus = 'draft' | 'published' | 'archived';
+export type TimetableStatus = 'draft' | 'submitted' | 'under_review' | 'approved' | 'rejected' | 'published' | 'archived';
 export type LeaveStatus = 'pending' | 'approved' | 'rejected';
 export type ConflictType = 'faculty' | 'room' | 'section' | 'lab_continuity';
 export type NotificationType = 'info' | 'warning' | 'error' | 'success';
@@ -12,15 +12,22 @@ export type NotificationType = 'info' | 'warning' | 'error' | 'success';
 export interface Profile {
   id: string;
   email: string;
-  full_name: string;
+  full_name?: string;
+  name?: string;
   avatar_url?: string;
   role: UserRole;
   phone?: string;
   employee_id?: string;
   department_id?: string;
+  designation?: string;
+  qualification?: string;
+  specialization?: string;
+  max_hours_per_week?: number;
   is_active: boolean;
   created_at: string;
 }
+
+export type Faculty = Profile;
 
 export interface Department {
   id: string;
@@ -65,6 +72,10 @@ export interface Room {
   has_ac: boolean;
   has_smart_board: boolean;
   is_active: boolean;
+  tier?: 'VERIFIED' | 'BENCHMARK' | 'SYNTHETIC' | 'UNVERIFIED';
+  verification_status?: string;
+  is_shared?: boolean;
+  facilities?: string[];
 }
 
 export interface TimeSlot {
@@ -104,13 +115,19 @@ export interface SubjectAssignment {
   id: string;
   subject_id: string;
   subject_name?: string;
+  subject_code?: string;
+  subject_type?: string;
+  subject_department_id?: string;
   faculty_id: string;
   faculty_name?: string;
+  faculty_email?: string;
+  faculty_department_id?: string;
   section_id: string;
   section_name?: string;
   academic_year: string;
   semester: number;
   is_active: boolean;
+  is_cross_department?: boolean;
 }
 
 export interface TimetableEntry {
@@ -129,11 +146,16 @@ export interface TimetableEntry {
   day: DayOfWeek;
   time_slot_id: string;
   slot_label?: string;
+  time_slot_label?: string;
   start_time?: string;
   end_time?: string;
   is_lab_session: boolean;
   lab_session_group?: number;
   slot_number?: number;
+  semester?: number;
+  is_locked?: boolean;
+  lab_duration?: number;
+  lab_slot_offset?: number;
 }
 
 export interface TimetableVersion {
@@ -146,15 +168,27 @@ export interface TimetableVersion {
   generated_at?: string;
   published_at?: string;
   created_at: string;
+  submitted_at?: string;
+  approved_at?: string;
+  approved_by?: string;
+  rejection_reason?: string;
+  pipeline?: string;
+  metrics?: Record<string, unknown>;
 }
 
 export interface Conflict {
   id: string;
   version_id: string;
-  conflict_type: ConflictType;
+  conflict_type: ConflictType | string;
   description?: string;
   is_resolved: boolean;
   created_at: string;
+  severity?: 'critical' | 'warning' | 'info';
+  day?: string;
+  time_slot_id?: string;
+  entity_type?: string;
+  entity_id?: string;
+  recommended_action?: string;
 }
 
 export interface FacultyLeave {
@@ -189,12 +223,18 @@ export interface DashboardStats {
   room_utilization_percent: number;
   total_rooms: number;
   utilized_rooms: number;
+  assigned_subjects?: number;
+  department_count?: number;
+  program_count?: number;
+  pending_approvals?: number;
 }
 
 export interface FacultyWorkload {
   faculty_id: string;
   faculty_name: string;
   weekly_hours: number;
+  department_name?: string;
+  max_weekly_hours?: number;
 }
 
 export interface RoomUtilization {
@@ -204,6 +244,8 @@ export interface RoomUtilization {
   room_type: RoomType;
   sessions_per_week: number;
   utilization_percent: number;
+  building?: string;
+  floor?: number | null;
 }
 
 export interface SearchResult {
@@ -251,3 +293,17 @@ export interface AttendanceStats {
   absent: number;
   percentage: number;
 }
+
+export interface AuditLog {
+  id: string;
+  user_id?: string;
+  action: string;
+  entity_type: string;
+  entity_id?: string;
+  old_values?: Record<string, unknown>;
+  new_values?: Record<string, unknown>;
+  ip_address?: string;
+  user_agent?: string;
+  created_at: string;
+}
+

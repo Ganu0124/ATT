@@ -1,0 +1,16 @@
+id,name,code,capacity,room_type,building,floor,has_projector,has_ac,has_smart_board,is_active,created_at,updated_at
+55ced1fa-2040-4c25-8d00-646463a60f15,Alan Turing Lecture Hall,LH-101,75,classroom,Main Block,1,true,true,true,true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+7761e742-1a5e-451d-a349-c2263f419e83,Ada Lovelace Classroom,LH-102,65,classroom,Main Block,1,true,true,false,true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+25f90410-50d0-4522-981a-736cbea87486,Grace Hopper Seminar Hall,SH-201,120,seminar_hall,Science Block,2,true,true,true,true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+2dbaa08b-f616-4eb2-bb52-01250486d07a,John von Neumann Auditorium,AUD-100,300,auditorium,Auditorium Complex,1,true,true,true,true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+cd8ea53d-e4b7-4a9d-993b-37e2ad2a5ff6,AI & Robotics Lab,LAB-301,40,laboratory,Tech Tower,3,true,true,true,true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+08c6cf75-534f-4e6a-a374-6fa9d5817393,Data Science Lab,LAB-302,40,laboratory,Tech Tower,3,true,true,true,true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+462aec85-cce9-4e4c-9953-008f62229386,Advanced Computing Lab,LAB-303,45,laboratory,Tech Tower,3,true,true,true,true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+a847429b-31bf-4b24-9d49-c8f1337a6400,Web Engineering Lab,LAB-304,40,laboratory,Tech Tower,3,false,true,false,true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+8dc9ebb7-f722-4313-9c0a-c01b431d9b82,Classroom 201,CR-201,60,classroom,Main Block,2,true,false,false,true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+560073a8-6dae-4b89-b0d4-9cc2bce8b171,Classroom 202,CR-202,60,classroom,Main Block,2,true,false,false,true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+b6679da0-1dd8-44fd-9786-ece7475bdfbb,Classroom 203,CR-203,60,classroom,Main Block,2,false,false,false,true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+37d3b02f-44ca-42c6-a527-1a7dbaccf95b,Classroom 301,CR-301,65,classroom,Main Block,3,true,true,false,true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+c0d19797-6b72-47e3-beea-65a733098eee,Electronics Systems Lab,LAB-105,35,laboratory,Engineering Block,1,true,true,true,true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+55cd285e-8252-4969-a2c1-980beecbe599,Digital Circuits Lab,LAB-106,35,laboratory,Engineering Block,1,false,true,false,true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+17990bd2-9a05-47b3-8ecf-a2f2e5c5cde2,CAD/CAM Mechanics Lab,LAB-205,40,laboratory,Engineering Block,2,true,true,true,true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00

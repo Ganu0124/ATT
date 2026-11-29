@@ -1,42 +1,38 @@
-"""Programs API"""
-from fastapi import APIRouter, Depends, HTTPException
-from sqlalchemy.ext.asyncio import AsyncSession
-from sqlalchemy import select
+"""Programs API — uses Supabase REST (PostgREST) via httpx"""
+from fastapi import APIRouter, Depends
 from pydantic import BaseModel
-from typing import Optional, List
-import uuid
+from typing import Optional
 
-from app.core.database import get_db
+from app.core.supabase_client import get_rest_client, SupabaseREST
 from app.core.security import get_current_user, require_admin
-from app.models.models import Program
-from app.models.profile import Profile
 
 router = APIRouter(prefix="/programs")
+
 
 class ProgramCreate(BaseModel):
     name: str
     code: str
     department_id: str
-    duration_years: int = 2
-    total_semesters: int = 4
+    duration_years: int = 4
+    total_semesters: int = 8
 
-class ProgramUpdate(BaseModel):
-    name: Optional[str] = None
-    is_active: Optional[bool] = None
 
 @router.get("")
-async def list_programs(department_id: Optional[str] = None, db: AsyncSession = Depends(get_db), current_user: Profile = Depends(get_current_user)):
-    query = select(Program).where(Program.is_active == True)
+async def list_programs(
+    department_id: Optional[str] = None,
+    db: SupabaseREST = Depends(get_rest_client),
+    current_user=Depends(get_current_user),
+):
+    filters: dict = {"is_active": "true"}
     if department_id:
-        query = query.where(Program.department_id == uuid.UUID(department_id))
-    result = await db.execute(query.order_by(Program.name))
-    programs = result.scalars().all()
-    return [{"id": str(p.id), "name": p.name, "code": p.code, "department_id": str(p.department_id), "duration_years": p.duration_years, "total_semesters": p.total_semesters} for p in programs]
+        filters["department_id"] = department_id
+    return await db.select("programs", select="*", filters=filters, order="name")
+
 
 @router.post("", status_code=201)
-async def create_program(data: ProgramCreate, db: AsyncSession = Depends(get_db), current_user: Profile = Depends(require_admin)):
-    prog = Program(name=data.name, code=data.code.upper(), department_id=uuid.UUID(data.department_id), duration_years=data.duration_years, total_semesters=data.total_semesters)
-    db.add(prog)
-    await db.commit()
-    await db.refresh(prog)
-    return {"id": str(prog.id), "name": prog.name}
+async def create_program(
+    data: ProgramCreate,
+    db: SupabaseREST = Depends(get_rest_client),
+    current_user=Depends(require_admin),
+):
+    return await db.insert("programs", data.model_dump())

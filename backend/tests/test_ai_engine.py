@@ -1,5 +1,17 @@
 """Backend unit tests"""
-import pytest
+import sys
+import os
+
+backend_path = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+if backend_path not in sys.path:
+    sys.path.insert(0, backend_path)
+
+try:
+    import pytest
+except ImportError:
+    pytest = None
+import unittest
+
 from app.core.ai.csp_solver import Assignment, CSPSolver
 from app.core.ai.genetic_algorithm import GeneticAlgorithm, Chromosome
 
@@ -140,3 +152,77 @@ def test_entity_detection():
     assert detect_entity_type("AI Lab") == "lab"
     assert detect_entity_type("Machine Learning") == "subject"
     assert detect_entity_type("MCA AI DS A") == "section"
+
+
+def test_csp_2_hour_continuous_lab():
+    """CSP solver must place a 2-hour lab in consecutive slots on the same day in a laboratory"""
+    lab_assignments = [
+        Assignment(
+            assignment_id="lab1_1", section_id="s1", faculty_id="f1",
+            subject_id="sub_lab", subject_type="laboratory", hours_per_week=2,
+            is_lab=True, lab_block_id="lab_block_1", lab_slot_offset=0
+        ),
+        Assignment(
+            assignment_id="lab1_2", section_id="s1", faculty_id="f1",
+            subject_id="sub_lab", subject_type="laboratory", hours_per_week=2,
+            is_lab=True, lab_block_id="lab_block_1", lab_slot_offset=1
+        ),
+    ]
+    slots = make_test_slots()
+    rooms = make_test_rooms()
+
+    solver = CSPSolver(
+        assignments=lab_assignments,
+        time_slots=slots,
+        rooms=rooms,
+        faculty_availability={},
+        section_strengths={"s1": 40},
+    )
+    result = solver.solve()
+    assert result is not None
+    placed = [a for a in result if a.day and a.slot_id and a.room_id]
+    assert len(placed) == 2
+
+    a1, a2 = placed[0], placed[1]
+    # Same day & same laboratory room
+    assert a1.day == a2.day
+    assert a1.room_id == a2.room_id == "r3"
+
+    # Consecutive slots
+    idx1 = solver.slot_index[a1.slot_id]
+    idx2 = solver.slot_index[a2.slot_id]
+    assert abs(idx1 - idx2) == 1, f"Slots {a1.slot_id} and {a2.slot_id} are not consecutive!"
+
+
+class TestLegacyAIEngine(unittest.TestCase):
+    """Unittest adapter for legacy AI engine test functions."""
+
+    def test_places_all(self):
+        test_csp_solver_places_all_assignments()
+
+    def test_no_faculty_conflict(self):
+        test_csp_no_faculty_conflict()
+
+    def test_no_room_conflict(self):
+        test_csp_no_room_conflict()
+
+    def test_ga_fitness(self):
+        test_ga_improves_or_maintains_fitness()
+
+    def test_smart_search(self):
+        try:
+            test_entity_detection()
+        except ModuleNotFoundError as e:
+            if "httpx" in str(e) or "fastapi" in str(e):
+                self.skipTest("Web dependencies (httpx/fastapi) not installed in global environment")
+            else:
+                raise
+
+    def test_2_hour_lab(self):
+        test_csp_2_hour_continuous_lab()
+
+
+if __name__ == "__main__":
+    unittest.main()
+
+

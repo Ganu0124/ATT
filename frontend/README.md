@@ -1,36 +1,194 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ATT System — AI-Powered Automatic Timetable Management
 
-## Getting Started
+A full-stack timetable management system with Supabase authentication, PostgreSQL database, and admin dashboard.
 
-First, run the development server:
+## Tech Stack
+
+| Layer | Technology |
+|:---|:---|
+| Frontend | Next.js 15, TypeScript, App Router |
+| Styling | Vanilla CSS (glass-morphism design system) |
+| Auth & DB | Supabase (PostgreSQL + Auth) |
+| Backend | FastAPI (Python) |
+| State | Zustand |
+
+---
+
+## 1. Supabase Project Setup
+
+1. Go to [https://supabase.com](https://supabase.com) and create a new project
+2. Note your **Project URL** and **Anon/Publishable Key** from: **Settings → API**
+
+---
+
+## 2. Environment Variables
+
+Copy `.env.example` to `.env.local`:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+cp .env.example .env.local
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Fill in your values:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```env
+NEXT_PUBLIC_SUPABASE_URL=https://your-project.supabase.co
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your-anon-key
+NEXT_PUBLIC_API_URL=http://localhost:8000/api/v1
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+> ⚠️ **Never** commit `.env.local` or expose your service-role key in the frontend.
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 3. Database Migration
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Run the SQL migration in the **Supabase SQL Editor** (Project → SQL Editor → New Query):
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+scripts/supabase_auth_migration.sql
+```
 
-## Deploy on Vercel
+This creates:
+- `public.profiles` table (with snake_case columns)
+- `public.admin_activity` table
+- `handle_new_user()` trigger (auto-creates profile on registration)
+- `set_updated_at()` trigger
+- `is_admin()` security helper function
+- All RLS policies
+- Indexes
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 4. Authentication Setup
+
+Authentication uses **Supabase Email/Password** auth. No additional configuration needed — it's enabled by default.
+
+To enable email confirmation:
+- Supabase Dashboard → Authentication → Email → Enable "Confirm email"
+
+---
+
+## 5. Row Level Security (RLS)
+
+RLS is enabled on all tables. The policies enforce:
+
+| Table | Policy | Rule |
+|:---|:---|:---|
+| `profiles` | Own read | Users can only read their own profile |
+| `profiles` | Admin read all | Admins can read all profiles |
+| `profiles` | Own update safe | Users can update their own profile, but **cannot change role or account_status** |
+| `profiles` | Admin update all | Admins can update any profile |
+| `admin_activity` | Admin read | Only admins can read activity logs |
+| `admin_activity` | Admin insert | Only admins can write activity logs |
+
+The `is_admin()` function uses `SECURITY DEFINER` and checks both role and account_status.
+
+---
+
+## 6. Local Development
+
+```bash
+# Install dependencies
+cd frontend
+npm install
+
+# Start dev server
+npm run dev
+```
+
+Frontend runs at [http://localhost:3000](http://localhost:3000)
+
+For the FastAPI backend:
+```bash
+cd backend
+.venv\Scripts\python.exe -m uvicorn app.main:app --reload --port 8000
+```
+
+---
+
+## 7. Creating the First Admin Account
+
+After running the migration, promote any user to admin via SQL:
+
+```sql
+-- In the Supabase SQL Editor:
+UPDATE public.profiles
+SET role = 'admin'
+WHERE email = 'your-email@example.com';
+```
+
+> **Security note**: Never allow users to self-register as admin. The register page always creates `role = 'user'`. Admin role can only be assigned via SQL or by an existing admin through the admin dashboard.
+
+---
+
+## 8. Production Deployment
+
+### Firebase / Cloud Run / Vercel
+
+Set environment variables in your hosting platform:
+
+```
+NEXT_PUBLIC_SUPABASE_URL=https://your-project.supabase.co
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your-anon-key
+NEXT_PUBLIC_API_URL=https://your-api.run.app/api/v1
+```
+
+Build:
+```bash
+npm run build
+```
+
+### Docker
+
+```bash
+docker build -t att-frontend .
+docker run -p 3000:3000 \
+  -e NEXT_PUBLIC_SUPABASE_URL=... \
+  -e NEXT_PUBLIC_SUPABASE_ANON_KEY=... \
+  att-frontend
+```
+
+---
+
+## 9. Admin Dashboard Features
+
+| Feature | Location |
+|:---|:---|
+| Admin profile card | `/dashboard/admin` |
+| System statistics (live from Supabase) | `/dashboard/admin` |
+| User management table | `/dashboard/admin` |
+| Role management | Admin dashboard |
+| Activate/Deactivate users | Admin dashboard |
+| Admin activity log | Admin dashboard |
+| Department management | `/dashboard/admin/departments` |
+| Faculty management | `/dashboard/admin/faculty` |
+| Room management | `/dashboard/admin/rooms` |
+| Subject management | `/dashboard/admin/subjects` |
+| Section management | `/dashboard/admin/sections` |
+| Assignment management | `/dashboard/admin/assignments` |
+
+---
+
+## 10. Troubleshooting
+
+### "Invalid email or password"
+- Check Supabase Auth → Users — is the account confirmed?
+- If using email confirmation: check inbox for confirmation email
+
+### Dashboard shows old demo data
+- The migration may not have run. Run `scripts/supabase_auth_migration.sql` in Supabase SQL Editor
+- Check browser console for column mismatch errors
+
+### Admin dashboard access denied
+- Verify `role = 'admin'` in the `profiles` table
+- Verify `account_status = 'active'`
+- The middleware checks role server-side — cannot be bypassed
+
+### RLS errors in browser console
+- Ensure `is_admin()` function was created (run migration)
+- Check that `GRANT SELECT, INSERT, UPDATE ON public.profiles TO authenticated` was run
+
+### "Missing Supabase environment variables"
+- Create `frontend/.env.local` from `.env.example`
+- Restart the dev server after creating the file

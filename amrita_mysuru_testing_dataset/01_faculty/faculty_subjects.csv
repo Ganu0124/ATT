@@ -1,0 +1,332 @@
+mapping_id,faculty_id,faculty_name,subject_id,subject_name,program,department,qualification_match,specialization_match,data_source
+MAP_00001,FAC_001,Dr. Shekar Babu,SUB_BCA281,Data Structures Lab,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00002,FAC_001,Dr. Shekar Babu,SUB_BCA101,Computer Fundamentals and Digital Electronics,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00003,FAC_002,Dr. G. Ravindranath,SUB_BCA101,Computer Fundamentals and Digital Electronics,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00004,FAC_002,Dr. G. Ravindranath,SUB_BCA281,Data Structures Lab,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00005,FAC_002,Dr. G. Ravindranath,SUB_BCA182,Digital Electronics Lab,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00006,FAC_002,Dr. G. Ravindranath,SUB_BCA203,Object Oriented Programming using Java,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00007,FAC_002,Dr. G. Ravindranath,SUB_BCA103,Discrete Mathematics,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00008,FAC_003,Dr. Manohar N.,SYN_SUB_0072,Statistics,BCA (UI/UX and Game Design),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00009,FAC_003,Dr. Manohar N.,SYN_SUB_0053,Accounting,BCA (UI/UX and Game Design),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00010,FAC_004,Vinayak M. Hegde,SYN_SUB_0109,Software Engineering,Integrated BCA-MCA,Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00011,FAC_004,Vinayak M. Hegde,SYN_SUB_0030,Discrete Mathematics,BCA (Artificial Intelligence & Data Science),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00012,FAC_004,Vinayak M. Hegde,SYN_SUB_0061,Financial Management,BCA (UI/UX and Game Design),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00013,FAC_004,Vinayak M. Hegde,SYN_SUB_0081,Machine Learning Lab,Integrated BCA-MCA,Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00014,FAC_004,Vinayak M. Hegde,SYN_SUB_0072,Statistics,BCA (UI/UX and Game Design),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00015,FAC_005,Akshay S.,SYN_SUB_0005,Database Lab,Bachelor of Computer Applications (BCA),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00016,FAC_005,Akshay S.,SYN_SUB_0065,Network Security,BCA (UI/UX and Game Design),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00017,FAC_005,Akshay S.,SYN_SUB_0085,Human Resource Management,Integrated BCA-MCA,Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00018,FAC_006,Dr. Ramya K. Prasad,SUB_VMC182,Digital Photography Lab,B.Sc. (Hons.) Visual Communication (with Minor in AI),Department of Visual Media and Communication,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00019,FAC_006,Dr. Ramya K. Prasad,SUB_VMC101,Visual Design and Aesthetics,B.Sc. (Hons.) Visual Communication (with Minor in AI),Department of Visual Media and Communication,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00020,FAC_007,Dr. Rekha Bhat,SUB_BCA102,Communicative English,Bachelor of Computer Applications (BCA),Department of Languages,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00021,FAC_008,Dr. Kittu R. S.,SUB_BBA202,Human Resource Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00022,FAC_008,Dr. Kittu R. S.,SUB_BBA101,Principles of Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00023,FAC_008,Dr. Kittu R. S.,SUB_BBA103,Managerial Economics,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00024,FAC_008,Dr. Kittu R. S.,SUB_BBA203,Business Statistics,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00025,FAC_008,Dr. Kittu R. S.,SUB_BBA201,Marketing Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00026,FAC_009,Sunij S. Nair,SUB_VMC101,Visual Design and Aesthetics,B.Sc. (Hons.) Visual Communication (with Minor in AI),Department of Visual Media and Communication,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00027,FAC_009,Sunij S. Nair,SUB_VMC182,Digital Photography Lab,B.Sc. (Hons.) Visual Communication (with Minor in AI),Department of Visual Media and Communication,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00028,FAC_009,Sunij S. Nair,SUB_VMC181,Graphic Design & Illustration Lab,B.Sc. (Hons.) Visual Communication (with Minor in AI),Department of Visual Media and Communication,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00029,FAC_010,Dr. Priya Govindarajan,SYN_SUB_0148,Computer Networks,Integrated BCA-MCA (AI and Data Science),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00030,FAC_010,Dr. Priya Govindarajan,SYN_SUB_0017,Artificial Intelligence,Bachelor of Computer Applications (BCA),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00031,FAC_010,Dr. Priya Govindarajan,SYN_SUB_0022,Linear Algebra,Bachelor of Computer Applications (BCA),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00032,FAC_011,Dr. Raghavendra Kulkarni,SYN_SUB_0095,Programming in C,Integrated BCA-MCA,Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00033,FAC_011,Dr. Raghavendra Kulkarni,SYN_SUB_0014,Linear Algebra,Bachelor of Computer Applications (BCA),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00034,FAC_011,Dr. Raghavendra Kulkarni,SYN_SUB_0067,Cyber Security Lab,BCA (UI/UX and Game Design),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00035,FAC_011,Dr. Raghavendra Kulkarni,SYN_SUB_0055,Computer Vision,BCA (UI/UX and Game Design),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00036,FAC_012,Dr. Pallavi M. S.,SYN_SUB_0140,Accounting,Integrated BCA-MCA (AI and Data Science),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00037,FAC_012,Dr. Pallavi M. S.,SYN_SUB_0091,Data Science,Integrated BCA-MCA,Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00038,FAC_012,Dr. Pallavi M. S.,SUB_BAI301,Python for Data Science,BCA (Artificial Intelligence & Data Science),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00039,FAC_012,Dr. Pallavi M. S.,SYN_SUB_0080,Computer Architecture,Integrated BCA-MCA,Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00040,FAC_013,Suresha R.,SYN_SUB_0034,Artificial Intelligence,BCA (Artificial Intelligence & Data Science),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00041,FAC_013,Suresha R.,SYN_SUB_0137,Machine Learning Lab,Integrated BCA-MCA (AI and Data Science),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00042,FAC_013,Suresha R.,SYN_SUB_0136,Computer Networks Lab,Integrated BCA-MCA (AI and Data Science),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00043,FAC_014,Priyanka M.,SYN_SUB_0020,Data Structures,Bachelor of Computer Applications (BCA),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00044,FAC_014,Priyanka M.,SYN_SUB_0126,Deep Learning Lab,Integrated BCA-MCA (AI and Data Science),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00045,FAC_015,Sneha,SYN_SUB_0005,Database Lab,Bachelor of Computer Applications (BCA),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00046,FAC_015,Sneha,SUB_BCA182,Digital Electronics Lab,Bachelor of Computer Applications (BCA),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00047,FAC_015,Sneha,SYN_SUB_0017,Artificial Intelligence,Bachelor of Computer Applications (BCA),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00048,FAC_015,Sneha,SYN_SUB_0060,Data Science,BCA (UI/UX and Game Design),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00049,FAC_015,Sneha,SYN_SUB_0121,Marketing Management,Integrated BCA-MCA (AI and Data Science),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00050,FAC_016,Kanchana V.,SYN_SUB_0108,Computer Vision Lab,Integrated BCA-MCA,Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00051,FAC_016,Kanchana V.,SYN_SUB_0005,Database Lab,Bachelor of Computer Applications (BCA),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00052,FAC_017,Kavya Bijith P.,SYN_SUB_0061,Financial Management,BCA (UI/UX and Game Design),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00053,FAC_017,Kavya Bijith P.,SYN_SUB_0024,Discrete Mathematics,Bachelor of Computer Applications (BCA),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00054,FAC_017,Kavya Bijith P.,SYN_SUB_0056,Cloud Computing,BCA (UI/UX and Game Design),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00055,FAC_017,Kavya Bijith P.,SYN_SUB_0022,Linear Algebra,Bachelor of Computer Applications (BCA),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00056,FAC_017,Kavya Bijith P.,SUB_MCA201,Deep Learning & Neural Networks,Master of Computer Applications (MCA),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00057,FAC_018,Divyashree D. P.,SYN_SUB_0128,Computer Vision,Integrated BCA-MCA (AI and Data Science),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00058,FAC_018,Divyashree D. P.,SYN_SUB_0074,Software Engineering,Integrated BCA-MCA,Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00059,FAC_018,Divyashree D. P.,SYN_SUB_0071,Data Structures Lab,BCA (UI/UX and Game Design),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00060,FAC_018,Divyashree D. P.,SYN_SUB_0003,Machine Learning,Bachelor of Computer Applications (BCA),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00061,FAC_019,Sanjay Santhosh,SYN_SUB_0026,Web Development Lab,BCA (Artificial Intelligence & Data Science),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00062,FAC_019,Sanjay Santhosh,SYN_SUB_0098,Web Development Lab,Integrated BCA-MCA,Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00063,FAC_020,Sudharshan Duth P.,SYN_SUB_0102,Human Resource Management,Integrated BCA-MCA,Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00064,FAC_020,Sudharshan Duth P.,SYN_SUB_0046,UI/UX Design Studio,BCA (Artificial Intelligence & Data Science),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00065,FAC_020,Sudharshan Duth P.,SYN_SUB_0094,Human Resource Management,Integrated BCA-MCA,Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00066,FAC_020,Sudharshan Duth P.,SYN_SUB_0147,Computer Vision Lab,Integrated BCA-MCA (AI and Data Science),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00067,FAC_021,Swathi K. J.,SYN_SUB_0012,Data Structures Lab,Bachelor of Computer Applications (BCA),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00068,FAC_021,Swathi K. J.,SYN_SUB_0126,Deep Learning Lab,Integrated BCA-MCA (AI and Data Science),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00069,FAC_021,Swathi K. J.,SYN_SUB_0105,Statistics,Integrated BCA-MCA,Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00070,FAC_022,Nivedita,SYN_SUB_0074,Software Engineering,Integrated BCA-MCA,Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00071,FAC_022,Nivedita,SYN_SUB_0054,Discrete Mathematics,BCA (UI/UX and Game Design),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00072,FAC_023,Dr. Pradeep Kumar Sahu,SUB_BCA201,Data Structures,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00073,FAC_023,Dr. Pradeep Kumar Sahu,SUB_BCA103,Discrete Mathematics,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00074,FAC_023,Dr. Pradeep Kumar Sahu,SUB_BCA202,Database Management Systems,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00075,FAC_023,Dr. Pradeep Kumar Sahu,SUB_BCA203,Object Oriented Programming using Java,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00076,FAC_023,Dr. Pradeep Kumar Sahu,SUB_BCA181,C Programming Lab,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00077,FAC_024,Dr. Roopashree Raghavendra Rao,SUB_BCA182,Digital Electronics Lab,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00078,FAC_024,Dr. Roopashree Raghavendra Rao,SUB_BCA102,Communicative English,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00079,FAC_024,Dr. Roopashree Raghavendra Rao,SUB_BCA201,Data Structures,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00080,FAC_024,Dr. Roopashree Raghavendra Rao,SUB_BCA181,C Programming Lab,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00081,FAC_025,Dr. Gargi Agarwal,SUB_BCA181,C Programming Lab,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00082,FAC_025,Dr. Gargi Agarwal,SUB_BCA101,Computer Fundamentals and Digital Electronics,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00083,FAC_025,Dr. Gargi Agarwal,SUB_BCA203,Object Oriented Programming using Java,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00084,FAC_025,Dr. Gargi Agarwal,SUB_BCA182,Digital Electronics Lab,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00085,FAC_025,Dr. Gargi Agarwal,SUB_BCA102,Communicative English,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00086,FAC_026,Arun Kumar R.,SUB_BBA102,Financial Accounting,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00087,FAC_026,Arun Kumar R.,SUB_BBA101,Principles of Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00088,FAC_027,Ranjitha N.,SUB_BBA201,Marketing Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00089,FAC_027,Ranjitha N.,SUB_BBA102,Financial Accounting,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00090,FAC_027,Ranjitha N.,SUB_BBA203,Business Statistics,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00091,FAC_027,Ranjitha N.,SUB_BBA101,Principles of Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00092,FAC_028,Sharath Kumar Y.,SUB_BBA201,Marketing Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00093,FAC_028,Sharath Kumar Y.,SUB_BBA203,Business Statistics,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00094,FAC_028,Sharath Kumar Y.,SUB_BBA101,Principles of Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00095,FAC_029,Chaitra Nagaraj,SUB_BBA201,Marketing Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00096,FAC_029,Chaitra Nagaraj,SUB_BBA203,Business Statistics,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00097,FAC_029,Chaitra Nagaraj,SUB_BBA202,Human Resource Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00098,FAC_029,Chaitra Nagaraj,SUB_BBA101,Principles of Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00099,FAC_030,Chethan R. K.,SUB_BBA102,Financial Accounting,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00100,FAC_030,Chethan R. K.,SUB_BBA101,Principles of Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00101,FAC_031,Namratha D. S.,SUB_BBA201,Marketing Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00102,FAC_031,Namratha D. S.,SUB_BBA102,Financial Accounting,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00103,FAC_031,Namratha D. S.,SUB_BBA203,Business Statistics,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00104,FAC_031,Namratha D. S.,SUB_BBA202,Human Resource Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00105,FAC_031,Namratha D. S.,SUB_BBA101,Principles of Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00106,FAC_032,Dr. Sreesanth K.,SUB_VMC181,Graphic Design & Illustration Lab,B.Sc. (Hons.) Visual Communication (with Minor in AI),Department of Visual Media and Communication,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00107,FAC_032,Dr. Sreesanth K.,SUB_VMC182,Digital Photography Lab,B.Sc. (Hons.) Visual Communication (with Minor in AI),Department of Visual Media and Communication,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00108,FAC_032,Dr. Sreesanth K.,SUB_VMC101,Visual Design and Aesthetics,B.Sc. (Hons.) Visual Communication (with Minor in AI),Department of Visual Media and Communication,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00109,FAC_033,Suraj R. Shankar,SUB_VMC101,Visual Design and Aesthetics,B.Sc. (Hons.) Visual Communication (with Minor in AI),Department of Visual Media and Communication,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00110,FAC_033,Suraj R. Shankar,SUB_VMC181,Graphic Design & Illustration Lab,B.Sc. (Hons.) Visual Communication (with Minor in AI),Department of Visual Media and Communication,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00111,FAC_033,Suraj R. Shankar,SUB_VMC182,Digital Photography Lab,B.Sc. (Hons.) Visual Communication (with Minor in AI),Department of Visual Media and Communication,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00112,FAC_034,Jishnu S.,SUB_VMC182,Digital Photography Lab,B.Sc. (Hons.) Visual Communication (with Minor in AI),Department of Visual Media and Communication,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00113,FAC_034,Jishnu S.,SUB_VMC101,Visual Design and Aesthetics,B.Sc. (Hons.) Visual Communication (with Minor in AI),Department of Visual Media and Communication,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00114,FAC_035,Manjunath S.,SUB_VMC101,Visual Design and Aesthetics,B.Sc. (Hons.) Visual Communication (with Minor in AI),Department of Visual Media and Communication,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00115,FAC_035,Manjunath S.,SUB_VMC182,Digital Photography Lab,B.Sc. (Hons.) Visual Communication (with Minor in AI),Department of Visual Media and Communication,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00116,FAC_035,Manjunath S.,SUB_VMC181,Graphic Design & Illustration Lab,B.Sc. (Hons.) Visual Communication (with Minor in AI),Department of Visual Media and Communication,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00117,FAC_036,Smitha R. Athani,SUB_VMC182,Digital Photography Lab,B.Sc. (Hons.) Visual Communication (with Minor in AI),Department of Visual Media and Communication,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00118,FAC_036,Smitha R. Athani,SUB_VMC181,Graphic Design & Illustration Lab,B.Sc. (Hons.) Visual Communication (with Minor in AI),Department of Visual Media and Communication,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00119,FAC_037,Ajish K. S.,SUB_VMC181,Graphic Design & Illustration Lab,B.Sc. (Hons.) Visual Communication (with Minor in AI),Department of Visual Media and Communication,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00120,FAC_037,Ajish K. S.,SUB_VMC182,Digital Photography Lab,B.Sc. (Hons.) Visual Communication (with Minor in AI),Department of Visual Media and Communication,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00121,FAC_038,Raghavendra L. A.,SUB_VMC101,Visual Design and Aesthetics,B.Sc. (Hons.) Visual Communication (with Minor in AI),Department of Visual Media and Communication,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00122,FAC_038,Raghavendra L. A.,SUB_VMC182,Digital Photography Lab,B.Sc. (Hons.) Visual Communication (with Minor in AI),Department of Visual Media and Communication,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00123,FAC_038,Raghavendra L. A.,SUB_VMC181,Graphic Design & Illustration Lab,B.Sc. (Hons.) Visual Communication (with Minor in AI),Department of Visual Media and Communication,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00124,FAC_039,Dr. Soumik Das,SUB_BAI303,Linear Algebra & Probability,BCA (Artificial Intelligence & Data Science),Department of Mathematics,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00125,FAC_039,Dr. Soumik Das,SUB_BCA103,Discrete Mathematics,Bachelor of Computer Applications (BCA),Department of Mathematics,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00126,FAC_040,Vijayalakshmi M. K.,SUB_BCA103,Discrete Mathematics,Bachelor of Computer Applications (BCA),Department of Mathematics,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00127,FAC_040,Vijayalakshmi M. K.,SUB_BAI303,Linear Algebra & Probability,BCA (Artificial Intelligence & Data Science),Department of Mathematics,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00128,FAC_041,Dr. Madhumathi R.,SUB_BCA102,Communicative English,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00129,FAC_041,Dr. Madhumathi R.,SUB_BCA181,C Programming Lab,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00130,FAC_041,Dr. Madhumathi R.,SUB_BCA201,Data Structures,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00131,FAC_042,Hemanth,SUB_BCA181,C Programming Lab,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00132,FAC_042,Hemanth,SUB_BCA202,Database Management Systems,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00133,FAC_043,Meghana A. R.,SUB_BCA203,Object Oriented Programming using Java,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00134,FAC_043,Meghana A. R.,SUB_BCA104,Problem Solving & C Programming,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00135,FAC_043,Meghana A. R.,SUB_BCA181,C Programming Lab,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00136,FAC_043,Meghana A. R.,SUB_BCA102,Communicative English,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00137,FAC_043,Meghana A. R.,SUB_BCA101,Computer Fundamentals and Digital Electronics,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00138,FAC_044,Dr. Srikanta Parida,SUB_BCA102,Communicative English,Bachelor of Computer Applications (BCA),Department of Languages,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00139,FAC_045,Dr. Muktha Sen,SUB_BCA102,Communicative English,Bachelor of Computer Applications (BCA),Department of Languages,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00140,FAC_046,Maria Rocque Sridhar,SUB_BCA102,Communicative English,Bachelor of Computer Applications (BCA),Department of Languages,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00141,FAC_047,Shrikrishna K.,SUB_BCA102,Communicative English,Bachelor of Computer Applications (BCA),Department of Languages,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00142,FAC_048,Manjunatha H. S.,SUB_BCA102,Communicative English,Bachelor of Computer Applications (BCA),Department of Languages,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00143,FAC_049,Harish Rao,SUB_BCA102,Communicative English,Bachelor of Computer Applications (BCA),Department of Languages,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00144,FAC_050,Nandini Nair,SUB_BCA102,Communicative English,Bachelor of Computer Applications (BCA),Department of Languages,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00145,FAC_051,Gautam Sinha,SUB_BCA203,Object Oriented Programming using Java,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00146,FAC_051,Gautam Sinha,SUB_BCA104,Problem Solving & C Programming,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00147,FAC_052,Madhav Kulkarni,SUB_BCA103,Discrete Mathematics,Bachelor of Computer Applications (BCA),Department of Mathematics,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00148,FAC_052,Madhav Kulkarni,SUB_BAI303,Linear Algebra & Probability,BCA (Artificial Intelligence & Data Science),Department of Mathematics,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00149,FAC_053,Madhav Das,SUB_BCA101,Computer Fundamentals and Digital Electronics,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00150,FAC_053,Madhav Das,SUB_BCA103,Discrete Mathematics,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00151,FAC_053,Madhav Das,SUB_BCA202,Database Management Systems,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00152,FAC_053,Madhav Das,SUB_BCA102,Communicative English,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00153,FAC_054,Pranav Rao,SUB_BCA182,Digital Electronics Lab,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00154,FAC_054,Pranav Rao,SUB_BCA102,Communicative English,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00155,FAC_054,Pranav Rao,SUB_BCA201,Data Structures,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00156,FAC_054,Pranav Rao,SUB_BCA103,Discrete Mathematics,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00157,FAC_054,Pranav Rao,SUB_BCA181,C Programming Lab,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00158,FAC_055,Sandhya Patil,SUB_BBA201,Marketing Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00159,FAC_055,Sandhya Patil,SUB_BBA102,Financial Accounting,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00160,FAC_056,Harish Sharma,SUB_BCA281,Data Structures Lab,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00161,FAC_056,Harish Sharma,SUB_BCA102,Communicative English,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00162,FAC_056,Harish Sharma,SUB_BCA101,Computer Fundamentals and Digital Electronics,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00163,FAC_056,Harish Sharma,SUB_BCA203,Object Oriented Programming using Java,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00164,FAC_056,Harish Sharma,SUB_BCA182,Digital Electronics Lab,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00165,FAC_057,Giridhar Patil,SUB_BCA201,Data Structures,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00166,FAC_057,Giridhar Patil,SUB_BCA203,Object Oriented Programming using Java,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00167,FAC_057,Giridhar Patil,SUB_BCA103,Discrete Mathematics,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00168,FAC_058,Divya Bhat,SUB_BCA104,Problem Solving & C Programming,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00169,FAC_058,Divya Bhat,SUB_BCA182,Digital Electronics Lab,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00170,FAC_058,Divya Bhat,SUB_BCA281,Data Structures Lab,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00171,FAC_058,Divya Bhat,SUB_BCA102,Communicative English,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00172,FAC_058,Divya Bhat,SUB_BCA203,Object Oriented Programming using Java,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00173,FAC_059,Tejas Sinha,SUB_BBA103,Managerial Economics,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00174,FAC_059,Tejas Sinha,SUB_BBA203,Business Statistics,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00175,FAC_060,Nandini Deshmukh,SYN_SUB_0058,Python Programming,BCA (UI/UX and Game Design),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00176,FAC_060,Nandini Deshmukh,SYN_SUB_0059,Computer Vision Lab,BCA (UI/UX and Game Design),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00177,FAC_061,Pranav Pillai,SUB_BCA102,Communicative English,Bachelor of Computer Applications (BCA),Department of Languages,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00178,FAC_062,Tejas Prasad,SUB_BBA201,Marketing Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00179,FAC_062,Tejas Prasad,SUB_BBA203,Business Statistics,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00180,FAC_062,Tejas Prasad,SUB_BBA103,Managerial Economics,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00181,FAC_062,Tejas Prasad,SUB_BBA102,Financial Accounting,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00182,FAC_062,Tejas Prasad,SUB_BBA202,Human Resource Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00183,FAC_063,Giridhar Shetty,SUB_BCA103,Discrete Mathematics,Bachelor of Computer Applications (BCA),Department of Mathematics,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00184,FAC_063,Giridhar Shetty,SUB_BAI303,Linear Algebra & Probability,BCA (Artificial Intelligence & Data Science),Department of Mathematics,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00185,FAC_064,Yogesh Gowda,SUB_VMC181,Graphic Design & Illustration Lab,B.Sc. (Hons.) Visual Communication (with Minor in AI),Department of Visual Media and Communication,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00186,FAC_064,Yogesh Gowda,SUB_VMC182,Digital Photography Lab,B.Sc. (Hons.) Visual Communication (with Minor in AI),Department of Visual Media and Communication,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00187,FAC_064,Yogesh Gowda,SUB_VMC101,Visual Design and Aesthetics,B.Sc. (Hons.) Visual Communication (with Minor in AI),Department of Visual Media and Communication,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00188,FAC_065,Nandini Hegde,SUB_BCA203,Object Oriented Programming using Java,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00189,FAC_065,Nandini Hegde,SUB_BCA201,Data Structures,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00190,FAC_065,Nandini Hegde,SUB_BCA281,Data Structures Lab,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00191,FAC_066,Pranav Sharma,SUB_BBA203,Business Statistics,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00192,FAC_066,Pranav Sharma,SUB_BBA201,Marketing Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00193,FAC_066,Pranav Sharma,SUB_BBA103,Managerial Economics,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00194,FAC_066,Pranav Sharma,SUB_BBA202,Human Resource Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00195,FAC_067,Bhavana Gowda,SUB_BCA102,Communicative English,Bachelor of Computer Applications (BCA),Department of Languages,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00196,FAC_068,Pranav Nair,SUB_BBA101,Principles of Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00197,FAC_068,Pranav Nair,SUB_BBA203,Business Statistics,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00198,FAC_069,Vandana Sinha,SUB_BCA102,Communicative English,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00199,FAC_069,Vandana Sinha,SUB_BCA202,Database Management Systems,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00200,FAC_069,Vandana Sinha,SUB_BCA281,Data Structures Lab,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00201,FAC_069,Vandana Sinha,SUB_BCA182,Digital Electronics Lab,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00202,FAC_069,Vandana Sinha,SUB_BCA104,Problem Solving & C Programming,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00203,FAC_070,Chetan Choudhury,SYN_SUB_0055,Computer Vision,BCA (UI/UX and Game Design),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00204,FAC_070,Chetan Choudhury,SYN_SUB_0088,Software Engineering,Integrated BCA-MCA,Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00205,FAC_071,Lakshmi Verma,SUB_BCA103,Discrete Mathematics,Bachelor of Computer Applications (BCA),Department of Mathematics,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00206,FAC_071,Lakshmi Verma,SUB_BAI303,Linear Algebra & Probability,BCA (Artificial Intelligence & Data Science),Department of Mathematics,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00207,FAC_072,Varun Mishra,SUB_BCA102,Communicative English,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00208,FAC_072,Varun Mishra,SUB_BCA104,Problem Solving & C Programming,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00209,FAC_072,Varun Mishra,SUB_BCA202,Database Management Systems,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00210,FAC_072,Varun Mishra,SUB_BCA101,Computer Fundamentals and Digital Electronics,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00211,FAC_072,Varun Mishra,SUB_BCA103,Discrete Mathematics,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00212,FAC_073,Divya Patil,SUB_BCA201,Data Structures,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00213,FAC_073,Divya Patil,SUB_BCA281,Data Structures Lab,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00214,FAC_073,Divya Patil,SUB_BCA101,Computer Fundamentals and Digital Electronics,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00215,FAC_073,Divya Patil,SUB_BCA103,Discrete Mathematics,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00216,FAC_073,Divya Patil,SUB_BCA102,Communicative English,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00217,FAC_074,Rajesh Verma,SUB_BBA103,Managerial Economics,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00218,FAC_074,Rajesh Verma,SUB_BBA203,Business Statistics,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00219,FAC_074,Rajesh Verma,SUB_BBA202,Human Resource Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00220,FAC_074,Rajesh Verma,SUB_BBA102,Financial Accounting,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00221,FAC_075,Pranav Bose,SUB_BCA101,Computer Fundamentals and Digital Electronics,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00222,FAC_075,Pranav Bose,SUB_BCA201,Data Structures,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00223,FAC_075,Pranav Bose,SUB_BCA281,Data Structures Lab,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00224,FAC_076,Harish Deshmukh,SUB_BCA101,Computer Fundamentals and Digital Electronics,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00225,FAC_076,Harish Deshmukh,SUB_BCA103,Discrete Mathematics,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00226,FAC_077,Tejas Shetty,SUB_BAI303,Linear Algebra & Probability,BCA (Artificial Intelligence & Data Science),Department of Mathematics,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00227,FAC_077,Tejas Shetty,SUB_BCA103,Discrete Mathematics,Bachelor of Computer Applications (BCA),Department of Mathematics,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00228,FAC_078,Sandhya Choudhury,SYN_SUB_0127,Operating Systems Lab,Integrated BCA-MCA (AI and Data Science),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00229,FAC_078,Sandhya Choudhury,SYN_SUB_0091,Data Science,Integrated BCA-MCA,Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00230,FAC_078,Sandhya Choudhury,SYN_SUB_0042,Computer Vision Lab,BCA (Artificial Intelligence & Data Science),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00231,FAC_079,Nandini Hegde,SUB_BBA102,Financial Accounting,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00232,FAC_079,Nandini Hegde,SUB_BBA202,Human Resource Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00233,FAC_079,Nandini Hegde,SUB_BBA201,Marketing Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00234,FAC_079,Nandini Hegde,SUB_BBA101,Principles of Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00235,FAC_079,Nandini Hegde,SUB_BBA203,Business Statistics,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00236,FAC_080,Bhavana Sharma,SUB_BCA201,Data Structures,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00237,FAC_080,Bhavana Sharma,SUB_BCA103,Discrete Mathematics,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00238,FAC_080,Bhavana Sharma,SUB_BCA281,Data Structures Lab,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00239,FAC_081,Bhavana Das,SUB_BBA202,Human Resource Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00240,FAC_081,Bhavana Das,SUB_BBA102,Financial Accounting,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00241,FAC_081,Bhavana Das,SUB_BBA201,Marketing Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00242,FAC_081,Bhavana Das,SUB_BBA101,Principles of Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00243,FAC_082,Giridhar Verma,SUB_BBA203,Business Statistics,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00244,FAC_082,Giridhar Verma,SUB_BBA102,Financial Accounting,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00245,FAC_083,Varun Prasad,SUB_BCA281,Data Structures Lab,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00246,FAC_083,Varun Prasad,SUB_BCA201,Data Structures,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00247,FAC_084,Nandini Sharma,SUB_VMC182,Digital Photography Lab,B.Sc. (Hons.) Visual Communication (with Minor in AI),Department of Visual Media and Communication,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00248,FAC_084,Nandini Sharma,SUB_VMC101,Visual Design and Aesthetics,B.Sc. (Hons.) Visual Communication (with Minor in AI),Department of Visual Media and Communication,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00249,FAC_084,Nandini Sharma,SUB_VMC181,Graphic Design & Illustration Lab,B.Sc. (Hons.) Visual Communication (with Minor in AI),Department of Visual Media and Communication,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00250,FAC_085,Nandini Rao,SYN_SUB_0004,Operations Management,Bachelor of Computer Applications (BCA),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00251,FAC_085,Nandini Rao,SUB_BCA203,Object Oriented Programming using Java,Bachelor of Computer Applications (BCA),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00252,FAC_085,Nandini Rao,SYN_SUB_0092,Cryptography,Integrated BCA-MCA,Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00253,FAC_086,Deepak Menon,SYN_SUB_0141,Operations Management,Integrated BCA-MCA (AI and Data Science),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00254,FAC_086,Deepak Menon,SYN_SUB_0132,Computer Vision,Integrated BCA-MCA (AI and Data Science),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00255,FAC_087,Madhav Das,SUB_BBA101,Principles of Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00256,FAC_087,Madhav Das,SUB_BBA202,Human Resource Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00257,FAC_087,Madhav Das,SUB_BBA203,Business Statistics,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00258,FAC_088,Bhavana Verma,SUB_BBA101,Principles of Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00259,FAC_088,Bhavana Verma,SUB_BBA102,Financial Accounting,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00260,FAC_088,Bhavana Verma,SUB_BBA201,Marketing Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00261,FAC_088,Bhavana Verma,SUB_BBA103,Managerial Economics,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00262,FAC_088,Bhavana Verma,SUB_BBA202,Human Resource Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00263,FAC_089,Vandana Prasad,SUB_BCA104,Problem Solving & C Programming,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00264,FAC_089,Vandana Prasad,SUB_BCA281,Data Structures Lab,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00265,FAC_089,Vandana Prasad,SUB_BCA181,C Programming Lab,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00266,FAC_090,Harish Hegde,SUB_BCA203,Object Oriented Programming using Java,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00267,FAC_090,Harish Hegde,SUB_BCA104,Problem Solving & C Programming,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00268,FAC_090,Harish Hegde,SUB_BCA201,Data Structures,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00269,FAC_091,Madhav Iyer,SUB_BCA103,Discrete Mathematics,Bachelor of Computer Applications (BCA),Department of Mathematics,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00270,FAC_091,Madhav Iyer,SUB_BAI303,Linear Algebra & Probability,BCA (Artificial Intelligence & Data Science),Department of Mathematics,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00271,FAC_092,Vandana Shetty,SUB_VMC101,Visual Design and Aesthetics,B.Sc. (Hons.) Visual Communication (with Minor in AI),Department of Visual Media and Communication,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00272,FAC_092,Vandana Shetty,SUB_VMC182,Digital Photography Lab,B.Sc. (Hons.) Visual Communication (with Minor in AI),Department of Visual Media and Communication,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00273,FAC_093,Yogesh Das,SYN_SUB_0009,Operating Systems,Bachelor of Computer Applications (BCA),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00274,FAC_093,Yogesh Das,SYN_SUB_0098,Web Development Lab,Integrated BCA-MCA,Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00275,FAC_094,Nandini Shetty,SUB_BCA102,Communicative English,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00276,FAC_094,Nandini Shetty,SUB_BCA103,Discrete Mathematics,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00277,FAC_095,Varun Hegde,SUB_BBA103,Managerial Economics,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00278,FAC_095,Varun Hegde,SUB_BBA102,Financial Accounting,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00279,FAC_095,Varun Hegde,SUB_BBA101,Principles of Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00280,FAC_095,Varun Hegde,SUB_BBA201,Marketing Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00281,FAC_096,Varun Patil,SUB_BCA182,Digital Electronics Lab,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00282,FAC_096,Varun Patil,SUB_BCA104,Problem Solving & C Programming,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00283,FAC_096,Varun Patil,SUB_BCA201,Data Structures,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00284,FAC_096,Varun Patil,SUB_BCA101,Computer Fundamentals and Digital Electronics,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00285,FAC_096,Varun Patil,SUB_BCA203,Object Oriented Programming using Java,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00286,FAC_097,Vandana Das,SUB_BCA102,Communicative English,Bachelor of Computer Applications (BCA),Department of Languages,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00287,FAC_098,Madhav Deshmukh,SUB_BBA201,Marketing Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00288,FAC_098,Madhav Deshmukh,SUB_BBA101,Principles of Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00289,FAC_099,Divya Hegde,SUB_BCA102,Communicative English,Bachelor of Computer Applications (BCA),Department of Languages,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00290,FAC_100,Deepak Sinha,SUB_BCA182,Digital Electronics Lab,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00291,FAC_100,Deepak Sinha,SUB_BCA202,Database Management Systems,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00292,FAC_100,Deepak Sinha,SUB_BCA103,Discrete Mathematics,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00293,FAC_100,Deepak Sinha,SUB_BCA102,Communicative English,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00294,FAC_100,Deepak Sinha,SUB_BCA203,Object Oriented Programming using Java,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00295,FAC_101,Gautam Shetty,SYN_SUB_0026,Web Development Lab,BCA (Artificial Intelligence & Data Science),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00296,FAC_101,Gautam Shetty,SYN_SUB_0149,Digital Forensics,Integrated BCA-MCA (AI and Data Science),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00297,FAC_102,Harish Sinha,SUB_BBA101,Principles of Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00298,FAC_102,Harish Sinha,SUB_BBA103,Managerial Economics,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00299,FAC_103,Gautam Verma,SUB_BCA102,Communicative English,Bachelor of Computer Applications (BCA),Department of Languages,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00300,FAC_104,Madhav Menon,SUB_BBA102,Financial Accounting,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00301,FAC_104,Madhav Menon,SUB_BBA202,Human Resource Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00302,FAC_105,Karthik Deshmukh,SUB_BCA102,Communicative English,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00303,FAC_105,Karthik Deshmukh,SUB_BCA104,Problem Solving & C Programming,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00304,FAC_105,Karthik Deshmukh,SUB_BCA101,Computer Fundamentals and Digital Electronics,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00305,FAC_105,Karthik Deshmukh,SUB_BCA181,C Programming Lab,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00306,FAC_106,Yogesh Mishra,SUB_BCA103,Discrete Mathematics,Bachelor of Computer Applications (BCA),Department of Mathematics,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00307,FAC_106,Yogesh Mishra,SUB_BAI303,Linear Algebra & Probability,BCA (Artificial Intelligence & Data Science),Department of Mathematics,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00308,FAC_107,Divya Iyer,SUB_BCA103,Discrete Mathematics,Bachelor of Computer Applications (BCA),Department of Mathematics,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00309,FAC_107,Divya Iyer,SUB_BAI303,Linear Algebra & Probability,BCA (Artificial Intelligence & Data Science),Department of Mathematics,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00310,FAC_108,Tejas Sharma,SUB_BBA103,Managerial Economics,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00311,FAC_108,Tejas Sharma,SUB_BBA102,Financial Accounting,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00312,FAC_109,Lakshmi Pillai,SUB_BCA102,Communicative English,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00313,FAC_109,Lakshmi Pillai,SUB_BCA103,Discrete Mathematics,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00314,FAC_109,Lakshmi Pillai,SUB_BCA181,C Programming Lab,Bachelor of Computer Applications (BCA),Department of Business Administration,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00315,FAC_110,Chetan Rao,SUB_BCA102,Communicative English,Bachelor of Computer Applications (BCA),Department of Languages,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00316,FAC_111,Karthik Patil,SYN_SUB_0004,Operations Management,Bachelor of Computer Applications (BCA),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00317,FAC_111,Karthik Patil,SYN_SUB_0070,Web Development Lab,BCA (UI/UX and Game Design),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00318,FAC_111,Karthik Patil,SYN_SUB_0122,Computer Vision Lab,Integrated BCA-MCA (AI and Data Science),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00319,FAC_112,Rajesh Mishra,SUB_BBA201,Marketing Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00320,FAC_112,Rajesh Mishra,SUB_BBA203,Business Statistics,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00321,FAC_112,Rajesh Mishra,SUB_BBA202,Human Resource Management,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00322,FAC_112,Rajesh Mishra,SUB_BBA103,Managerial Economics,Bachelor of Business Administration (BBA),Department of Management and Commerce,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00323,FAC_113,Pranav Bose,SUB_BCA104,Problem Solving & C Programming,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00324,FAC_113,Pranav Bose,SUB_BCA181,C Programming Lab,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00325,FAC_113,Pranav Bose,SUB_BCA103,Discrete Mathematics,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00326,FAC_113,Pranav Bose,SUB_BCA102,Communicative English,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00327,FAC_113,Pranav Bose,SUB_BCA182,Digital Electronics Lab,Bachelor of Computer Applications (BCA),Department of Sciences,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00328,FAC_114,Vandana Patil,SYN_SUB_0081,Machine Learning Lab,Integrated BCA-MCA,Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00329,FAC_114,Vandana Patil,SYN_SUB_0007,Programming in C,Bachelor of Computer Applications (BCA),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00330,FAC_114,Vandana Patil,SYN_SUB_0130,Database Lab,Integrated BCA-MCA (AI and Data Science),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA
+MAP_00331,FAC_114,Vandana Patil,SYN_SUB_0131,Programming in C,Integrated BCA-MCA (AI and Data Science),Department of Computer Science,High Match,Compatible,SYNTHETIC_TEST_DATA

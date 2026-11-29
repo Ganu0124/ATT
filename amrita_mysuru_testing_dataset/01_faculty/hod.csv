@@ -1,0 +1,7 @@
+hod_id,hod_name,department,school,designation,effective_year,data_source,source_url,last_verified_date
+HOD_001,Dr. Manohar N.,Department of Computer Science,School of Computing,Vice-Chairperson and Assistant Professor (Sr. Gd.),2021,OFFICIAL_VERIFIED,https://www.amrita.edu/faculty/manohar-n/,2026-08-19
+HOD_002,Dr. Kittu R. S.,Department of Management and Commerce,"School of Arts, Humanities & Commerce",Chairperson and Assistant Professor,2020,OFFICIAL_VERIFIED,https://www.amrita.edu/faculty/kittu-r-s/,2026-08-19
+HOD_003,Dr. Ramya K. Prasad,Department of Visual Media and Communication,"School of Arts, Humanities & Commerce",Chairperson and Associate Professor,2019,OFFICIAL_VERIFIED,https://www.amrita.edu/faculty/ramya-k-prasad/,2026-08-19
+HOD_004,Dr. Rekha Bhat,Department of Languages,"School of Arts, Humanities & Commerce",Chairperson and Associate Professor,2018,OFFICIAL_VERIFIED,https://www.amrita.edu/faculty/rekha-bhat/,2026-08-19
+HOD_005,Dr. G. Ravindranath,Department of Sciences,School of Physical Sciences,Principal & Head,2017,OFFICIAL_VERIFIED,https://www.amrita.edu/faculty/g-ravindranath/,2026-08-19
+HOD_006,Dr. Soumik Das,Department of Mathematics,School of Physical Sciences,Head (In-Charge) and Assistant Professor,2022,OFFICIAL_VERIFIED,https://www.amrita.edu/faculty/soumik-das/,2026-08-19

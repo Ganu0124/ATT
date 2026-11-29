@@ -1,0 +1,11 @@
+test_id,trigger_event,old_timetable,change_description,affected_classes,expected_rescheduling,unaffected_classes,expected_result
+DYN_001,Faculty Unavailable,TT_VER_001,Faculty FAC_003 taken ill on Tuesday,"BCA-1-A (DSA), BCA-1-B (DSA Lab)","Move DSA to Friday TS_02, Assign substitute for Lab",96% of timetable preserved,Zero unaffected classes moved
+DYN_002,Faculty Added,TT_VER_001,New Assistant Professor FAC_049 joins department,BCA-2-A (OS Theory),Transfer 3 weekly hours from FAC_015 to FAC_049,Timetable slot times unchanged,Only faculty_id mutated in 3 entries
+DYN_003,Faculty Removed,TT_VER_001,Faculty FAC_021 resigns mid-semester,Compiler Design (4 hours/week),Reallocate subject to FAC_004 with minimal slot shift,All other faculty schedules intact,Reassignment complete
+DYN_004,Subject Added,TT_VER_001,New 2-credit AI Ethics workshop added to MCA Sem 2,MCA-Sem2 (2 hours),Place in vacant Saturday morning slot TS_01-TS_02,100% existing schedule intact,2 new entries inserted
+DYN_005,Subject Removed,TT_VER_001,Elective course cancelled due to low enrollment,4 scheduled periods removed,"Delete 4 entries, convert slots to self-study library hours",100% existing schedule intact,Slots freed
+DYN_006,Room Unavailable,TT_VER_001,Room RM_004 projector failure,8 lectures across Wednesday,Move to vacant classrooms RM_009 and RM_014,Timeslots and faculty unchanged,Only room_id modified
+DYN_007,Room Capacity Changed,TT_VER_001,Room RM_008 reduced from 60 to 30 seats,BBA Section A (55 students),Swap with smaller section in RM_002 (60 seats),Mutual pair swap only,Pairwise room swap completed
+DYN_008,Section Added,TT_VER_001,New admission intake creates BCA-Sem1-Section C,Entire section curriculum (24 hours),Find non-conflicting slots using spare room/faculty capacity,Sections A and B unchanged,New section integrated
+DYN_009,Section Removed,TT_VER_001,Section merged into single cohort,24 duplicate hours removed,Delete redundant section entries,Rest of campus unchanged,De-allocation complete
+DYN_010,Time Slot Removed,TT_VER_001,Campus closes at 16:00 on Friday (TS_10 cancelled),6 lectures scheduled at TS_10 on Friday,Relocate 6 classes to free morning/afternoon slots during week,All non-Friday TS_10 classes intact,Friday afternoon cleared

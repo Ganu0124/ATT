@@ -1,0 +1,10 @@
+id,slot_number,label,start_time,end_time,is_break,is_active,created_at
+ad98bb9e-1e51-4bcd-bc89-05109e3484be,1,Period 1 (Morning Core),09:00:00,09:50:00,false,true,2026-08-11 18:56:20+00
+40f4f7be-1da3-4c5e-9980-dfc25ec90f1b,2,Period 2 (Morning Core),09:50:00,10:40:00,false,true,2026-08-11 18:56:20+00
+415a284c-f699-481a-b861-3b94961d640d,3,Morning Refreshment Break,10:40:00,11:00:00,true,true,2026-08-11 18:56:20+00
+1eae636f-f48f-4387-a2d0-c63e012a9416,4,Period 3 (Late Morning),11:00:00,11:50:00,false,true,2026-08-11 18:56:20+00
+e48b6ea8-b0a7-43ec-a70d-5fede35ac1ca,5,Period 4 (Pre-Lunch),11:50:00,12:40:00,false,true,2026-08-11 18:56:20+00
+5b0318a1-4437-4c7f-bbd4-97c4a013ae1f,6,Lunch Break,12:40:00,13:30:00,true,true,2026-08-11 18:56:20+00
+ec7ffa8e-14e5-46ab-8aa2-dd05dfa08620,7,Period 5 (Afternoon Lab/Theory),13:30:00,14:20:00,false,true,2026-08-11 18:56:20+00
+1b03bf96-4102-49ce-8e93-a48ce24f5b06,8,Period 6 (Afternoon Lab/Theory),14:20:00,15:10:00,false,true,2026-08-11 18:56:20+00
+a6ad94cd-2460-4153-b7fa-40845c944cd5,9,Period 7 (Late Afternoon),15:10:00,16:00:00,false,true,2026-08-11 18:56:20+00

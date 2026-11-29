@@ -1,5 +1,5 @@
 """Application Configuration"""
-from pydantic_settings import BaseSettings
+from pydantic_settings import BaseSettings, SettingsConfigDict
 from typing import List
 import os
 
@@ -7,8 +7,10 @@ import os
 class Settings(BaseSettings):
     # App
     APP_NAME: str = "ATT System"
-    APP_VERSION: str = "1.0.0"
+    APP_VERSION: str = "2.0.0"
+    ENVIRONMENT: str = "production"
     DEBUG: bool = False
+    ALLOW_OFFLINE_FALLBACK: bool = False
 
     # Supabase
     SUPABASE_URL: str = ""
@@ -33,9 +35,7 @@ class Settings(BaseSettings):
     # CORS
     ALLOWED_ORIGINS: List[str] = ["http://localhost:3000"]
 
-    class Config:
-        env_file = ".env"
-        case_sensitive = True
+    model_config = SettingsConfigDict(env_file=".env", case_sensitive=True, extra="ignore")
 
     def __init__(self, **kwargs):
         super().__init__(**kwargs)

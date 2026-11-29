@@ -1,0 +1,35 @@
+Requirement_ID,Requirement_Description,Existing_Implementation,Evidence,Missing_Implementation,Defect_Severity,Required_Action,Test_Case,Final_Status
+REQ-AUTH-01,Cryptographic JWT Authentication,backend/app/core/security.py,test_final_security_verification.py test_01-test_04,None,None,None,test_request_without_auth_header,VERIFIED
+REQ-AUTH-02,Role-Based Access Control (RBAC) 5 Roles,FastAPI Depends(require_role),test_final_security_verification.py test_05-test_11,None,None,None,test_student_attempting_admin_operations,VERIFIED
+REQ-CORE-01,Academic Entity Management (Depts Programs Sections),backend/app/api/v1/departments.py sections.py,test_end_to_end_workflow.py Step 02-03,None,None,None,test_entity_integrity,VERIFIED
+REQ-CORE-02,Faculty Directory & Workload Caps (18h max),backend/app/api/v1/faculty.py,test_end_to_end_workflow.py Step 04 and 21,None,None,None,test_faculty_workload_cap,VERIFIED
+REQ-CORE-03,Room Inventory & Equipment Allocation,backend/app/api/v1/rooms.py,test_end_to_end_workflow.py Step 08,None,None,None,test_room_equipment_match,VERIFIED
+REQ-CORE-04,Subject & Credit Configuration,backend/app/api/v1/subjects.py,test_end_to_end_workflow.py Step 02,None,None,None,test_load_academic_data,VERIFIED
+REQ-ENG-01,CSP Solver with MRV and Dynamic LCV,backend/app/core/ai/csp_solver.py,test_timetable_engine.py / benchmark,None,None,None,test_csp_solver_execution,VERIFIED
+REQ-ENG-02,Genetic Algorithm with Adaptive Mutation,backend/app/core/ai/genetic_algorithm.py,test_timetable_engine.py / benchmark,None,None,None,test_ga_optimization,VERIFIED
+REQ-ENG-03,Phase 4 Local Search Neighborhood Refinement,backend/app/core/ai/timetable_generator.py,audit_engine_benchmark.py,None,None,None,test_local_search_refinement,VERIFIED
+REQ-ENG-04,Zero Hard Constraint Violations (H1-H20),backend/app/core/ai/constraint_validator.py,audit_engine_benchmark.py (0 violations),None,None,None,test_hard_constraints_audit,VERIFIED
+REQ-ENG-05,Soft Constraint Pedagogical Optimization (S1-S14),backend/app/core/ai/soft_constraints.py,audit_engine_benchmark.py (75.47% fitness),None,None,None,test_soft_fitness_evaluation,VERIFIED
+REQ-ENG-06,Deterministic Reproducibility (Seed=42),Seed configuration in engine generator,audit_engine_benchmark.py (3 runs bit-for-bit identical),None,None,None,test_engine_determinism_consistency,VERIFIED
+REQ-REP-01,Independent Timetable Conflict Detection,backend/app/core/ai/repair_engine.py,test_end_to_end_workflow.py Step 13,None,None,None,test_conflict_detection,VERIFIED
+REQ-REP-02,Minimal-Perturbation Automatic Repair,backend/app/core/ai/repair_engine.py,test_end_to_end_workflow.py Step 14 (1.463s),None,None,None,test_minimal_perturbation_repair,VERIFIED
+REQ-REP-03,Locked Session Coordinate Preservation,backend/app/core/ai/repair_engine.py,test_end_to_end_workflow.py Step 15,None,None,None,test_locked_assignments_preserved,VERIFIED
+REQ-WF-01,Six-Stage Timetable Lifecycle (Draft->Published),backend/app/api/v1/timetable.py,test_end_to_end_workflow.py Step 16-19,None,None,None,test_approval_publication_workflow,VERIFIED
+REQ-UI-01,Next.js 14 Interactive Timetable Editor,frontend/app/dashboard/admin/timetable/page.tsx,Route compilation and 33 routes audit,None,None,None,test_editor_grid_render,VERIFIED
+REQ-UI-02,Role-Aware Portals (Admin HOD Faculty Student Super),frontend/app/dashboard/...,Route compilation and static checks,None,None,None,test_role_dashboard_routes,VERIFIED
+REQ-EXP-01,PDF and Excel Timetable Export Generation,backend/app/api/v1/export_data.py,test_end_to_end_workflow.py Step 24,None,None,None,test_export_pdf_excel,VERIFIED
+REQ-EXP-02,Export Cell-by-Cell Relational Parity,backend/app/api/v1/export_data.py,test_end_to_end_workflow.py Step 25 (100% match),None,None,None,test_export_cell_parity,VERIFIED
+REQ-IMP-01,Validated CSV and Excel Entity Importers,backend/app/api/v1/import_data.py,scripts/populate_sqlite_test_db.py,None,None,None,test_import_validation,VERIFIED
+REQ-NOTIF-01,User Notification Feed and State,backend/app/api/v1/notifications.py,test_end_to_end_workflow.py,None,None,None,test_notification_delivery,VERIFIED
+REQ-AUD-01,Immutable Administrative Audit Logging,backend/app/api/v1/audit.py,test_end_to_end_workflow.py Step 10,None,None,None,test_audit_logging,VERIFIED
+REQ-DB-01,Operational SQLite Relational Persistence,D:\ATT\att.db (30 tables populated),test_db_restore_drill.py (30 tables 1.11MB),None,None,None,test_sqlite_persistence,VERIFIED
+REQ-DR-01,Automated PostgreSQL / SQLite Backup Tooling,D:\ATT\ATT_POSTGRES_BACKUP.ps1,Empirical execution (snapshot created in 0.0017s),None,None,None,test_backup_script_execution,VERIFIED
+REQ-DR-02,Isolated Disaster Recovery Restore,D:\ATT\ATT_POSTGRES_RESTORE.ps1,Empirical execution (30 tables restored in isolation),None,None,None,test_isolated_restore_execution,VERIFIED
+REQ-DR-03,Bit-Perfect Relational Parity Verification,D:\ATT\ATT_BACKUP_VERIFY.ps1,Empirical execution (0 table/row mismatches),None,None,None,test_parity_verification_execution,VERIFIED
+REQ-DR-04,OS Task Scheduler Daily Automation,scripts/backup_db.ps1,schtasks probe (0 tasks registered),Registration with elevated privileges,P1 - High,Execute schtasks /create command,test_schtasks_query,PENDING
+REQ-SEC-01,Git Repository Credential Cleanliness,Git index & .gitignore,.env untracked in git index,None,None,None,test_git_env_untracked,VERIFIED
+REQ-SEC-02,Historical Commit Credential Rotation,Supabase Cloud Project azoiygfwfipcyceyxgkq,Commit a3d890b in git history,Console key regeneration and password reset,P0 - Critical,Rotate keys in Supabase console,test_live_supabase_rest,BLOCKED
+REQ-RLS-01,PostgreSQL Least-Privilege RLS Migration,D:\ATT\ATT_SUPABASE_MIGRATION.sql,ATT_RLS_POLICY_REVIEW.md DDL verified,DBA execution in Supabase SQL editor,P0 - Critical,DBA applies migration in Supabase,test_live_supabase_rest,BLOCKED
+REQ-NET-01,Institutional Domain & DNS Routing,att.amrita.edu and att-api.amrita.edu,Socket getaddrinfo (Errno 11001 NXDOMAIN),Campus ICT DNS A-record provisioning,P0 - Critical,ICT adds A-records in amrita.edu zone,test_dns_resolution,BLOCKED
+REQ-UAT-01,Human User Acceptance Testing (20 Scenarios),handover/ATT_UAT_TEST_CASES.xlsx,20 test cases preserved in PENDING state,Physical execution by faculty and students,P1 - High,Execute during 4-week CSE pilot,test_uat_workbook_statuses,PENDING
+REQ-GOV-01,Institutional Executive Handover Sign-Offs,handover/ATT_INSTITUTIONAL_HANDOVER_CHECKLIST.md,10 stakeholder signature blocks preserved blank,Physical signatures from Campus Director and Dean,P1 - High,Collect signatures upon pilot completion,test_handover_checklist_signatures,PENDING

@@ -1,0 +1,20 @@
+constraint_id,constraint_type,name,description,penalty_weight,scope
+HC_01,HARD,Faculty Overlap,Faculty cannot teach two classes simultaneously in the same time slot.,1000.0,Global
+HC_02,HARD,Room Collision,Room cannot host two classes simultaneously in the same time slot.,1000.0,Global
+HC_03,HARD,Section Overlap,Section cannot attend two classes simultaneously in the same time slot.,1000.0,Global
+HC_04,HARD,Faculty Availability,Classes must not be scheduled when faculty is marked unavailable or on leave.,1000.0,Global
+HC_05,HARD,Room Capacity,Room capacity must be greater than or equal to section student strength.,1000.0,Global
+HC_06,HARD,Lab Room Match,Laboratory subjects must be assigned to valid laboratory rooms.,1000.0,Global
+HC_07,HARD,Faculty Competency,Faculty must only be assigned to subjects in their mapping list.,1000.0,Global
+HC_08,HARD,Weekly Session Fulfillment,Required weekly hours for each subject must be completely allocated.,1000.0,Global
+HC_09,HARD,Continuous Lab Block,Lab practical sessions must occupy 2 contiguous time slots without split breaks.,1000.0,Global
+HC_10,HARD,Elective Synchronization,Electives within the same elective group must be scheduled simultaneously.,1000.0,Global
+SC_01,SOFT,Faculty Preferred Time,Align class slots with faculty preferred time windows.,15.0,Faculty
+SC_02,SOFT,Faculty Preferred Day,Schedule classes on days prioritized by faculty members.,10.0,Faculty
+SC_03,SOFT,Faculty Workload Balance,Avoid scheduling more than 3 continuous teaching hours for any instructor.,25.0,Faculty
+SC_04,SOFT,Daily Section Spread,Evenly distribute subject lectures throughout the week rather than clustered.,20.0,Section
+SC_05,SOFT,Student Idle Gap Reduction,Minimize unproductive empty gaps between lectures in student daily timetables.,30.0,Section
+SC_06,SOFT,Faculty Idle Gap Reduction,Minimize waiting hours between sessions for teaching faculty.,20.0,Faculty
+SC_07,SOFT,Room Utilization Optimization,Maximize occupancy rates of specialized laboratories and smart rooms.,15.0,Infrastructure
+SC_08,SOFT,Avoid Excessive Consecutive Classes,Students should not have more than 4 consecutive lectures without break.,20.0,Section
+SC_09,SOFT,Stable Room Allocation,Keep sections in consistent primary classrooms for core lectures.,10.0,Section

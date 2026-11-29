@@ -1,8 +1,8 @@
 """
 AI Timetable Generator — Constraint Satisfaction Problem (CSP) Solver
 
-Uses backtracking search with forward checking and arc consistency
-to generate an initial feasible timetable.
+Uses backtracking search with forward checking, arc consistency,
+and 2-hour continuous laboratory session constraint enforcement.
 """
 from dataclasses import dataclass, field
 from typing import Dict, List, Optional, Set, Tuple
@@ -38,6 +38,8 @@ class Assignment:
     slot_id: Optional[str] = None
     is_lab: bool = False
     lab_group: Optional[int] = None
+    lab_block_id: Optional[str] = None
+    lab_slot_offset: int = 0  # 0 for first hour, 1 for second continuous hour
 
 
 @dataclass
@@ -51,12 +53,15 @@ class CSPState:
     section_slots: Dict[str, Set[Tuple[str, str]]] = field(default_factory=dict)
     # (faculty_id, day) -> list of consecutive slot indices
     faculty_consecutive: Dict[Tuple[str, str], List[int]] = field(default_factory=dict)
+    # lab_block_id -> first assignment placed (day, slot_id, room_id)
+    lab_block_placements: Dict[str, Tuple[str, str, str]] = field(default_factory=dict)
 
 
 class CSPSolver:
     """
     Constraint Satisfaction Problem solver for timetable generation.
-    Uses backtracking with forward checking.
+    Enforces hard constraints (no faculty, room, or section double booking)
+    and 2-hour continuous laboratory scheduling.
     """
 
     DAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday"]
@@ -97,23 +102,53 @@ class CSPSolver:
 
         assignment = copy.deepcopy(assignments[index])
 
-        # Get domain of valid (day, slot, room) combinations
+        # If this is the second hour of a 2-hour continuous lab, align directly with 1st hour
+        if assignment.is_lab and assignment.lab_slot_offset == 1 and assignment.lab_block_id:
+            block_info = state.lab_block_placements.get(assignment.lab_block_id)
+            if block_info:
+                first_day, first_slot_id, first_room_id = block_info
+                first_idx = self.slot_index.get(first_slot_id)
+                if first_idx is not None and first_idx + 1 < len(self.time_slots):
+                    second_slot_id = self.time_slots[first_idx + 1]["id"]
+                    if self._is_consistent(assignment, first_day, second_slot_id, first_room_id, state):
+                        assignment.day = first_day
+                        assignment.slot_id = second_slot_id
+                        assignment.room_id = first_room_id
+                        new_state = self._apply(assignment, state)
+                        result = self._backtrack(assignments, index + 1, new_state, placed + [assignment])
+                        if result is not None:
+                            return result
+
+        # General domain search
         domain = self._get_domain(assignment, state)
 
         for day, slot_id, room_id in domain:
             if self._is_consistent(assignment, day, slot_id, room_id, state):
+                # For 1st hour of a 2-hour lab, verify companion consecutive slot is also available
+                if assignment.is_lab and assignment.lab_slot_offset == 0:
+                    curr_idx = self.slot_index.get(slot_id)
+                    if curr_idx is None or curr_idx + 1 >= len(self.time_slots):
+                        continue
+                    next_slot_id = self.time_slots[curr_idx + 1]["id"]
+                    dummy_second = copy.deepcopy(assignment)
+                    dummy_second.lab_slot_offset = 1
+                    if not self._is_consistent(dummy_second, day, next_slot_id, room_id, state):
+                        continue
+
                 # Apply assignment
                 assignment.day = day
                 assignment.slot_id = slot_id
                 assignment.room_id = room_id
 
                 new_state = self._apply(assignment, state)
+                if assignment.is_lab and assignment.lab_block_id and assignment.lab_slot_offset == 0:
+                    new_state.lab_block_placements[assignment.lab_block_id] = (day, slot_id, room_id)
+
                 result = self._backtrack(assignments, index + 1, new_state, placed + [assignment])
                 if result is not None:
                     return result
 
         logger.warning(f"Could not place assignment {assignment.assignment_id}")
-        # Return partial solution rather than fail completely
         return self._backtrack(assignments, index + 1, state, placed)
 
     def _get_domain(
@@ -124,13 +159,18 @@ class CSPSolver:
         suitable_rooms = self._get_suitable_rooms(assignment)
 
         for day in self.DAYS:
-            for slot in self.time_slots:
+            for idx, slot in enumerate(self.time_slots):
                 slot_id = slot["id"]
+
+                # For 2-hour lab first slot, ensure there is a consecutive next period on the same day
+                if assignment.is_lab and assignment.lab_slot_offset == 0:
+                    if idx + 1 >= len(self.time_slots):
+                        continue
 
                 # Check faculty availability
                 if assignment.faculty_id in self.faculty_availability:
                     day_avail = self.faculty_availability[assignment.faculty_id].get(day, set())
-                    if slot_id not in day_avail and day_avail:  # if day_avail empty, all slots ok
+                    if slot_id not in day_avail and day_avail:
                         continue
 
                 for room in suitable_rooms:
@@ -139,18 +179,18 @@ class CSPSolver:
         return domain
 
     def _get_suitable_rooms(self, assignment: Assignment) -> List[dict]:
-        """Get rooms suitable for this assignment"""
+        """Get rooms suitable for this assignment (laboratory vs classroom)"""
         section_strength = self.section_strengths.get(assignment.section_id, 60)
         suitable = []
         for room in self.rooms:
             if room.get("capacity", 0) >= section_strength:
-                if assignment.subject_type == "laboratory":
+                if assignment.is_lab or assignment.subject_type == "laboratory":
                     if room.get("room_type") == "laboratory":
                         suitable.append(room)
                 else:
-                    if room.get("room_type") in ("classroom", "seminar_hall"):
+                    if room.get("room_type") in ("classroom", "seminar_hall", "auditorium"):
                         suitable.append(room)
-        return suitable or self.rooms  # fallback
+        return suitable or self.rooms
 
     def _is_consistent(
         self,
@@ -178,16 +218,17 @@ class CSPSolver:
         if key in section_occupied:
             return False
 
-        # 4. Max consecutive classes (soft — skip if no other option)
-        slot_idx = self.slot_index.get(slot_id, 0)
-        consecutive_key = (assignment.faculty_id, day)
-        consecutive = state.faculty_consecutive.get(consecutive_key, [])
-        if consecutive:
-            max_idx = max(consecutive)
-            min_idx = min(consecutive)
-            run_length = max_idx - min_idx + 1
-            if slot_idx == max_idx + 1 and run_length >= self.max_consecutive:
-                return False  # Would exceed max consecutive
+        # 4. Max consecutive classes (exempt 2-hour lab continuous block)
+        if not assignment.is_lab:
+            slot_idx = self.slot_index.get(slot_id, 0)
+            consecutive_key = (assignment.faculty_id, day)
+            consecutive = state.faculty_consecutive.get(consecutive_key, [])
+            if consecutive:
+                max_idx = max(consecutive)
+                min_idx = min(consecutive)
+                run_length = max_idx - min_idx + 1
+                if slot_idx == max_idx + 1 and run_length >= self.max_consecutive:
+                    return False
 
         return True
 

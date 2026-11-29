@@ -16,16 +16,32 @@ export default function SectionsPage() {
   const { data: sections, isLoading } = useQuery<Section[]>({
     queryKey: ['sections'],
     queryFn: () => api.getSections() as Promise<Section[]>,
+    staleTime: 5 * 60 * 1000,
   });
 
   const { data: programs } = useQuery<Program[]>({
     queryKey: ['programs'],
     queryFn: () => api.getPrograms() as Promise<Program[]>,
+    staleTime: 30 * 60 * 1000,
   });
 
   const createMutation = useMutation({
     mutationFn: (data: object) => api.createSection(data),
-    onSuccess: () => { toast.success('Section created'); qc.invalidateQueries({ queryKey: ['sections'] }); setShowForm(false); },
+    onSuccess: () => {
+      toast.success('Section created');
+      qc.invalidateQueries({ queryKey: ['sections'] });
+      setShowForm(false);
+      setForm({ name: '', program_id: programs?.[0]?.id || '', semester: 1, academic_year: '2026-27', strength: 60 });
+    },
+    onError: (e: Error) => toast.error(e.message),
+  });
+
+  const deleteMutation = useMutation({
+    mutationFn: (id: string) => api.deleteSection(id),
+    onSuccess: () => {
+      toast.success('Section deleted');
+      qc.invalidateQueries({ queryKey: ['sections'] });
+    },
     onError: (e: Error) => toast.error(e.message),
   });
 
@@ -37,7 +53,7 @@ export default function SectionsPage() {
             <GraduationCap className="w-6 h-6" style={{ color: 'var(--color-success)' }} />
             Sections
           </h1>
-          <p className="text-sm mt-1" style={{ color: 'var(--text-secondary)' }}>{sections?.length ?? 0} sections</p>
+          <p className="text-sm mt-1" style={{ color: 'var(--text-secondary)' }}>{sections?.length ?? 0} sections configured</p>
         </div>
         <button id="add-section-btn" onClick={() => { setForm({ ...form, program_id: programs?.[0]?.id || '' }); setShowForm(true); }} className="btn btn-primary">
           <Plus className="w-4 h-4" /> Add Section
@@ -77,7 +93,7 @@ export default function SectionsPage() {
         ) : (
           <table className="data-table">
             <thead>
-              <tr><th>Name</th><th>Semester</th><th>Academic Year</th><th>Strength</th></tr>
+              <tr><th>Name</th><th>Semester</th><th>Academic Year</th><th>Strength</th><th>Actions</th></tr>
             </thead>
             <tbody>
               {sections?.map((s, i) => (
@@ -85,7 +101,17 @@ export default function SectionsPage() {
                   <td className="font-semibold">{s.name}</td>
                   <td><span className="badge badge-primary">Sem {s.semester}</span></td>
                   <td>{s.academic_year}</td>
-                  <td>{s.strength}</td>
+                  <td>{s.strength} students</td>
+                  <td>
+                    <button
+                      onClick={() => { if (confirm(`Delete section "${s.name}"?`)) deleteMutation.mutate(s.id); }}
+                      style={{ color: 'var(--color-danger)' }}
+                      title="Delete Section"
+                      className="p-1 rounded hover:bg-rose-500/20 transition-colors"
+                    >
+                      <Trash2 className="w-4 h-4" />
+                    </button>
+                  </td>
                 </motion.tr>
               ))}
             </tbody>
@@ -95,3 +121,4 @@ export default function SectionsPage() {
     </div>
   );
 }
+

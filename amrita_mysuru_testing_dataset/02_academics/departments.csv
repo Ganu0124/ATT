@@ -1,0 +1,8 @@
+department_id,department_name,school,hod_id,hod_name,status,data_source,source_url
+DEP_CS,Department of Computer Science,School of Computing,HOD_001,Dr. Manohar N.,Active,OFFICIAL_VERIFIED,https://www.amrita.edu/school/computing/
+DEP_MC,Department of Management and Commerce,"School of Arts, Humanities & Commerce",HOD_002,Dr. Kittu R. S.,Active,OFFICIAL_VERIFIED,https://www.amrita.edu/school/arts-humanities-commerce/
+DEP_VMC,Department of Visual Media and Communication,"School of Arts, Humanities & Commerce",HOD_003,Dr. Ramya K. Prasad,Active,OFFICIAL_VERIFIED,https://www.amrita.edu/school/arts-humanities-commerce/
+DEP_LANG,Department of Languages,"School of Arts, Humanities & Commerce",HOD_004,Dr. Rekha Bhat,Active,OFFICIAL_VERIFIED,https://www.amrita.edu/school/arts-humanities-commerce/
+DEP_SCI,Department of Sciences,School of Physical Sciences,HOD_005,Dr. G. Ravindranath,Active,OFFICIAL_VERIFIED,https://www.amrita.edu/school/physical-sciences/
+DEP_MATH,Department of Mathematics,School of Physical Sciences,HOD_006,Dr. Soumik Das,Active,OFFICIAL_VERIFIED,https://www.amrita.edu/school/physical-sciences/
+DEP_BUS,Department of Business Administration,School of Business,HOD_007_SYN,Dr. Pradeep Kumar Sahu,Active,OFFICIAL_VERIFIED,https://www.amrita.edu/school/business/

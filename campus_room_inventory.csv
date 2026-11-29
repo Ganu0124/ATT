@@ -1,0 +1,78 @@
+room_code,building,floor,department,room_name,room_type,capacity,facilities,verification_status,source_reference,source_image
+CL-101,Block 1,1,Department of Computer Science,Computer Lab 1 (Programming),Computer Laboratory,40,"Fast Ethernet, UPS Backup; GCC, Python, Java, VS Code",Verified,Amrita Mysuru Verified Portal,PENDING_BLUEPRINT_PHOTO
+CL-102,Block 1,1,Department of Computer Science,Computer Lab 2 (Software Development),Computer Laboratory,40,"Dual Monitors, Gigabit LAN; Eclipse, IntelliJ, Docker, Git",Verified,Amrita Mysuru Verified Portal,PENDING_BLUEPRINT_PHOTO
+CL-103,Block 1,1,Department of Computer Science,Computer Lab 3 (Data Science & AI),Computer Laboratory,40,"NVIDIA GPU Workstations; TensorFlow, PyTorch, Jupyter, CUDA",Verified,Amrita Mysuru Verified Portal,PENDING_BLUEPRINT_PHOTO
+CL-104,Block 1,1,Department of Computer Science,Computer Lab 4 (Cyber Security),Computer Laboratory,40,"Isolated Network Pods, Firewalls; Kali Linux, Wireshark, Metasploit, Snort",Verified,Amrita Mysuru Verified Portal,PENDING_BLUEPRINT_PHOTO
+CL-105,Block 1,1,Department of Computer Science,Computer Lab 5 (Database Systems),Computer Laboratory,40,"Database Server Connectivity; PostgreSQL, Oracle 19c, MySQL, MongoDB",Verified,Amrita Mysuru Verified Portal,PENDING_BLUEPRINT_PHOTO
+VM-201,Block 1,2,Department of Visual Media and Communication,Visual Media Production Lab,Specialized Laboratory,35,"Apple Mac Workstations, Wacom Tablets; Adobe Creative Cloud, Maya, Blender, Premiere Pro",Verified,Amrita Mysuru Verified Portal,PENDING_BLUEPRINT_PHOTO
+SC-301,Block 1,3,Department of Sciences,Physics Laboratory,Specialized Laboratory,45,"Optical Benches, Spectrometers, Laser Setup; MATLAB, LabVIEW",Verified,Amrita Mysuru Verified Portal,PENDING_BLUEPRINT_PHOTO
+SC-302,Block 1,3,Department of Sciences,Chemistry Laboratory,Specialized Laboratory,45,"Fume Hoods, Centrifuges, Colorimeters; ChemDraw",Verified,Amrita Mysuru Verified Portal,PENDING_BLUEPRINT_PHOTO
+LAB-SYN-09,Block 1,1,Department of Computer Science,Synthetic Networking Lab 9,Specialized Laboratory,40,"Cisco Routers, Managed Switches; Packet Tracer, GNS3",Requires Manual Verification,Synthetic Benchmark,PENDING_BLUEPRINT_PHOTO
+LAB-SYN-10,Block 1,1,Department of Computer Science,Synthetic Multimedia Lab 10,Specialized Laboratory,40,"High-End Audio/Video Editing Consoles; Final Cut Pro, DaVinci Resolve",Requires Manual Verification,Synthetic Benchmark,PENDING_BLUEPRINT_PHOTO
+LAB-SYN-11,Block 1,1,Department of Computer Science,Synthetic Data Science Lab 11,Computer Laboratory,40,"Dedicated Spark Cluster Nodes; Apache Hadoop, PySpark, Tableau",Requires Manual Verification,Synthetic Benchmark,PENDING_BLUEPRINT_PHOTO
+LAB-SYN-12,Block 1,1,Department of Computer Science,Synthetic Hardware Lab 12,Specialized Laboratory,30,"Microprocessor 8086/8051 Kits, Digital IC Trainers; Proteus, Keil",Requires Manual Verification,Synthetic Benchmark,PENDING_BLUEPRINT_PHOTO
+LAB-SYN-13,Block 1,1,Department of Computer Science,Synthetic Language Lab 13,Specialized Laboratory,40,Interactive Audio Headsets; Sanako Language Training Suite,Requires Manual Verification,Synthetic Benchmark,PENDING_BLUEPRINT_PHOTO
+LAB-SYN-14,Block 1,1,Department of Computer Science,Synthetic IoT & Robotics Lab 14,Specialized Laboratory,50,"Arduino, Raspberry Pi, Sensor Kits; Arduino IDE, ROS",Requires Manual Verification,Synthetic Benchmark,PENDING_BLUEPRINT_PHOTO
+FACIL_001,Block 1,1,Campus Facility,Amriteshwari Hall,Other Facility,1200,"1200-capacity auditorium for major conventions, fests, conferences",Verified,Amrita Mysuru Verified Portal,PENDING_BLUEPRINT_PHOTO
+FACIL_002,Library Block,1,Campus Facility,Central Digital Library,Other Facility,300,"Automated digital library with integrated LMS, e-journals, reading rooms",Verified,Amrita Mysuru Verified Portal,PENDING_BLUEPRINT_PHOTO
+FACIL_003,Sports Complex,1,Campus Facility,Multi-Gymnasium & Fitness Centre,Other Facility,80,Modern multi-gym with professional fitness trainers,Verified,Amrita Mysuru Verified Portal,PENDING_BLUEPRINT_PHOTO
+FACIL_004,Student Amenities Block,1,Campus Facility,Campus Medical Centre & Health Clinic,Other Facility,20,"Resident doctor, first aid, emergency ambulance support",Verified,Amrita Mysuru Verified Portal,PENDING_BLUEPRINT_PHOTO
+FACIL_005,Block 1,2,Campus Facility,Seminar Hall 1,General Classroom,200,Air-conditioned seminar hall with dual projectors and surround sound,Verified,Amrita Mysuru Verified Portal,PENDING_BLUEPRINT_PHOTO
+FACIL_006,Block 1,2,Campus Facility,Seminar Hall 2,General Classroom,150,Interactive smart seminar hall with live streaming facilities,Verified,Amrita Mysuru Verified Portal,PENDING_BLUEPRINT_PHOTO
+FACIL_007,Amenities Block,1,Campus Facility,Student Cafeteria & Food Court,Other Facility,400,Hygienic vegetarian food court for students and staff,Verified,Amrita Mysuru Verified Portal,PENDING_BLUEPRINT_PHOTO
+FACIL_008,Transport Depot,1,Campus Facility,Campus Transport Fleet,Other Facility,600,Dedicated buses connecting all major Mysuru city routes,Verified,Amrita Mysuru Verified Portal,PENDING_BLUEPRINT_PHOTO
+CO-201,Block 1,2,Department of Computer Science,Classroom 1,General Classroom,40,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+CO-302,Block 1,3,Department of Computer Science,Classroom 2,General Classroom,80,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+VI-403,Block 1,4,General Pool,Classroom 3,General Classroom,30,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+MA-104,Block 1,1,General Pool,Seminar Hall 4,General Classroom,120,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+CO-205,Block 1,2,Department of Computer Science,Laboratory 5,Computer Laboratory,40,"Workstations, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+VI-306,Block 1,3,General Pool,Laboratory 6,Specialized Laboratory,60,"Workstations, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+MA-407,Block 1,4,General Pool,Laboratory 7,Specialized Laboratory,40,"Workstations, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+VI-108,Block 1,1,General Pool,Laboratory 8,Specialized Laboratory,30,"Workstations, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+MA-209,Block 1,2,General Pool,Seminar Hall 9,General Classroom,200,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+MA-310,Block 1,3,General Pool,Classroom 10,General Classroom,40,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+VI-411,Block 1,4,General Pool,Classroom 11,General Classroom,100,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+SC-112,Block 1,1,General Pool,Seminar Hall 12,General Classroom,150,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+SC-213,Block 1,2,General Pool,Classroom 13,General Classroom,100,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+CO-314,Block 1,3,Department of Computer Science,Seminar Hall 14,General Classroom,120,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+VI-415,Block 1,4,General Pool,Laboratory 15,Specialized Laboratory,80,"Workstations, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+SC-116,Block 1,1,General Pool,Laboratory 16,Specialized Laboratory,120,"Workstations, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+MA-217,Block 1,2,General Pool,Classroom 17,General Classroom,60,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+MA-318,Block 1,3,General Pool,Seminar Hall 18,General Classroom,150,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+SC-419,Block 1,4,General Pool,Seminar Hall 19,General Classroom,120,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+MA-120,Block 1,1,General Pool,Seminar Hall 20,General Classroom,150,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+CO-221,Block 1,2,Department of Computer Science,Seminar Hall 21,General Classroom,150,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+MA-322,Block 1,3,General Pool,Classroom 22,General Classroom,80,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+MA-423,Block 1,4,General Pool,Classroom 23,General Classroom,80,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+VI-124,Block 1,1,General Pool,Classroom 24,General Classroom,60,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+CO-225,Block 1,2,Department of Computer Science,Laboratory 25,Computer Laboratory,120,"Workstations, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+VI-326,Block 1,3,General Pool,Laboratory 26,Specialized Laboratory,60,"Workstations, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+SC-427,Block 1,4,General Pool,Seminar Hall 27,General Classroom,150,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+MA-128,Block 1,1,General Pool,Classroom 28,General Classroom,80,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+SC-229,Block 1,2,General Pool,Classroom 29,General Classroom,60,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+VI-330,Block 1,3,General Pool,Classroom 30,General Classroom,100,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+VI-431,Block 1,4,General Pool,Seminar Hall 31,General Classroom,200,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+SC-132,Block 1,1,General Pool,Seminar Hall 32,General Classroom,200,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+MA-233,Block 1,2,General Pool,Seminar Hall 33,General Classroom,150,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+MA-334,Block 1,3,General Pool,Classroom 34,General Classroom,80,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+MA-435,Block 1,4,General Pool,Laboratory 35,Specialized Laboratory,60,"Workstations, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+MA-136,Block 1,1,General Pool,Laboratory 36,Specialized Laboratory,200,"Workstations, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+CO-237,Block 1,2,Department of Computer Science,Classroom 37,General Classroom,60,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+MA-338,Block 1,3,General Pool,Seminar Hall 38,General Classroom,200,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+MA-439,Block 1,4,General Pool,Classroom 39,General Classroom,60,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+CO-140,Block 1,1,Department of Computer Science,Classroom 40,General Classroom,100,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+MA-241,Block 1,2,General Pool,Classroom 41,General Classroom,30,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+VI-342,Block 1,3,General Pool,Classroom 42,General Classroom,50,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+MA-443,Block 1,4,General Pool,Classroom 43,General Classroom,30,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+VI-144,Block 1,1,General Pool,Classroom 44,General Classroom,80,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+SC-245,Block 1,2,General Pool,Classroom 45,General Classroom,40,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+MA-346,Block 1,3,General Pool,Classroom 46,General Classroom,80,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+SC-447,Block 1,4,General Pool,Seminar Hall 47,General Classroom,150,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+CO-148,Block 1,1,Department of Computer Science,Classroom 48,General Classroom,30,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+MA-249,Block 1,2,General Pool,Seminar Hall 49,General Classroom,150,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+MA-350,Block 1,3,General Pool,Seminar Hall 50,General Classroom,120,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+MA-451,Block 1,4,General Pool,Classroom 51,General Classroom,30,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+CO-152,Block 1,1,Department of Computer Science,Classroom 52,General Classroom,50,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+MA-253,Block 1,2,General Pool,Classroom 53,General Classroom,60,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+VI-354,Block 1,3,General Pool,Seminar Hall 54,General Classroom,120,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO
+VI-455,Block 1,4,General Pool,Seminar Hall 55,General Classroom,120,"Lectern, Audio Mic, Projector",Requires Manual Verification,Academic Infrastructure Benchmark,PENDING_BLUEPRINT_PHOTO

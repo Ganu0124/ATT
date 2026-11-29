@@ -1,0 +1,6 @@
+school_id,school_name,campus,status,data_source,source_url
+SCH_COMP,School of Computing,Mysuru,Active,OFFICIAL_VERIFIED,https://www.amrita.edu/school/computing/
+SCH_AHC,"School of Arts, Humanities & Commerce",Mysuru,Active,OFFICIAL_VERIFIED,https://www.amrita.edu/school/arts-humanities-commerce/
+SCH_PHY,School of Physical Sciences,Mysuru,Active,OFFICIAL_VERIFIED,https://www.amrita.edu/school/physical-sciences/
+SCH_BUS,School of Business,Mysuru,Active,OFFICIAL_VERIFIED,https://www.amrita.edu/school/business/
+SCH_EDU,School of Education,Mysuru,Active,OFFICIAL_VERIFIED,https://www.amrita.edu/campus/mysuru/

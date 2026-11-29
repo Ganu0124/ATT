@@ -1,0 +1,13 @@
+id,name,code,department_id,duration_years,total_semesters,is_active,created_at,updated_at
+07029295-5078-44b6-bfd4-97691f577537,Bachelor of Technology in Computer Science,BTECH-CSE,431ee00e-97df-4aa6-9a6e-543db7b0b27c,4,8,true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+876eece8-6b6c-4814-abb6-ce9165b9e909,Master of Technology in Computer Science,MTECH-CSE,53a301a2-586a-4614-8d6d-c1e2847b403a,2,4,true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+4e1e9e62-1762-494a-bfeb-c5726f36b288,Bachelor of Technology in AI & ML,BTECH-AIML,2f2b85f2-f5a1-4c9e-a6a6-383f24e6c253,4,8,true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+7a3efa4f-5c89-4836-b30a-807ac2f74d85,Master of Science in Data Analytics,MSC-DS,dde26103-cad4-4a62-849d-713921fdf03f,2,4,true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+3c9f861e-2425-4a66-891d-d41f0494e4ae,Bachelor of Technology in Information Technology,BTECH-IT,d2343fe2-1126-4f07-8cc7-95d22509a268,4,8,true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+74322636-95d3-4aed-9d54-44b78ed83859,Bachelor of Computer Applications,BCA,6a75e12e-bd38-49b3-90eb-c8f96108137e,3,6,true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+cd9e4be2-77cc-4802-ba8a-7062670b1cb6,Master of Computer Applications,MCA,987ddee9-83d8-4477-b117-fe583ec1b8f6,2,4,true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+f88c6e36-c836-4455-abc5-ce41df247a1c,Bachelor of Technology in Electronics,BTECH-ECE,400c3835-4441-4a4c-9a58-c6571bccd959,4,8,true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+cee8a5e2-582f-4e5d-a5cc-359c20d94966,Master of Technology in Embedded Systems,MTECH-ECE,431ee00e-97df-4aa6-9a6e-543db7b0b27c,2,4,true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+f1cb6b0f-31ad-42be-8048-2f70be62eb3b,Bachelor of Technology in Electrical Engineering,BTECH-EEE,53a301a2-586a-4614-8d6d-c1e2847b403a,4,8,true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+1379a9d9-e48a-48ec-ac87-221f4f603434,Bachelor of Technology in Mechanical Engineering,BTECH-MECH,2f2b85f2-f5a1-4c9e-a6a6-383f24e6c253,4,8,true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00
+8ef4c215-529e-4b39-b540-0cac933cf91d,Bachelor of Technology in Civil Engineering,BTECH-CIVIL,dde26103-cad4-4a62-849d-713921fdf03f,4,8,true,2026-08-11 18:56:20+00,2026-08-11 18:56:20+00

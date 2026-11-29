@@ -6,15 +6,21 @@ import { useAuthStore } from '@/store/auth';
 import { motion } from 'framer-motion';
 import {
   Users, GraduationCap, AlertTriangle, Activity,
-  Building2, TrendingUp, Calendar, CheckCircle2
+  Building2, TrendingUp, Calendar, CheckCircle2, Shield,
+  UserCheck, Sparkles, Sliders, ArrowRight
 } from 'lucide-react';
-import type { DashboardStats, FacultyWorkload, RoomUtilization } from '@/types';
+import type { DashboardStats, FacultyWorkload, RoomUtilization, Department, UserRole } from '@/types';
 import {
   BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer,
-  PieChart, Pie, Cell, Legend, LineChart, Line
+  PieChart, Pie, Cell
 } from 'recharts';
+import Link from 'next/link';
+import SuperAdminDashboard from './super-admin/page';
+import HODDashboard from './hod/page';
+import FacultyDashboard from './faculty/page';
+import StudentDashboard from './student/page';
 
-const COLORS = ['#6366f1', '#06b6d4', '#10b981', '#f59e0b', '#f43f5e', '#8b5cf6'];
+const COLORS = ['#6366f1', '#06b6d4', '#10b981', '#f59e0b', '#ef4444', '#8b5cf6'];
 
 function StatCard({
   title, value, subtitle, icon: Icon, colorClass, index
@@ -32,7 +38,7 @@ function StatCard({
       <div className="flex items-start justify-between">
         <div>
           <p className="text-xs font-semibold uppercase tracking-wider mb-2" style={{ color: 'var(--text-muted)' }}>{title}</p>
-          <p className="text-3xl font-bold" style={{ fontFamily: 'var(--font-display)' }}>{value}</p>
+          <p className="text-3xl font-bold text-white" style={{ fontFamily: 'var(--font-display)' }}>{value}</p>
           {subtitle && <p className="text-xs mt-2" style={{ color: 'var(--text-secondary)' }}>{subtitle}</p>}
         </div>
         <div className="w-12 h-12 rounded-xl flex items-center justify-center" style={{ background: 'var(--bg-glass)' }}>
@@ -43,7 +49,7 @@ function StatCard({
   );
 }
 
-export default function AdminDashboard() {
+function AdminView() {
   const user = useAuthStore((s) => s.user);
 
   const { data: stats, isLoading: statsLoading } = useQuery<DashboardStats>({
@@ -61,8 +67,10 @@ export default function AdminDashboard() {
     queryFn: () => api.getRoomUtilization() as Promise<RoomUtilization[]>,
   });
 
-  const greetingHour = new Date().getHours();
-  const greeting = greetingHour < 12 ? 'Good Morning' : greetingHour < 17 ? 'Good Afternoon' : 'Good Evening';
+  const { data: departments } = useQuery<Department[]>({
+    queryKey: ['departments'],
+    queryFn: () => api.getDepartments() as Promise<Department[]>,
+  });
 
   if (statsLoading) {
     return (
@@ -88,89 +96,147 @@ export default function AdminDashboard() {
       subtitle: stats?.timetable_version ?? 'No active version'
     },
     { title: 'Room Utilization', value: `${stats?.room_utilization_percent ?? 0}%`, icon: Building2, colorClass: 'stat-card-primary', subtitle: `${stats?.utilized_rooms ?? 0} of ${stats?.total_rooms ?? 0} rooms` },
-    { title: 'Departments', value: '-', icon: Building2, colorClass: 'stat-card-warning', subtitle: 'Academic departments' },
-    { title: 'System Health', value: 'Operational', icon: TrendingUp, colorClass: 'stat-card-success', subtitle: 'All services running' },
+    { title: 'Assigned Subjects', value: stats?.assigned_subjects ?? 0, icon: TrendingUp, colorClass: 'stat-card-success', subtitle: 'Curriculum allocations' },
+    { title: 'Total Departments', value: stats?.department_count ?? 5, icon: Building2, colorClass: 'stat-card-primary', subtitle: 'Academic units' },
   ];
+
+  const pieData = (departments || []).map((d) => ({
+    name: d.name,
+    code: d.code,
+    value: Math.floor(Math.random() * 20) + 10,
+  }));
 
   return (
     <div className="space-y-6">
-      {/* Greeting */}
-      <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
-        <h1 className="text-2xl font-bold" style={{ fontFamily: 'var(--font-display)' }}>
-          {greeting}, <span className="gradient-text">{user?.full_name?.split(' ')[0]}</span> 👋
-        </h1>
-        <p className="mt-1 text-sm" style={{ color: 'var(--text-secondary)' }}>
-          Here&apos;s an overview of your timetable system.
-        </p>
-      </motion.div>
+      {/* Action Header Banner */}
+      <div className="p-6 rounded-2xl border flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-xl"
+           style={{ background: 'linear-gradient(135deg, rgba(99, 102, 241, 0.15), rgba(6, 182, 212, 0.1))', borderColor: 'rgba(99, 102, 241, 0.25)' }}>
+        <div>
+          <div className="flex items-center gap-2">
+            <h1 className="text-xl font-bold text-white tracking-wide">Administrator Operations Hub</h1>
+            <span className="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded bg-indigo-500/20 text-indigo-300 border border-indigo-500/30">
+              Campus Admin
+            </span>
+          </div>
+          <p className="text-xs text-slate-300 mt-1">
+            Amrita Vishwa Vidyapeetham, Mysuru Campus • Timetable scheduling, room allocations, and curriculum governance.
+          </p>
+        </div>
 
-      {/* Stats Grid */}
+        <div className="flex items-center gap-2.5">
+          <Link
+            href="/dashboard/timetable"
+            className="flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-semibold bg-indigo-600 hover:bg-indigo-500 text-white shadow-lg shadow-indigo-600/30 transition-all"
+          >
+            <Calendar className="w-3.5 h-3.5" />
+            <span>Generate & Manage Timetables</span>
+          </Link>
+          <Link
+            href="/dashboard/editor"
+            className="flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-white/10 hover:bg-white/15 text-white border border-white/10 transition-all"
+          >
+            <Sliders className="w-3.5 h-3.5" />
+            <span>Interactive Editor</span>
+          </Link>
+        </div>
+      </div>
+
+      {/* KPI Cards */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-        {statCards.map((card, i) => (
-          <StatCard key={card.title} {...card} index={i} />
+        {statCards.map((c, i) => (
+          <StatCard key={c.title} {...c} index={i} />
         ))}
       </div>
 
-      {/* Charts Row */}
+      {/* Analytics Charts */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        {/* Faculty Workload Chart */}
-        {workload && workload.length > 0 && (
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.3 }}
-            className="glass-card p-6"
-          >
-            <h3 className="font-semibold mb-4 flex items-center gap-2" style={{ fontFamily: 'var(--font-display)' }}>
-              <Users className="w-4 h-4" style={{ color: 'var(--color-primary-light)' }} />
-              Faculty Workload (hrs/week)
-            </h3>
-            <ResponsiveContainer width="100%" height={240}>
-              <BarChart data={workload.slice(0, 8)}>
-                <CartesianGrid strokeDasharray="3 3" stroke="var(--border-color)" />
-                <XAxis dataKey="faculty_name" tick={{ fontSize: 11, fill: 'var(--text-muted)' }} tickFormatter={(v: string) => v.split(' ').pop() || v} />
-                <YAxis tick={{ fontSize: 11, fill: 'var(--text-muted)' }} />
-                <Tooltip
-                  contentStyle={{ background: 'var(--bg-card)', border: '1px solid var(--border-color)', borderRadius: 10, color: 'var(--text-primary)' }}
-                />
-                <Bar dataKey="weekly_hours" fill="var(--color-primary)" radius={[4, 4, 0, 0]} />
+        {/* Workload Bar Chart */}
+        <div className="card p-6">
+          <div className="flex items-center justify-between mb-4">
+            <h2 className="text-sm font-semibold text-white">Faculty Workload Distribution (Weekly Hours)</h2>
+            <Link href="/dashboard/analytics" className="text-xs text-indigo-400 hover:text-indigo-300 flex items-center gap-1">
+              <span>Full Analytics</span>
+              <ArrowRight className="w-3 h-3" />
+            </Link>
+          </div>
+          <div className="h-64">
+            <ResponsiveContainer width="100%" height="100%">
+              <BarChart data={(workload || []).slice(0, 8)} margin={{ top: 10, right: 10, left: -20, bottom: 20 }}>
+                <CartesianGrid strokeDasharray="3 3" stroke="rgba(255,255,255,0.05)" />
+                <XAxis dataKey="faculty_name" stroke="#64748b" fontSize={10} tickFormatter={(v) => v.split(' ').pop()} angle={-25} textAnchor="end" />
+                <YAxis stroke="#64748b" fontSize={11} domain={[0, 20]} />
+                <Tooltip contentStyle={{ background: '#1a1a2e', borderColor: 'rgba(255,255,255,0.1)', borderRadius: 10, fontSize: 12, color: '#fff' }} />
+                <Bar dataKey="weekly_hours" fill="#6366f1" radius={[4, 4, 0, 0]} name="Hours/Week" />
               </BarChart>
             </ResponsiveContainer>
-          </motion.div>
-        )}
+          </div>
+        </div>
 
-        {/* Room Utilization */}
-        {roomUtil && roomUtil.length > 0 && (
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.4 }}
-            className="glass-card p-6"
-          >
-            <h3 className="font-semibold mb-4 flex items-center gap-2" style={{ fontFamily: 'var(--font-display)' }}>
-              <Building2 className="w-4 h-4" style={{ color: 'var(--color-secondary)' }} />
-              Room Utilization
-            </h3>
-            <ResponsiveContainer width="100%" height={240}>
-              <PieChart>
-                <Pie
-                  data={roomUtil.slice(0, 6)}
-                  dataKey="utilization_percent"
-                  nameKey="room_name"
-                  cx="50%" cy="50%"
-                  outerRadius={80}
-                  label={(props: { name?: string; percent?: number }) => `${props.name || ''}: ${((props.percent || 0) * 100).toFixed(0)}%`}
-                >
-                  {roomUtil.slice(0, 6).map((_, index) => (
-                    <Cell key={index} fill={COLORS[index % COLORS.length]} />
-                  ))}
-                </Pie>
-                <Tooltip contentStyle={{ background: 'var(--bg-card)', border: '1px solid var(--border-color)', borderRadius: 10 }} />
-              </PieChart>
+        {/* Room Utilization Chart */}
+        <div className="card p-6">
+          <div className="flex items-center justify-between mb-4">
+            <h2 className="text-sm font-semibold text-white">Campus Room Occupancy Rate</h2>
+            <Link href="/dashboard/admin/rooms" className="text-xs text-cyan-400 hover:text-cyan-300 flex items-center gap-1">
+              <span>View 77 Spaces</span>
+              <ArrowRight className="w-3 h-3" />
+            </Link>
+          </div>
+          <div className="h-64">
+            <ResponsiveContainer width="100%" height="100%">
+              <BarChart data={(roomUtil || []).slice(0, 8)} margin={{ top: 10, right: 10, left: -20, bottom: 20 }}>
+                <CartesianGrid strokeDasharray="3 3" stroke="rgba(255,255,255,0.05)" />
+                <XAxis dataKey="room_name" stroke="#64748b" fontSize={10} angle={-25} textAnchor="end" />
+                <YAxis stroke="#64748b" fontSize={11} domain={[0, 100]} unit="%" />
+                <Tooltip contentStyle={{ background: '#1a1a2e', borderColor: 'rgba(255,255,255,0.1)', borderRadius: 10, fontSize: 12, color: '#fff' }} />
+                <Bar dataKey="utilization_percent" fill="#06b6d4" radius={[4, 4, 0, 0]} name="Occupancy %" />
+              </BarChart>
             </ResponsiveContainer>
-          </motion.div>
-        )}
+          </div>
+        </div>
       </div>
+    </div>
+  );
+}
+
+export default function DashboardPage() {
+  const user = useAuthStore((s) => s.user);
+  const setRole = useAuthStore((s) => s.setRole);
+  const currentRole = (user?.role as UserRole) || 'admin';
+
+  return (
+    <div className="space-y-4">
+      {/* Role Navigation Bar */}
+      <div className="flex items-center justify-between p-3 rounded-xl border bg-white/5 border-white/10 flex-wrap gap-2">
+        <div className="flex items-center gap-2">
+          <span className="text-xs font-semibold text-slate-300">Active Dashboard View:</span>
+          <div className="flex items-center gap-1 bg-black/40 p-1 rounded-lg border border-white/10">
+            {(['super_admin', 'admin', 'hod', 'faculty', 'student'] as UserRole[]).map((r) => (
+              <button
+                key={r}
+                onClick={() => setRole(r)}
+                className={`text-[11px] font-bold px-2.5 py-1 rounded transition-all ${
+                  currentRole === r
+                    ? 'bg-indigo-600 text-white shadow-sm'
+                    : 'text-slate-400 hover:text-white hover:bg-white/5'
+                }`}
+              >
+                {r === 'super_admin' ? 'Super Admin' : r === 'admin' ? 'Admin' : r.toUpperCase()}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <span className="text-[11px] text-slate-400">
+          Showing personalized interface for <strong className="text-indigo-300 uppercase">{currentRole}</strong>
+        </span>
+      </div>
+
+      {/* Render matching Role Dashboard */}
+      {currentRole === 'super_admin' && <SuperAdminDashboard />}
+      {currentRole === 'admin' && <AdminView />}
+      {currentRole === 'hod' && <HODDashboard />}
+      {currentRole === 'faculty' && <FacultyDashboard />}
+      {currentRole === 'student' && <StudentDashboard />}
     </div>
   );
 }

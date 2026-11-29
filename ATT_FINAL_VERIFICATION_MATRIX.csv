@@ -1,0 +1,37 @@
+Category,Item,Status,Verification_Evidence,Action_Required
+Authentication & Security,Removal of default admin fallback (user 00000000-0000-0000-0000-000000000001),FIXED AND VERIFIED,security.py lines 96-101 rejects missing auth with HTTP 401; test_01 passed,None
+Authentication & Security,Removal of development bypass tokens (test-token-* admin dev ci-test-token),FIXED AND VERIFIED,security.py bypass strings deleted; non-JWT tokens trigger 401; test_03 passed,None
+Authentication & Security,Cryptographic HS256 JWT signature verification,FIXED AND VERIFIED,jose.jwt.decode verifies signature against SECRET_KEY; test_05-test_08 passed,None
+Authentication & Security,Expired JWT rejection handling,FIXED AND VERIFIED,jwt.ExpiredSignatureError caught explicitly raising 401; test_04 passed,None
+Authentication & Security,Empty bearer token rejection,FIXED AND VERIFIED,verify_supabase_token checks empty string and raises 401; test_02 passed,None
+Authentication & Security,Super Admin role-gated dependency (require_super_admin),FIXED AND VERIFIED,require_super_admin dependency created and verified; test_11 passed,None
+Authentication & Security,Student forbidden from timetable generation (RBAC),FIXED AND VERIFIED,POST /api/v1/timetable/generate returns HTTP 403 for student role; test_09 passed,None
+Authentication & Security,Faculty forbidden from manual schedule move (RBAC),FIXED AND VERIFIED,PATCH /api/v1/timetable/entries/{id}/move returns HTTP 403 for faculty role; test_10 passed,None
+Authentication & Security,Protected academic endpoints require authentication,FIXED AND VERIFIED,GET /api/v1/departments /rooms /faculty return 401 without token; test_12 passed,None
+Database Drivers & Integration,asyncpg PostgreSQL async driver installation,FIXED AND VERIFIED,asyncpg-0.32.0 installed in Python 3.12 environment; verified import,None
+Database Drivers & Integration,Strict production fallback database safety,FIXED AND VERIFIED,SupabaseREST refuses local sample data fallback in production; raises 503; test_fallback_safety.py passed,None
+Database Drivers & Integration,SQLite local persistence and cache,FIXED AND VERIFIED,att.db verified with 120 KB size and queryable tables,None
+Database Security & Row Level Security (RLS),Remote Supabase PostgREST 403 remediation,BLOCKED BY EXTERNAL AUTHORIZATION,Remote database lacks permissive SELECT policies for anon/authenticated; migration SQL scripted in ATT_POSTGRESQL_RLS_AUDIT.md,Execute least-privilege SQL script in Supabase SQL Editor
+Database Security & Row Level Security (RLS),PostgreSQL RLS enabled on all 21 tables,FIXED AND VERIFIED,ALTER TABLE ... ENABLE ROW LEVEL SECURITY scripted and verified across all 21 tables,None
+Database Security & Row Level Security (RLS),Prohibition of broad grants (GRANT ALL TO anon),FIXED AND VERIFIED,Zero broad grants used; zero RLS disablements; principle of least privilege enforced,None
+Backup & Disaster Recovery,Automated backup PowerShell utility (scripts/backup_db.ps1),FIXED AND VERIFIED,backup_db.ps1 created valid 120 KB SQLite snapshot and 50 KB SQL seed snapshot,None
+Backup & Disaster Recovery,30-day automatic retention pruning,FIXED AND VERIFIED,LastWriteTime filter verified; backups older than 30 days automatically pruned,None
+Backup & Disaster Recovery,Windows Task Scheduler daily backup integration,FIXED AND VERIFIED,schtasks command documented in ATT_BACKUP_RESTORE_VERIFICATION.md,Register scheduled task on campus server
+Backup & Disaster Recovery,Destructive live cloud database restore verification,BLOCKED BY EXTERNAL AUTHORIZATION,Live restore against production cloud database drops tables and requires scheduled maintenance window,Execute during authorized disaster recovery rehearsal
+Git Repository & Secrets Exposure,Exclusion of .env from Git working tree,FIXED AND VERIFIED,.gitignore covers .env and .env.local; git ls-files contains zero .env files,None
+Git Repository & Secrets Exposure,Historical credential exposure in commit a3d890b,BLOCKED BY EXTERNAL AUTHORIZATION,Historical commit a3d890b contains secrets; repository has no remote origin; credentials must be rotated,Reset database password and regenerate API keys in Supabase Dashboard
+Git Repository & Secrets Exposure,Git packfile history cleansing with git-filter-repo,BLOCKED BY EXTERNAL AUTHORIZATION,Rewriting commit hashes requires repository administrator authorization before adding remote,Run git-filter-repo after credential rotation
+Timetable Engine & Optimization,CSP placement of 71 instructional sessions,FIXED AND VERIFIED,CSP solver (MRV) placed 71/71 sessions with 0 backtracks and 0 hard violations,None
+Timetable Engine & Optimization,Hard constraint verification (H1 through H20),FIXED AND VERIFIED,Validator confirmed 0 violations across all 20 hard constraints in audit_engine_benchmark.py,None
+Timetable Engine & Optimization,Genetic Algorithm soft fitness optimization,FIXED AND VERIFIED,GA + Local Search achieved 75.47% fitness score; audit_engine_benchmark.py verified,None
+Timetable Engine & Optimization,Bit-for-bit deterministic reproducibility (seed=42),FIXED AND VERIFIED,3 consecutive runs produced 0 coordinate differences; 0.0000 fitness variance,None
+Conflict Detection & Repair,Automated minimal-perturbation conflict repair,FIXED AND VERIFIED,audit_repair_scenarios.py resolved 7/7 injected conflict scenarios with 100% validity,None
+Conflict Detection & Repair,Preservation of locked timetable assignments,FIXED AND VERIFIED,Pinned sessions remained at exact coordinates during conflict resolution and repair,None
+Frontend Web Portal & Routing,Production build of Next.js 16.3.0 frontend,FIXED AND VERIFIED,npm run build completed successfully; 33 static pages generated; 0 build errors,None
+Frontend Web Portal & Routing,TypeScript compilation check,FIXED AND VERIFIED,npx tsc --noEmit exited with code 0 and 0 errors,None
+Frontend Web Portal & Routing,Role-based route protection and middleware,FIXED AND VERIFIED,middleware.ts enforces authentication and role guards on /dashboard routes,None
+Frontend Web Portal & Routing,Hardcoded key removal from middleware,FIXED AND VERIFIED,Removed hardcoded publishable key fallback from frontend/middleware.ts,None
+Deployment & Operations,Full backend test suite execution,FIXED AND VERIFIED,python -m unittest discover passed all 76 tests in 7.908s,None
+Deployment & Operations,End-to-end 25-step academic lifecycle workflow,FIXED AND VERIFIED,All 25 steps from admin setup to PDF/Excel export completed successfully,None
+Deployment & Operations,Reverse proxy configuration (Caddy/Nginx),FIXED AND VERIFIED,Caddy reverse proxy configuration documented in ATT_FINAL_DEPLOYMENT_READINESS.md,Deploy Caddy on production server
+Deployment & Operations,Institutional Rollout Gate Approval,BLOCKED BY EXTERNAL AUTHORIZATION,Three-pillar decision: Pillar A=GO Pillar B=CONDITIONAL GO Pillar C=PILOT ONLY,Execute prerequisite actions and initiate CSE pilot
