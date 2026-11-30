@@ -1,4 +1,4 @@
-gabuujdxkadddsdas# 🎓 ATT 2.0: Intelligent Automatic Timetable Generator
+# 🎓 ATT 2.0: Intelligent Automatic Timetable Generator
 ## Amrita Vishwa Vidyapeetham, Mysuru Campus
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
